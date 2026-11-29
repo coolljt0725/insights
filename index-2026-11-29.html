@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-11-29</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-11-29</h1>
+      <span class="meta">2026-11-29 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-11-29</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://lawrencecpaulson.github.io/2026/08/21/Lamport.html">How I came to write THAT paper with Leslie Lamport</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://bugstage.dev">BugStage - Git web server and discussions board for single-maintainers</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://verified-garbage.dev/posts/announcing-verified-garbage/">Verified Garbage: An experimental formally verified cryptography library</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www-cs-faculty.stanford.edu/~knuth/moratorium.html">Knuth: Moratorium on Bug Reports</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://yogthos.net/posts/2026-11-28-native-regions.html">Native regions: a borrow-checked sublanguage inside Clojure</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://yawn.net/blog/mte-for-mastodon/">Memory Tagging Extension (MTE) exploit mitigation for Mastodon</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://nexy.blog/2026/11/13/which-bio/">Rotating bios in Matrix</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://engineering.atspotify.com/2026/11/september-29-outage-incident-report-what-we-learnt">Spotify September Outage: What we learnt</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/">Atari Homebrew Awards Cancelled</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://romshark.github.io/ux-immediate-intent/">Optimistic Update vs. Immediate Intent</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://jwheel.org/blog/2020/04/open-source-minecraft-bukkit-gpl/">A story about Minecraft, Bukkit, and the GPL (2020)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.madrigalgames.com/blog/so-i-rewrote-my-game-in-c3/">So, I rewrote my game in C3</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-enthusiast-deletes-linux-to-run-qwen3-on-a-24kb-pure-x86-64-assembly-os-28-000-times-smaller-than-model-system-boots-in-74-milliseconds-runs-llms-up-to-54-percent-faster">AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms</a></strong><br />
+  摘要：AI enthusiast deletes Linux for a 24KB OS that boots in 74 ms</p>
+</li>
+<li>
+<p><strong><a href="https://www.bleepingcomputer.com/news/security/new-nfs2root-linux-flaw-can-let-attackers-gain-root-privileges/">New NFS2ROOT Linux flaw can let attackers gain root privileges</a></strong><br />
+  摘要：New NFS2ROOT Linux flaw can let attackers gain root privileges</p>
+</li>
+<li>
+<p><strong><a href="https://roboticoverlords.org/tinyhat/">Tiny Hat: a new Linux distro dedicated to retro gamedev</a></strong><br />
+  摘要：Tiny Hat: a new Linux distro dedicated to retro gamedev</p>
+</li>
+<li>
+<p><strong><a href="https://namios.dev/">Nami: Easy declarative package manager for Linux and macOS</a></strong><br />
+  摘要：Nami: Easy declarative package manager for Linux and macOS</p>
+</li>
+<li>
+<p><strong><a href="https://jm33.me/linux-c2-from-scratch-0x01-virtualising-your-malware.html">Linux C2 from Scratch 0x01: Virtualising Your Malware</a></strong><br />
+  摘要：Linux C2 from Scratch 0x01: Virtualising Your Malware</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/alesha-pro/llm.asm/tree/main/04-ring1-kernel-surgeon">Bare-metal Type-1 AMD SVM hypervisor (Ring -1) running beneath Linux kernel</a></strong><br />
+  摘要：Bare-metal Type-1 AMD SVM hypervisor (Ring -1) running beneath Linux kernel</p>
+</li>
+<li>
+<p><strong><a href="https://twitter.com/superalesha/status/2125682626056839259">54% faster LLM token generation by removing the Linux OS and llama.cpp</a></strong><br />
+  摘要：54% faster LLM token generation by removing the Linux OS and llama.cpp</p>
+</li>
+<li>
+<p><strong><a href="https://roboticoverlords.org/tinyhat/">Tiny Hat – Linux distro for retro game development</a></strong><br />
+  摘要：Tiny Hat – Linux distro for retro game development</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/SquashFS-AI-Patches">SquashFS Seeing A Lot Of Patch Activity To Deal With AI Nuisances</a></strong><br />
+  摘要：No area of the Linux kernel is immune these days from seeing bug reports and patches driven by AI/LLMs. One of the latest areas seeing a lot of patches flowing out has been the SquashFS read-only file-system code...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/FreeBSD-15.2-RC1">FreeBSD 15.2-RC1 Brings Last Minute Fixes</a></strong><br />
+  摘要：If all goes well the FreeBSD 15.2 stable release should be out on 8 December while today marks the last planned test release...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Nouveau-Fixes-For-Old-Video">Nouveau Driver Seeing Video Acceleration Fixes For Old NVIDIA GPUs</a></strong><br />
+  摘要：The open-source Nouveau Linux driver has fixes pending for addressing video acceleration shortcomings that have existed on this open-source driver for graphics cards approaching two decades old...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Armbian-Agentic-Desktop">Armbian Now Offering "Agentic Desktop" Version With Hyprland</a></strong><br />
+  摘要：Armbian, the Linux distribution based on Debian and known for working with a wide variety of ARM single board computers, is the latest distro joining the "agentic desktop" space. Armbian Hyprland was announced today as its new agentic desktop variant...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Wine-Staging-11.23">Wine-Staging 11.23 Released With Fix For Steam</a></strong><br />
+  摘要：Building off yesterday's release of Wine 11.23 is now Wine-Staging 11.23 with a total of 272 patches over the upstream codebase...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/FFmpeg-oneVPL-Super-Resolution">Intel Contributes oneVPL AI Super Resolution Integration To FFmpeg</a></strong><br />
+  摘要：Intel contributed a new video filter to the upstream FFmpeg library for supporting oneVPL AI Super Resolution for video upscaling on modern Intel graphics hardware...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/New-ReFS-FUSE-Driver-2026">AI &amp; Reverse Engineering Lead To New Linux Driver For Microsoft's ReFS</a></strong><br />
+  摘要：While Microsoft's Resilient File System (ReFS) has been around since Windows Server 2012, more than a decade later there is no widespread support for this NTFS successor on Linux. There is though a new ReFS driver for Linux that's recently begun working in read-only capacity thanks to reverse engineering and the help of Anthropic's Claude Code...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Plasma-6.9-End-November">KDE Plasma 6.9 Lands More Improvements Ahead Of The Holidays</a></strong><br />
+  摘要：Even with various end of year holidays approaching, development work on the KDE Plasma 6.9 desktop hasn't been slowing down. More features and other improvements continued to land this week for Plasma 6.9...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Black-Friday-Week-2026">Reminder: Black Friday Deal &amp; The Unfortunate Ad Network Situation This Year</a></strong><br />
+  摘要：To all Phoronix readers a happy holidays. Just a friendly reminder about the ongoing "Black Friday" special at Phoronix to help support the site after a particularly struggling year while continuing to provide daily Linux hardware reviews and open-source news...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/">CloudBolt wants to show which Kubernetes pods run up the GPU bill</a></strong><br />
+  摘要：A cloud bill can tell you what you spent on GPUs. It&#8217;s less helpful when finance asks which workload drove The post CloudBolt wants to show which Kubernetes pods run up the GPU bill appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/cisa-kev-vulnerability-exposure/">CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed?</a></strong><br />
+  摘要：One of the most important sources of vulnerability intelligence for security teams is CISA&#8217;s Known Exploited Vulnerabilities (KEV) Catalog. It&#8217;s The post CISA adds a flaw to its exploited vulnerabilities list. How fast can you tell if you’re exposed? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/shadow-ai-employee-retention/">Shadow AI is not just a tech problem; it’s a people problem, too</a></strong><br />
+  摘要：Unsanctioned AI use is now a major cybersecurity and governance challenge for organizations. Last year, Gartner estimated that 69% of The post Shadow AI is not just a tech problem; it’s a people problem, too appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/karpathy-claude-code-map/">Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.</a></strong><br />
+  摘要：Andrej Karpathy asked Claude Code to populate a Civilization-style game map with real U.S. data. Seven hours and approximately 45,000 The post Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states. appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li><strong><a href="https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/">2026 Kindle Paperwhite review: Page-turn buttons are back, for a price</a></strong><br />
+  摘要：Kindles are getting costlier faster than they're getting better.</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li><strong><a href="https://lwn.net/Articles/1108900/">Kernel prepatch 7.4-rc4</a></strong><br />
+  摘要：The 7.4-rc4 kernel is out for testing. Linus said: " It's huge. What a surprise. Lots of little fixes all over, with drivers being pretty exactly half of it (gpu and networking showing up as usual, but there's usb, iio, nvme, sound.. you name it). "</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li><strong><a href="https://lwn.net/Articles/1108900/">Kernel prepatch 7.4-rc4</a></strong><br />
+  摘要：The 7.4-rc4 kernel is out for testing. Linus said: " It's huge. What a surprise. Lots of little fixes all over, with drivers being pretty exactly half of it (gpu and networking showing up as usual, but there's usb, iio, nvme, sound.. you name it). "</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/">Scheduling the removal of the kube-proxy IPVS backend</a></strong><br />
+  摘要：The ipvs backend for kube-proxy was an experiment in providing a service proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS API has turned out to be a bad match for the Kubernetes Services API, and the ipvs backend was never able to implement all of the edge cases of Kubernetes Service functionality correctly. In Kubernetes 1.29, the project introduced the nftables backend for kube-proxy, which became GA in 1.33. Part of the plan behind adding the nftables backend was the idea that it would eventually replace both the iptables and ipvs backends. Because the ipvs backend in particular is complex, not 100% feature complete, and architecturally quite different from the other two backends (and thus more work to maintain), Ku…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/">From Working Group to SIG Architecture: spotlight on AI Conformance</a></strong><br />
+  摘要：In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. Introductions Frederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo : I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer since 2015, joining the community just as we were racing toward the 1.0 launch. I started my journey writing the core workload controllers that standardized how applications are orchestrated on Kubernetes. Today, I lead SIG Apps as a Co-chair &amp;a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/">Scaling Kubernetes Workloads with Node Swap</a></strong><br />
+  摘要：Memory is often the first hard limit a Kubernetes cluster hits. Nodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse. These workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt. That idle but resident memory is expensive, and it caps how many pods a node can hold. This is where swap helps. Kubernetes support for running nodes with swap enabled reached General Availability in v1.34, and by backing that swap with fast NVMe solid state drives (SSDs), a node can page out dormant memory and pack in far more pods. This post explains how we benchmarked that approach across three workloads, including CI/CD kernel builds, sandboxed headless browsers, and isolated Python runti…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta/">Kubernetes v1.37: Native Histograms Graduates to Beta</a></strong><br />
+  摘要：I'm excited to announce that native histogram support for Kubernetes metrics is graduating to Beta and is enabled by default in Kubernetes v1.37! Native histograms (previously introduced as Alpha in Kubernetes v1.36 under KEP-5808 ) bring high-resolution, low-cardinality observability to Kubernetes metrics. By adopting Prometheus Native Histograms , Kubernetes components now expose latency and duration metrics with far greater accuracy while significantly reducing telemetry storage and scraping overhead. Why move beyond classic histograms? Since the early days of Kubernetes observability, duration and latency metrics (such as API server request latencies or scheduling durations) have relied on classic Prometheus histograms . Classic histograms require metric authors to define a static list…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
