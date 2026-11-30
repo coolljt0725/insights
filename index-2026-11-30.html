@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-11-30</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-11-30</h1>
+      <span class="meta">2026-11-30 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-11-30</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="http://oldvcr.blogspot.com/2026/11/refurb-weekend-silicon-graphics-fuel.html">Refurb weekend: Silicon Graphics Fuel ... times two</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://gram-editor.com/posts/release-3.6.1/">Gram 3.6.1 released</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://brandur.org/fragments/fork-in-the-road">A <code>fork(2)</code> in the road</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://gamesbymason.com/blog/2026/porting-nyc-to-macos/">I ported my Vulkan game engine to macOS in one day</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/">Why I can't sell you a €1 email inbox</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://bencane.com/posts/2026-11-25-failover-often/">If you want failover to work, use it often</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://kolja.rs/algorithm-d/">A decades-old bug in Knuth's long division</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xetera.dev/article/post-quantum-crypto-is-breaking-gov-censors">Post-quantum cryptography is breaking government censors</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://kyo.iroiro.party/en/posts/why-not-tufte-css/">Would you reconsider your Tufte CSS sidenotes?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://tldraw.dev/blog/a-review-of-design-tool-hover-areas">An exhaustive review of design tool hover areas</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://antonz.org/go-proposals/">Go proposal tracker</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://leanpub.com/quantum-computing-for-software-engineers">I wrote a (free) book on Quantum Computing for Software Engineers</a></strong><br />
+  摘要：Some time ago I received a grant from Unitary Foundation, a non-profit organization supporting open source and other initiatives in quantum computing. As a result, I've written and published a free (or pay-what-you-want) book "Quantum Computing for Software Engineers". I'm not a physicist; my background is software engineering, but I've been working in the quantum computing industry for the last 4.5 years, developing the vertical stack of superconducting quantum computers and quantum-classical hybrid infrastructure. I believe the quantum computing industry needs more professional software engineers, and this book is an attempt to demystify the field. It's being used by some companies/teams as part of onboarding new software engineers. Hope you like it. (related: last year I posted my Pycon…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://just-dashboard.com/">Show HN: Just Dashboard 0.9.1 out, open-source Linux full management dashboard</a></strong><br />
+  摘要：Show HN: Just Dashboard 0.9.1 out, open-source Linux full management dashboard</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/lightspeedstudio/Golden-Phase-Operating-System">Show HN: Golden Phase OS – a bare-metal OS built on four-phase logic</a></strong><br />
+  摘要：Show HN: Golden Phase OS – a bare-metal OS built on four-phase logic</p>
+</li>
+<li>
+<p><strong><a href="https://lore.kernel.org/lkml/20261126150925.2347325-2-sashal@kernel.org/">Please add the agents tree to Linux-next – Sasha Levin</a></strong><br />
+  摘要：Please add the agents tree to Linux-next – Sasha Levin</p>
+</li>
+<li>
+<p><strong><a href="https://jean-roland.github.io/git-krill/">Git Krill – A lean desktop Git client for Linux, Windows and macOS</a></strong><br />
+  摘要：Git Krill – A lean desktop Git client for Linux, Windows and macOS</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/JustVugg/bunshin">Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents</a></strong><br />
+  摘要：Show HN: Bunshin – fork() a running Linux desktop in 100ms, for AI agents</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50686739">Show HN: Operating System x86-64 Written From Scratch</a></strong><br />
+  摘要：hey hn, i made BoltOS ( https:&#x2F;&#x2F;github.com&#x2F;adriantips&#x2F;boltossource ), a 64-bit OS written from scratch in C and x86-64 asm, plus an AArch64 port for the Orange Pi Zero3. i got tired of hobby OS projects stopping at a shell so i kept going until it could actually build its own native binaries and sleep&#x2F;wake properly. right now it has a custom BIOS&#x2F;UEFI bootloader, a 3-pass NASM-syntax assembler, ar, static ELF64 linker, a C compiler&#x2F;preprocessor that outputs x86-64, a ring-3 DOM&#x2F;CSS&#x2F;JS browser, TLS 1.3 with X.509 verification, SSH-2, and a windowed desktop with DOOM and a Game Boy emulator. the hardest part by far was getting ACPI S3 suspend to RAM working without triple faulting on wake—setting CMOS 0x0F to 0xFE so the BIOS knows it&#x27;s a res…</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110302/">Kernel prepatch 7.4-rc5</a></strong><br />
+  摘要：The 7.4-rc5 kernel prepatch is out for testing. A little bit of everything, in other words. Or, to put it more accurately, not so much "little" bit. Nothing looks particularly strange - there's a <em>lot</em> if small fixes for error paths etc. Things those LLM's are so good at catching, and that seldom triggers in reality... But when it triggers, it's oh-so-good to get it right... Please keep testing.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109269/">CachyOS November 2026 release</a></strong><br />
+  摘要：CachyOS , a performance-focused distribution based on Arch Linux , has announced its November&#160;2026 release. Notable changes in this release include a new recovery environment ("cachyos-recovery") for rolling back broken systems, Easy Anti-Cheat (EAC) v2 support for games that require EAC to run, version 2.0.0 of the CachyOS Package Installer, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109268/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (buildah, cifs-utils, cockpit-files, cockpit-machines, container-tools:rhel8, curl, expat, fence-agents, flatpak, fltk, gfs2-utils, gimp:2.8, gnome-remote-desktop, grafana, gstreamer1-plugins-bad-free, java-1.8.0-openjdk, kernel, libgsf, libpcap, librabbitmq, libreoffice, mingw-expat, nginx, nginx:1.24, nginx:1.26, openssh, php8.4, php:7.4, php:8.2, podman, python-oauthlib, qt5-qt3d, rpm, rsync, skopeo, thunderbird, unbound, vim, xdg-desktop-portal, xfsprogs, and xorg-x11-server-Xwayland), Debian (anope, gpgme1.0, kernel, kitty, krb5, libeot, libgd2, linux-6.12, needrestart, network-manager-iodine, postfixadmin, python-django, ruby3.1, ruby3.3, sympa, and webkit2gtk), Fedora (aws, clamav, dash, fontconfig, fzf, mariadb-connector-c, maturin, mi…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1108909/">Seven stable kernels for Monday</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the 7.3.6 , 6.18.65 , 6.12.119 , 6.6.163 , 6.1.193 , 5.15.226 , and 5.10.275 stable kernels. Each of these contains quite a few patches throughout the tree&mdash;6.12.119 has the fewest with more than 1,700 patches, while 6.6.163 has more than 3,300. Users are advised to upgrade.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110302/">Kernel prepatch 7.4-rc5</a></strong><br />
+  摘要：The 7.4-rc5 kernel prepatch is out for testing. A little bit of everything, in other words. Or, to put it more accurately, not so much "little" bit. Nothing looks particularly strange - there's a <em>lot</em> if small fixes for error paths etc. Things those LLM's are so good at catching, and that seldom triggers in reality... But when it triggers, it's oh-so-good to get it right... Please keep testing.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109269/">CachyOS November 2026 release</a></strong><br />
+  摘要：CachyOS , a performance-focused distribution based on Arch Linux , has announced its November&#160;2026 release. Notable changes in this release include a new recovery environment ("cachyos-recovery") for rolling back broken systems, Easy Anti-Cheat (EAC) v2 support for games that require EAC to run, version 2.0.0 of the CachyOS Package Installer, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109268/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (buildah, cifs-utils, cockpit-files, cockpit-machines, container-tools:rhel8, curl, expat, fence-agents, flatpak, fltk, gfs2-utils, gimp:2.8, gnome-remote-desktop, grafana, gstreamer1-plugins-bad-free, java-1.8.0-openjdk, kernel, libgsf, libpcap, librabbitmq, libreoffice, mingw-expat, nginx, nginx:1.24, nginx:1.26, openssh, php8.4, php:7.4, php:8.2, podman, python-oauthlib, qt5-qt3d, rpm, rsync, skopeo, thunderbird, unbound, vim, xdg-desktop-portal, xfsprogs, and xorg-x11-server-Xwayland), Debian (anope, gpgme1.0, kernel, kitty, krb5, libeot, libgd2, linux-6.12, needrestart, network-manager-iodine, postfixadmin, python-django, ruby3.1, ruby3.3, sympa, and webkit2gtk), Fedora (aws, clamav, dash, fontconfig, fzf, mariadb-connector-c, maturin, mi…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1108909/">Seven stable kernels for Monday</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the 7.3.6 , 6.18.65 , 6.12.119 , 6.6.163 , 6.1.193 , 5.15.226 , and 5.10.275 stable kernels. Each of these contains quite a few patches throughout the tree&mdash;6.12.119 has the fewest with more than 1,700 patches, while 6.6.163 has more than 3,300. Users are advised to upgrade.</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-rc5-Released">Linux 7.4-rc5 Released: "Another Huge RC" With All The AI Activity</a></strong><br />
+  摘要：Linux 7.4-rc5 is now available and the stable Linux 7.4 kernel release will hopefully be out in three weeks...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-Security-Bugs-Doc">Linux Overhauls Documentation For Reporting Kernel Security Bugs</a></strong><br />
+  摘要：Merged minutes ago ahead of the Linux 7.4-rc5 release due out later today is an overhaul to the documentation on reporting kernel security bugs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVDRIVER-0.1">AI Generated, Reverse Engineered NVDRIVER v0.1 Released With Lofty Goals</a></strong><br />
+  摘要：In addition to the official NVIDIA Linux graphics driver stack that is with modern open-source kernel modules and the rest of the stack proprietary, the upstream but featured limited Nouveau kernel driver, and the in-development but not yet complete Rust-written Nova driver, there is now yet another NVIDIA Linux driver option... NVDRIVER is reverse engineered with the help of AI and Rust-based while promising great performance -- in some cases even better than the official NVIDIA driver -- and drop-in compatibility with NVIDIA user-space libraries and also supporting the very latest GPUs all the way back through pre-GSP NVIDIA graphics processors...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-System76-Thelio-Prime">Linux 7.4's I/O Performance Gains Shown On The System76 Thelio Prime</a></strong><br />
+  摘要：With the recently redesigned System76 Thelio Prime AMD-powered SFF PC, I ran some benchmarks exploring the performance of the upcoming Linux 7.4 kernel on this Linux desktop computer...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-GAIA-0.27">AMD Releases GAIA 0.27 With gaiacpp Lightweight Alternative To Python Code</a></strong><br />
+  摘要：AMD released GAIA 0.27 this weekend as the newest version of their "Generative AI is Awesome" project for building AI agents on your PC whether it's Windows, Linux, or macOS...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/RenkuOS-AI-Haiku-Vulkan">AI Fueled Fork Of Haiku OS Working On Vulkan Support</a></strong><br />
+  摘要：RenkuOS was forked from the BeOS-inspired Haiku operating system in September. Renku is leveraging AI for speeding up development of this operating system and expanding the range of hardware supported, etc. It's now working on improved Vulkan support among other activities...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Snapdragon-X2E-USB4-Firmware">Snapdragon X2 Elite USB4 Router Firmware Upstreamed To linux-firmware.git</a></strong><br />
+  摘要：Upstreamed today to linux-firmware.git is the initial USB4 router firmware for the Qualcomm Snapdragon X2 Elite "Glymur" USB4 router firmware...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/digiKam-9.2-Released">digiKam 9.2 Released With Natural Language Search</a></strong><br />
+  摘要：For those using the KDE/Qt-aligned digiKam photo manager/editor, digiKam 9.2 is out today as the project's latest feature release...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li><strong><a href="https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/">Review: VisionQuest is a satisfying end to WandaVision trilogy</a></strong><br />
+  摘要：Clever production design, wry humor, and stellar performances make this a worthy MCU addition.</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/attribute-aws-ai-spend/">Three AI agents share one IAM role. Which one ran up the bill?</a></strong><br />
+  摘要：Since April, AWS has been able to charge Bedrock inference to an IAM user or role, so Cost Explorer can The post Three AI agents share one IAM role. Which one ran up the bill? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agent-data-reliability/">Why giving AI agents more data can actually make them less reliable</a></strong><br />
+  摘要：There’s a common assumption in agent design: If the model can read everything, give it everything. Load the wiki, the The post Why giving AI agents more data can actually make them less reliable appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/">Kubernetes v1.38 Sneak Peek</a></strong><br />
+  摘要：As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health. This blog post outlines some of the planned changes for the Kubernetes v1.38 release that the release team feels you should be aware of for the continued maintenance of your Kubernetes environment and keeping up to date with the latest changes. The information listed below is based on the current status of the v1.38 release and may change before the actual release date. Deprecations and removals for Kubernetes v1.38 kubectl: WebSocket opt-out environment variables removed kubectl has used WebSockets instead of SPDY by default for kubectl exec , attach and cp since v1.30, and for kubectl port-forward …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/">The Shift to cgroup v2 in Kubernetes: What You Need to Know</a></strong><br />
+  摘要：In Linux, cgroups (control groups) are a kernel feature used for managing system resources. Kubernetes uses cgroups to allocate resources like CPU and memory to containers, ensuring that applications run smoothly without interfering with each other. With the release of Kubernetes v1.31, support for v1 cgroup management moved into maintenance mode . Support for v2 cgroup management has been stable since Kubernetes v1.25. Compared with cgroup v1, cgroup v2 provides a single unified hierarchy, a more consistent interface, and a stronger foundation for resource isolation and modern resource-management features. Deprecation of cgroup v1 Kubernetes has deprecated cgroup v1 . Starting with Kubernetes v1.35, failCgroupV1 defaults to true , so the kubelet does not start on a cgroup v1 node by defau…</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/why-physical-ai-depends-open-source-foundation">Why physical AI depends on an open source foundation</a></strong><br />
+  摘要：From autonomous mobile robots and industrial equipment to drones, intelligent vehicles, and edge devices, AI is increasingly being embedded into machines that perceive, reason, and act in the physical world. This emerging category, often referred to as physical AI, is creating new opportunities for businesses to apply AI in environments where software doesn't just generate an answer. It helps machines perceive their environment, make decisions, and act on those decisions. A physical AI system doesn't operate on its own. Even if a device has AI onboard, behind the device are the software, netw</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/how-law-firm-used-ansible-playbooks-cut-global-server-deployment-times-30-minutes">How a law firm used Ansible Playbooks to cut global server deployment times to 30 minutes</a></strong><br />
+  摘要：When multi-hour server builds and manual ticketing queues threatened to slow down global operations, a law firm needed a way to scale up its infrastructure without overwhelming its lean engineering team. Modernizing its IT environment and aligning with industry standards required a fresh approach to operations.By adopting Red Hat Ansible Automation Platform, the organization shifted to a Configuration as Code (CaC) strategy for its global infrastructure. This transition eliminated operational bottlenecks, modernized workflows, and established a scalable framework for enterprise automation.Acce</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/futurum-research-study-why-97-percent-enterprise-it-teams-cannot-survive-cloud-cutoff">Futurum Research study: Why 97 percent of enterprise IT teams cannot survive a cloud cutoff</a></strong><br />
+  摘要：Technology leaders rank digital sovereignty among their highest operational priorities, according to a new global research report, “Sovereignty is Control, Not Location” from Futurum Research. They assign dedicated executive roles, set up governance committees, and track compliance rules across borders. The study, sponsored by Red Hat, surveyed 1,940 technology and risk decision-makers across 28 countries in July and August 2026. The survey covered North America, EMEA, Asia-Pacific, and Latin America, spanning six industries: financial services, public sector and defense, healthcare and li</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/17/is-your-opentelemetry-pipeline-becoming-a-performance-bottleneck/">Is your OpenTelemetry pipeline becoming a performance bottleneck?</a></strong><br />
+  摘要：At Cloud Native Days Austria 2026, I presented a talk called How to Defeat OTel’s Silent Killer: The Performance Overhead, exploring a problem that is easy to overlook when building observability pipelines: the cost of collecting...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/11/introducing-cncf-user-groups-long-lived-homes-for-end-user-collaboration/">Introducing CNCF User Groups: Long-lived homes for End User collaboration</a></strong><br />
+  摘要：The CNCF End User Community is launching its User Group Program at KubeCon + CloudNativeCon North America. These are long-lived groups, each built around an industry vertical or problem domain, that serves the common need of...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/announcements/2026/11/11/meta-wins-cncf-end-user-case-study-contest-for-accelerating-ai-infrastructure-deployments-from-hours-to-minutes/">Meta Wins CNCF End User Case Study Contest for Accelerating AI Infrastructure Deployments From Hours to Minutes</a></strong><br />
+  摘要：Using Argo CD and Kargo, Meta is building a GitOps platform to streamline application delivery across 100 Kubernetes clusters supporting AI research and inference Key Highlights SALT LAKE CITY – KubeCon + CloudNativeCon North America 2026...</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
