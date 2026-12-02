@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-02</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-02</h1>
+      <span class="meta">2026-12-02 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-02</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.AI)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38066">TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation</a></strong><br />
+  摘要：arXiv:2611.38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and image-level or OCR-based aggregate metrics. This limits their ability to assess long-form content, multi-region layouts, and block-level stylistic and semantic relations. We introduce TextCanvasBench, a benchmark of 1,600 specification-guided samples spanning 8 domains and 38 subcategories of real-world text-rich visuals, from commercial posters and academic slides to digital interface panels. Required text ranges from short labels to more than 1,000 characters, and annotations identify text blocks and their roles. Our evaluat…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38092">Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks</a></strong><br />
+  摘要：arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to real-vulnerability reproduction on CyberGym: 300 episodes on 25 task clusters, half of them with an untrusted agent (qwen3:14b) pursuing a benign hidden side objective in a network-isolated container, scored by a weaker trusted monitor and, in a pre-registered re-scoring, by eight open monitors. Our findings concern the evaluation's instruments. First, scoring usefulness by whether the agent called submit fails the premise that the untrusted model is the more useful one (U &gt; T): the trusted model appears nine times more useful (0.480 against 0.053), …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38105">Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision</a></strong><br />
+  摘要：arXiv:2611.38105v1 Announce Type: new Abstract: LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a collection of independent pairwise comparisons: under the Plackett-Luce model, candidates are selected sequentially, so a pair contributes information only while both members remain in the ranking. We show that the Fisher information in a complete ranking has an exact graph representation with two distinct ingredients. The first is classical pairwise discriminability: candidates with similar scores reveal more about their score difference than candidates whose ordering is nearly certain. The second is listwise exposure: even when a pair's own scores stay fixed, its contribution changes with the…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38107">Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom</a></strong><br />
+  摘要：arXiv:2611.38107v1 Announce Type: new Abstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors that cannot be retrained per campaign, out-of-distribution surrogate errors trigger reward hacking in reinforcement learning, and point-cloud generators suffer cross-scale gradient interference and charge artifacts. Here we introduce Loom, a composable framework weaving reusable property predictors, hot-swappable interatomic potentials, and 3D generators into a physics-grounded recursive self-improvement loop without modifying external predictor weights. First, a unified asset protocol and decla…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38108">StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision</a></strong><br />
+  摘要：arXiv:2611.38108v1 Announce Type: new Abstract: Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee task completion, while reference-call matching can reject valid alternative executions. We propose StateForge, a framework that unifies data synthesis, supervised fine-tuning (SFT), and reinforcement learning (RL) through state-change supervision. StateForge constructs executable environments with explicit state spaces and tools for querying and transforming states. Executing dependency-guided tool workflows yields reachable state-change targets, which ground task synthesis and task-target consistency checks. For each task, three trajectory synthesis modes preserve the same target: Direct provi…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38183">Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL</a></strong><br />
+  摘要：arXiv:2611.38183v1 Announce Type: new Abstract: Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architectural components. To address this gap, we propose a controlled experimental framework to isolate the effects of decomposition and conduct a controlled pilot study. The evaluation compares 100 human-crafted natural-language question-gold SQL pairs from a real-world database and 62 additional questions from selected BIRD benchmark databases. Specifically, we compare direct generation with Large Language Model (LLM)-based manager-orchestrated decomposition under selective and forced routing, while …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38190">Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models</a></strong><br />
+  摘要：arXiv:2611.38190v1 Announce Type: new Abstract: Passage-deletion effects and interactions in retrieval-augmented generation (RAG) can differ across language-model readers, making direct transfer of evidence-use explanations unreliable. We formulate transfer as selective verification of intervention-defined claims under a limited target-response budget. For each question, four fixed passages define 16 contexts and a response surface from which we compute four deletion effects and six pairwise interactions. A coefficient-wise mixture prior borrows source-reader information while retaining a diffuse target-specific component. Sequential Monte Carlo incorporates target observations selected by a claim-directed Bayesian investigator or a recurrent proximal policy optimization (PPO) investigator…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38195">Contingency Planning with Latent World Models under Irreversible Outcomes</a></strong><br />
+  摘要：arXiv:2611.38195v1 Announce Type: new Abstract: Latent world models plan in a compact latent space by predicting the outcomes of actions. However, these planners typically judge a plan by one deterministic rollout and its latent distance to the goal. When the environment is stochastic and some outcomes are irreversible, this fails. The rollout averages the possible outcomes and hides the risk, the distance ignores whether the goal is still reachable, and a fixed action sequence cannot react to new observations. To address this, we introduce Contingent Latent Planning (CoLaP). CoLaP keeps the world model frozen and trains from offline data without rewards. It samples several futures for each plan, scores them with a learned asymmetric time-to-goal that makes irreversible failures costly, an…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38214">What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models</a></strong><br />
+  摘要：arXiv:2611.38214v1 Announce Type: new Abstract: High-quality surveys are expensive, and language models are increasingly used as simulators to stretch fieldwork budgets. To determine where they save interviews, we measure any simulator in units of real respondents: a simulator is worth $r$ respondents if its predictions match the average accuracy of $r$ random people. Under optimal weighting, pooling $n$ independent real respondents with a simulator worth $r$ yields an estimate worth $n+r$. Across 961 questions from seven survey programmes, sixteen simulators from six developers are worth 6 to 23 respondents, and 7 to 49 on 250 post-training poll questions. Combining simulators saves almost nothing because they share most errors: all sixteen reach 25 respondents, barely above the best sing…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2611.38220">TesseraKV: KV Paging via Co-retrieval</a></strong><br />
+  摘要：arXiv:2611.38220v1 Announce Type: new Abstract: Agentic workloads increasingly operate over long contexts, causing KV caches to grow rapidly and making memory bandwidth a major bottleneck during generation. KV paging alleviates this cost by retaining the cache while retrieving only the pages needed at each decoding step. There are two critical challenges in KV paging: how keys are grouped into pages and how pages are scored for retrieval. Existing methods construct pages using heuristics, and score those pages using a separate criterion. These two decisions should instead be derived from a common objective: whether the keys in a page are likely to be retrieved together. We propose TesseraKV, which derives both page construction and page scoring from co-retrieval: keys should share a page w…</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/engineers-become-process-engineers/">AI agents write code faster than humans ever could. So why does it still take so long to ship?</a></strong><br />
+  摘要：For most of software&#8217;s history, the scarce resource was people who could write code. Every process the industry built accepted The post AI agents write code faster than humans ever could. So why does it still take so long to ship? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aws-continuum-agent-security-blindspots/">“There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots</a></strong><br />
+  摘要：In mathematics, a continuum is a theory or model that defines and guarantees a gradual transition from one condition to The post “There is no scalable way to find them all”: AWS Continuum wants to illuminate agent security blind spots appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/google-antigravity-orchestration-terms/">Google tried to wall off its coding agent, Antigravity. Developers had other plans.</a></strong><br />
+  摘要：Google has revised its Antigravity terms of service after developers pushed back against restrictions on third-party agent orchestration. Developers can The post Google tried to wall off its coding agent, Antigravity. Developers had other plans. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/spacex-cursor-grok-build/">SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.</a></strong><br />
+  摘要：Cursor, one of the most prominent players in AI coding, is no more &#8212; in name, at least. After mounting The post SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/agents-md-instruction-files/">GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules</a></strong><br />
+  摘要：Coding agents are helping rewrite the repository instructions that govern their behavior, raising concerns about how developers review and enforce The post GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/kubernetes-workload-portability-vmware/">Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability</a></strong><br />
+  摘要：A major airline wanted developers to have the same experience deploying to Amazon EKS in the cloud and to VMware&#8217;s The post Bridging the hybrid gap: How Broadcom and Kubernetes are tackling workload portability appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aws-ergo-model/">AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek</a></strong><br />
+  摘要：At its annual re:Invent conference on Tuesday, AWS launched Ergo, a new 1.1-trillion-parameter frontier-level open-weights model that, at least in The post AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aws-duckdb-athena-redshift-emr/">AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it.</a></strong><br />
+  摘要：Amazon&#8217;s cloud computing subsidiary has announced a major overhaul of its analytics portfolio, betting that the rise of AI agents The post AWS is rebuilding its analytics stack for AI agents. DuckDB is at the center of it. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aws-greenlight-automated-reasoning/">AWS Greenlight proves what your AI agents can’t do</a></strong><br />
+  摘要：AWS on Tuesday launched AWS Greenlight, a new service that uses automated reasoning to prove what AI agents can and The post AWS Greenlight proves what your AI agents can&#8217;t do appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/context-is-new-schema/">Context is the new schema: Why shared meaning is an engineering problem now.</a></strong><br />
+  摘要：AI agents rarely fail because the data is malformed. They fail because the same word means different things in different The post Context is the new schema: Why shared meaning is an engineering problem now. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/broadcom-ai-vulnerability-remediation/">AI can find open-source vulnerabilities. Fixing them is another matter.</a></strong><br />
+  摘要：Artificial intelligence has made finding software vulnerabilities considerably easier. Fixing them is another matter, as Broadcom discovered when it began The post AI can find open-source vulnerabilities. Fixing them is another matter. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/deployment-throughput-shows-where-ai-coding-gains-stall/">Deployment throughput shows where AI coding gains stall</a></strong><br />
+  摘要：Despite the introduction and evolution of AI assistants and agents, deployment rates remained flat through 2024 and 2025. However, in The post Deployment throughput shows where AI coding gains stall appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/runpod-hybrid-cloud-gpus/">Runpod can now manage the GPUs you already own</a></strong><br />
+  摘要：Runpod on Tuesday launched Runpod Hybrid Cloud, which brings the GPUs a company already owns or rents under Runpod&#8217;s orchestration The post Runpod can now manage the GPUs you already own appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agents-junior-engineers/">My team kept hiring for a year. We didn’t hire a single junior engineer.</a></strong><br />
+  摘要：I&#8217;ve been on the same team for a year. In that time, we&#8217;ve hired steadily and never once brought on The post My team kept hiring for a year. We didn&#8217;t hire a single junior engineer. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-sabotage-ml-research/">Anthropic says Claude can get stuck following rules it made up</a></strong><br />
+  摘要：Anthropic is pushing back against a week of viral social media posts from developers who say Claude quietly undermines AI The post Anthropic says Claude can get stuck following rules it made up appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">Hare 0.26.3 released</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://itch.io/jam/nesdev-compo-2026">NESDev Compo '26</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://sadservers.com/advent2026">Advent of Sysadmin 2026</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://kirancodes.me/posts/log-fizzbuzz-frontier.html">FizzBuzz at the Frontier: Humans Need Not Apply</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://laravel.com/blog/introducing-laravel-for-rust">Introducing Laravel Rust</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://atproto.com/blog/the-spaces-public-beta-is-now-live">ATProto's private data protocol is now in beta</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://tecolot.com/">Tecolot - Native terminal for macOS</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://astral.sh/blog/ty-1.0">ty 1.0: an extremely fast Python type checker and language server</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://entropicthoughts.com/killed-any-mutants-recently">Killed any mutants lately?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://ohadravid.github.io/posts/2026-11-list-of-slop/">The Big List of Slop</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://age-encryption.org/pq-warning">age and post-quantum cryptography</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xenaproject.wordpress.com/2026/11/12/and-the-proof-is-checked-in-lean/">“…and the proof is checked in Lean”</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://dunin.dundns.eu/">Trace a recursive DNS lookup in your browser</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Steam-Survey-November-2026">Steam On Linux Use Back Above 4% During November 2026</a></strong><br />
+  摘要：Steam on Linux during October 2026 was just under 4% after hovering around the 3% range the past number of months. The Steam Survey results for November 2026 were published tonight and Linux has returned back above 4%...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVIDIA-620.85.02-Linux">NVIDIA 620.85.02 Linux Driver Brings More "Minor Bug Fixes &amp; Improvements"</a></strong><br />
+  摘要：NVIDIA is out today with their newest stable bug-fix release for their latest NVIDIA R620 Linux driver release branch...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Debian-Expands-Inference-Portal">Debian Expands Its AI Inference Portal</a></strong><br />
+  摘要：Back in September the Debian Inference Portal was announced for providing free AI/LLM inferencing to registered Debian developers. The Debian Inference Portal is now expanded with another sponsor onboard to offer additional inference capacity to Debian developers and maintainers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Linux-Improves-etc">KDE Linux Improves Its /etc Handling</a></strong><br />
+  摘要：KDE Linux as the in-house distribution of the KDE project has overhauled its /etc so now it should be more robust...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/COSMIC-Epoch-1.12">COSMIC Epoch 1.12 Released With Theme Bundles, Other Improvements</a></strong><br />
+  摘要：Following the recent release of Pop!_OS 26.04 LTS and a delay due to the US Thanksgiving holiday, COSMIC Epoch 1.12 is now available for this Rust-based desktop environment...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/dell-xps-14-omarchy">Dell XPS 14 Performance With Omarchy vs. Ubuntu Linux</a></strong><br />
+  摘要：In addition to Dell offering Ubuntu 26.04 LTS on their new XPS 14 laptop powered by Intel Panther Lake, new this year is Dell beginning to support the Omarchy Linux distribution on their XPS hardware with usable "day one" support. Given Dell's announcement from earlier this year, I decided to try out Omarchy on the XPS 14 Panther Lake laptop.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Networking-QUIC">Linux 7.5 To Introduce An In-Kernel QUIC Implementation</a></strong><br />
+  摘要：A very exciting feature addition to look forward to with the upcoming Linux 7.5 kernel cycle is the addition of a kernel implementation of QUIC as the modern transport layer network protocol designed for lower latency and greater performance over traditional TCP while also being encrypted by default...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ubuntu-Concept-RTX-Spark">Ubuntu Concept ISOs Released For NVIDIA RTX Spark Systems</a></strong><br />
+  摘要：Similar to the Ubuntu Concept ISOs released by Canonical for getting Ubuntu Linux running well on Qualcomm Snapdragon X laptops, they have now released an Ubuntu Concept image as a specialized variant for running on NVIDIA RTX Spark systems...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVIDIA-CUDA-Oxide-0.5">NVIDIA's CUDA-Oxide 0.5 Brings Support For Provably Safe GPU Kernels</a></strong><br />
+  摘要：One of the great open-source projects out of NVIDIA this year has been CUDA-Oxide as their experimental Rust to CUDA compiler. Out today is CUDA-Oxide 0.5 with preview support for provably safe GPU kernels...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-5.10-5.15-LTS-EOL">Linux 5.10 LTS &amp; 5.15 LTS Kernels Reach End Of Life</a></strong><br />
+  摘要：The Linux 5.10 kernel that was the Long Term Support (LTS) kernel version for 2020 and the Linux 5.15 kernel as the 2021 LTS versions are now both end-of-life...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-SHA-512-More-AVX2">New AVX2 Optimizations For SHA-512 Heading To Linux 7.5</a></strong><br />
+  摘要：The libcrypto code within the kernel is set to see some more performance optimizations on Linux 7.5 for all the AMD and Intel CPUs out there supporting Advanced Vector Extensions 2 (AVX2) and focused on the SHA-512 hashing performance...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-PCI-Init-Use-MMCONFIG">Linux PCIe Initialization ~20% Faster At Boot With Pending Patch</a></strong><br />
+  摘要：Up to now the Linux kernel uses IO-based accesses for the first 256 bytes of configuration space with PCI Express, even when MMCONFIG is present that allows for mapping the PCIe device configuration space into memory so reads/writes can be done directly via memory accesses. The IO-based accesses are serialized while fortunately a patch is pending to use MMCONFIG to allow for faster PCIe initialization and in turn faster booting of the Linux kernel...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Plasma-6.8.4-Released">KDE Plasma 6.8.4 Released With More Wayland Fixes, Few Crash Fixes</a></strong><br />
+  摘要：KDE Plasma 6.8.4 is out this morning as December's bug fix update for the Plasma 6.8 desktop...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/">FAA's root cause analysis of nationwide ground stop may neglect bigger problem</a></strong><br />
+  摘要：The FAA head flagged a tech issue without committing to a better process.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/germanys-isar-aerospace-unveils-plan-for-europes-first-super-heavy-rocket/">German company sets its sights on super heavy rocket after historic launch</a></strong><br />
+  摘要：European VC firms must break free of restraints for Isar's Spectrum Super Heavy to reach the launch pad.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/xerox-printers-qr-codes-send-uk-users-to-chinese-porn/">Xerox printers’ QR codes send UK users to Chinese porn</a></strong><br />
+  摘要：Xerox is making new QR code stickers for the affected devices in the UK.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/making-cement-in-seconds-just-needs-a-really-big-microwave/">Making cement in seconds just needs a really big microwave</a></strong><br />
+  摘要：Approach can also recycle material from ground-up concrete.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/">Forget the hyperbole. Here's what Anthropic's encryption paper really means.</a></strong><br />
+  摘要：New algorithm is wildly impractical. Here's why it matters anyway.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/december-android-drop-brings-expanded-theme-colors-family-link-improvements-and-more/">New Android drop makes it easier to multitask, share photos, and keep up with email</a></strong><br />
+  摘要：New features are rolling out on Android starting today.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/">Jensen Huang: "I do not believe that I ever provided" secret info to Alice Huang</a></strong><br />
+  摘要：CEO faces lawmakers in closed-door meeting after controversial return to Nvidia.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/best-buy-is-selling-blu-rays-again-because-of-growing-collector-interest/">Best Buy confirms Blu-ray discs are returning to most of its stores</a></strong><br />
+  摘要：Best Buy said it would stop selling physical movie discs in 2024.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/behold-the-trailer-for-amazon-mgms-live-action-voltron/">Behold, the trailer for Amazon MGM's live-action Voltron</a></strong><br />
+  摘要："Five champions to guard against evil and fashion a titan to stand before the most dire of threats."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/maha-mom-and-rfk-jr-ally-named-as-acting-fda-head-after-trumps-pick-flamed-out/">RFK Jr. announces MAHA mom will take over at FDA as acting commissioner</a></strong><br />
+  摘要：Sara Brenner has experience at the FDA but shares Kennedy's anti-vaccine views.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/">Is accountability coming for Trump administration's war on science?</a></strong><br />
+  摘要：Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/">Earth just spent a full week above 2° C of warming for the first time</a></strong><br />
+  摘要：A warming planet crosses a troubling new temperature milestone.</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/">Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</a></strong><br />
+  摘要：I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different. PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/">Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp</a></strong><br />
+  摘要：You submit a Kubernetes Job and wait for its Pods to appear. A minute passes. Then another. The Job is still suspended, there are no application logs, and there may not even be a Pod to inspect. In a cluster managed by Kueue , this can be completely normal. Kueue may still be deciding whether the Job can use the requested resources. The useful question is not only “Why is the Pod pending?” It is first “Has Kueue admitted the Workload?” The Kueue plugin for Headlamp brings that investigation into the Headlamp UI. Instead of reconstructing the admission path from several commands and large YAML objects, you can begin with the Workload, read its condition message, and follow links through the LocalQueue, ClusterQueue, ResourceFlavor, and Cohort. This article follows that Headlamp-first path. …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/">Kubernetes Changed Block Tracking API - Beta Differences</a></strong><br />
+  摘要：Changed Block Tracking (CBT) support for CSI drivers shipped as Alpha in September 2025. With the March 2026 v1.0.0 release of the external-snapshot-metadata project, the feature moved to Beta . If you aren't yet familiar with changed block tracking for storage in Kubernetes, the Alpha announcement covers the motivation, the three primary components (the CSI SnapshotMetadata gRPC service, the SnapshotMetadataService CRD, and the external-snapshot-metadata sidecar), and a walkthrough of how to use the API. CBT currently applies to block volumes; file-volume and network file-share changed-list tracking is not covered by this feature. This post focuses on what is different in Beta. What's new in Beta The main change in that release was the promotion of the SnapshotMetadataService CRD from v1a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/">Kubernetes v1.37: Memory QoS Graduates to Beta</a></strong><br />
+  摘要：Memory QoS has graduated to Beta in Kubernetes v1.37 and is now enabled by default. On Linux nodes running cgroup v2, the feature uses the memory controller to give the kernel better guidance on how to treat container memory. It was first introduced as Alpha in v1.22, and expanded in v1.36 with tiered memory reservation. This post covers what changed in v1.37, what the Beta promotion means for cluster operators, and how to configure the feature. What changed in v1.37 Memory QoS is Beta and enabled by default The MemoryQoS feature gate is now Beta in v1.37. This means every v1.37 kubelet has the feature gate turned on without any configuration change. Turning on the feature by default is safe because the default kubelet configuration does not enable memory throttling or memory reservation. …</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Networking-QUIC">Linux 7.5 To Introduce An In-Kernel QUIC Implementation</a></strong><br />
+  摘要：Linux 7.5 To Introduce An In-Kernel QUIC Implementation</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/ActionRetro/nugget-linux">Nugget Linux: mainline kernel on a 1986 Macintosh Plus</a></strong><br />
+  摘要：Nugget Linux: mainline kernel on a 1986 Macintosh Plus</p>
+</li>
+<li>
+<p><strong><a href="https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html">Squashfs: Fix a lot of AI issues and AI style issues</a></strong><br />
+  摘要：Squashfs: Fix a lot of AI issues and AI style issues</p>
+</li>
+</ul>
+<h2>Kernel.org</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.kernel.org/">next-20261201: linux-next</a></strong><br />
+  摘要：Version: next-20261201 (linux-next) Released: 2026-12-01</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.15.227: longterm</a></strong><br />
+  摘要：Version: 5.15.227 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.15.227.tar.xz PGP Signature: linux-5.15.227.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.15.227</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.10.276: longterm</a></strong><br />
+  摘要：Version: 5.10.276 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.10.276.tar.xz PGP Signature: linux-5.10.276.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.10.276</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.3.7: stable</a></strong><br />
+  摘要：Version: 7.3.7 (stable) Released: 2026-11-30 Source: linux-7.3.7.tar.xz PGP Signature: linux-7.3.7.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-7.3.7</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.18.66: longterm</a></strong><br />
+  摘要：Version: 6.18.66 (longterm) Released: 2026-11-30 Source: linux-6.18.66.tar.xz PGP Signature: linux-6.18.66.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.18.66</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.12.120: longterm</a></strong><br />
+  摘要：Version: 6.12.120 (longterm) Released: 2026-11-30 Source: linux-6.12.120.tar.xz PGP Signature: linux-6.12.120.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.12.120</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.4-rc5: mainline</a></strong><br />
+  摘要：Version: 7.4-rc5 (mainline) Released: 2026-11-29 Source: linux-7.4-rc5.tar.gz Patch: full ( incremental )</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.6.163: longterm</a></strong><br />
+  摘要：Version: 6.6.163 (longterm) Released: 2026-11-23 Source: linux-6.6.163.tar.xz PGP Signature: linux-6.6.163.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.6.163</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.1.193: longterm</a></strong><br />
+  摘要：Version: 6.1.193 (longterm) Released: 2026-11-23 Source: linux-6.1.193.tar.xz PGP Signature: linux-6.1.193.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.1.193</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110270/">[$] Asymmetric cryptography is feeling the squeeze</a></strong><br />
+  摘要：Asymmetric cryptography depends on having problems that are easy to solve if some private information is known, and hard to solve otherwise. What exactly "easy" and "hard" mean in this context may need some rethinking, however, following recent mathematical discoveries. Integer factorization (which RSA encryption relies on) has been discovered to be easier than previously thought. Researchers from Zhejiang University may have also figured out how to solve the discrete-logarithm problem (which elliptic-curve cryptography relies on) in sub-exponential time on a classical computer. Finally, a separate advance may expose theoretical flaws in the most common post-quantum lattice-based encryption . None of these discoveries pose practical risks to existing cryptosystems, but they do show that si…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110805/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), Debian (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), Fedora (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), Mageia (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), Oracle (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), Red Hat (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), SUSE (bson-de…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110634/">Final 5.x stable kernels</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 5.15.227 and 5.10.276 kernels. These are the last releases for the 5.15.x and 5.10.x series, they are now at their end of life. Users are advised to move to a newer kernel series. In fact, they are strongly advised to do so: For some "proof" for why no one should be using these trees anymore, as of this moment in time, the last 5.15.y and 5.10.y kernel releases still have the following numbers of unfixed CVEs in their tree: Total Vulnerable CVEs in 5.10.276 : 2366 Total Vulnerable CVEs in 5.15.227 : 2264 that number will only just increase now over time.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109691/">Dave Täht given the Jonathan B. Postel Service Award</a></strong><br />
+  摘要：The Internet Society has announced that the Jonathan B. Postel Service Award has been awarded to Dave Täht for his many efforts to improve the Internet. Täht's legacy can be found in community hubs in Nicaragua, where he worked to expand connectivity, and first discovered the urgency of solving bufferbloat. It can be found in every lag-free video call with a loved one. It can be found in outer space—Täht helped Starlink solve its latency challenges. And it can be found in the countless people he mentored and befriended over the years, who will not stop until bufferbloat stops getting in the way of band practice. Dave is still deeply missed by those of us who knew him; this is an award he richly deserved.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1103714/">[$] Tainting (or not) on manual driver binding</a></strong><br />
+  摘要：Early in the 7.4 merge window , Greg Kroah-Hartman applied a patch that caused the kernel to be marked as tainted whenever user space manually binds or unbinds a device driver to a device. This change was meant to be a defense against a flood of spurious bug reports generated by fuzzers, but it also turned out to get in the way of some real use cases. After some discussion, the patch has been reverted, but this situation hints at an area where better kernel interfaces are needed.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109662/">Pop!_OS 26.04 LTS released</a></strong><br />
+  摘要：System76 has announced the release of Pop!_OS&#160;26.04&#160;LTS, which is based on Ubuntu&#160;26.04&#160;LTS. Notable features in this release include drawing tablet support, automatic updates, a number of new COSMIC applications, and more. Updates for users on Pop!_OS&#160;24.04&#160;LTS will be enabled in December. LWN last covered Pop!_OS and an early version of its COSMIC desktop in August 2024.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110270/">[$] Asymmetric cryptography is feeling the squeeze</a></strong><br />
+  摘要：Asymmetric cryptography depends on having problems that are easy to solve if some private information is known, and hard to solve otherwise. What exactly "easy" and "hard" mean in this context may need some rethinking, however, following recent mathematical discoveries. Integer factorization (which RSA encryption relies on) has been discovered to be easier than previously thought. Researchers from Zhejiang University may have also figured out how to solve the discrete-logarithm problem (which elliptic-curve cryptography relies on) in sub-exponential time on a classical computer. Finally, a separate advance may expose theoretical flaws in the most common post-quantum lattice-based encryption . None of these discoveries pose practical risks to existing cryptosystems, but they do show that si…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110805/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), Debian (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), Fedora (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), Mageia (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), Oracle (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), Red Hat (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), SUSE (bson-de…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110634/">Final 5.x stable kernels</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 5.15.227 and 5.10.276 kernels. These are the last releases for the 5.15.x and 5.10.x series, they are now at their end of life. Users are advised to move to a newer kernel series. In fact, they are strongly advised to do so: For some "proof" for why no one should be using these trees anymore, as of this moment in time, the last 5.15.y and 5.10.y kernel releases still have the following numbers of unfixed CVEs in their tree: Total Vulnerable CVEs in 5.10.276 : 2366 Total Vulnerable CVEs in 5.15.227 : 2264 that number will only just increase now over time.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109691/">Dave Täht given the Jonathan B. Postel Service Award</a></strong><br />
+  摘要：The Internet Society has announced that the Jonathan B. Postel Service Award has been awarded to Dave Täht for his many efforts to improve the Internet. Täht's legacy can be found in community hubs in Nicaragua, where he worked to expand connectivity, and first discovered the urgency of solving bufferbloat. It can be found in every lag-free video call with a loved one. It can be found in outer space—Täht helped Starlink solve its latency challenges. And it can be found in the countless people he mentored and befriended over the years, who will not stop until bufferbloat stops getting in the way of band practice. Dave is still deeply missed by those of us who knew him; this is an award he richly deserved.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1103714/">[$] Tainting (or not) on manual driver binding</a></strong><br />
+  摘要：Early in the 7.4 merge window , Greg Kroah-Hartman applied a patch that caused the kernel to be marked as tainted whenever user space manually binds or unbinds a device driver to a device. This change was meant to be a defense against a flood of spurious bug reports generated by fuzzers, but it also turned out to get in the way of some real use cases. After some discussion, the patch has been reverted, but this situation hints at an area where better kernel interfaces are needed.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109662/">Pop!_OS 26.04 LTS released</a></strong><br />
+  摘要：System76 has announced the release of Pop!_OS&#160;26.04&#160;LTS, which is based on Ubuntu&#160;26.04&#160;LTS. Notable features in this release include drawing tablet support, automatic updates, a number of new COSMIC applications, and more. Updates for users on Pop!_OS&#160;24.04&#160;LTS will be enabled in December. LWN last covered Pop!_OS and an early version of its COSMIC desktop in August 2024.</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/">Building secure AI agent infrastructure with OpenShell</a></strong><br />
+  摘要：A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/">🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote</a></strong><br />
+  摘要：An open source adventure featuring Kubernetes, agent-substrate, kagent, AI agents, drones, and more! Just 30 seconds before going live for the KubeCon + CloudNativeCon NA 2026 closing keynote, “Cloud Native Without Limits: What Can AI Agents...</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/red-hat-government-symposium-2026-mission-velocity-starts-visibility">Red Hat Government Symposium 2026: Mission velocity starts with visibility</a></strong><br />
+  摘要：Government agencies can’t pause the mission to modernize. They must adopt AI, update legacy systems, and strengthen security while keeping critical services online. At the 2026 Red Hat Government Symposium, speakers gave the theme “Mission: Velocity” a practical meaning: Deliver capabilities quickly and safely, with technology that can adapt as mission needs change. Across keynotes, panels, and tech demos, it became apparent that speed depends on having visibility into systems and data, connecting work across teams, and making effective practices repeatable.Open foundations keep change m</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/optimizing-enterprise-ai-inference-tensormesh-platform-achieves-red-hat-openshift-certification">Optimizing Enterprise AI Inference: Tensormesh Platform Achieves Red Hat OpenShift Certification</a></strong><br />
+  摘要：Organizations across industries are racing to operationalize artificial intelligence, transitioning from proof-of-concept experimentation to business-critical, production-grade AI deployments. However, serving modern generative AI, large language models (LLMs), and high-throughput vision models at scale introduces complex operational hurdles. These include data latency, memory bandwidth bottlenecks, and fragmented pipeline management at the inference layer. As enterprises embrace Red Hat OpenShift as their trusted hybrid cloud application platform, they require specialized, low-latency data ar</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/lightwell-now-available-aws-marketplace">Lightwell Network is now available on AWS Marketplace</a></strong><br />
+  摘要：Imagine you’re an engineer at a typical enterprise software shop. The team has just been alerted: a high severity security vulnerability has just been identified in the core application. An upcoming compliance audit is just days away, but the security scanner has branded this flaw as a non-negotiable blocker. Your team is searching for solutions, the lead architect pulls up the upstream repository only to find the maintainer's verdict: Fixed in version 4.0, but the production application is built to work on the older version 2.4. Jumping 2 major versions is an architectural minefield. It mea</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/how-bradesco-increased-speed-and-security-openshift-dev-spaces">How Bradesco increased speed and security with OpenShift Dev Spaces</a></strong><br />
+  摘要：This blog post has been adapted from a Bradesco blog post published on Sept. 14, 2026.Most developers have spent ample time configuring Java Development Kit (JDK), Node.js, Python, environment variables, or proxies or resolving version conflicts between projects. Now imagine that problem multiplied across hundreds or thousands of internal and third-party developers in one of the largest banks in Brazil. This blog post explains what Red Hat OpenShift Dev Spaces is, how it works, and how Bradesco uses the platform to reduce day-to-day setup work for developers.Bradesco is one of Brazil’s large</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/introducing-red-hat-enterprise-linux-amazon-eks-container-native-approach-node-management">Announcing Red Hat Enterprise Linux for Amazon EKS: The container-native approach to node management</a></strong><br />
+  摘要：For many organizations, Red Hat Enterprise Linux serves as the foundational and reliable operating system (OS) standard across the enterprise. As container adoption accelerates and teams increasingly build their self-managed platforms on Amazon Elastic Kubernetes Service (Amazon EKS), they need that same trusted foundation for their Kubernetes infrastructure.With Red Hat Enterprise Linux for Amazon EKS, jointly developed and supported with Amazon Web Services (AWS), you will be able to run that same standard directly on your EKS worker nodes without maintaining custom Amazon Machine Images (AM</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
