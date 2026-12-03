@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-03</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-03</h1>
+      <span class="meta">2026-12-03 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-03</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://kyle.cascade.family/posts/solving-the-1-billion-concurrent-connections-c1b-problem-on-my-laptop/">Solving the 1 Billion Concurrent Connections (C1B) Problem On My Laptop</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.htmhell.dev/adventcalendar/2026/1/">HTML esoterica - en-GB vs en_GB</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://eprint.iacr.org/2026/2913">A Collision for 38-Step SHA-256</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://nobe4.fr/posts/nixos-specialisations/">NixOS specialisations</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://meejah.ca/blog/peer-programming">Peer (to peer) Programming</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://jonchurch.com/npm-global-trend/">NPM crossed 1T monthly downloads in September</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://8e9f.github.io/amber_eye/">Amber Eye: a Slay the Spire engine approaching top-level play</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://dotat.at/@/2026-12-02-approx-count.html">counting large numbers of events in small floating point registers</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://trifectatech.org/blog/implementing-128-bit-atomics-in-cranelift/">Implementing 128-bit atomics in Cranelift</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://forgejo.ellis.link/continuwuation/continuwuity/releases/tag/v26.11.0">Continuwuity v26.11.0</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.datagubbe.se/keycurcab/">The Cabinet of Keyboard Curiosities</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://octet-stream.net/b/scb/2026-11-29-take-care-redacting-webp-images.html">Take care redacting WebP images</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/pentagon-official-confirms-report-of-chinese-space-weapon-demo/">Here's what we know about China's recent test of a space weapon</a></strong><br />
+  摘要：The test unfolded several hundred miles above Earth in late October.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/features/2026/12/our-24-favorite-michael-caine-performances/">Our 24 favorite Michael Caine performances</a></strong><br />
+  摘要：The beloved actor and two-time Oscar winner died at the age of 93.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/iowa-scientists-back-up-epa-findings-of-little-to-no-lead-from-army-detonation/">Independent testing shows Army detonation didn’t spread lead through Iowa</a></strong><br />
+  摘要：The EPA said all of its data also shows no evidence of lead deposition.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/court-forces-kalshi-to-stop-offering-underage-sports-gambling-in-new-york/">Court forces Kalshi to stop offering underage sports gambling in New York</a></strong><br />
+  摘要：NYC residents ages 18 to 20 reportedly lost about $9 million on Kalshi this year.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/">Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost</a></strong><br />
+  摘要：Google's voice models are finally getting the Gemini 4 treatment.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/">How new materials can beat copper for internal chip wiring</a></strong><br />
+  摘要：Wiring connections between transistors is a major bottleneck on chip performance.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/amazon-to-pay-20m-to-settle-california-fight-over-hazardous-waste-dumping/">Amazon agrees to stop dumping hazardous waste in California, pay $20M in fines</a></strong><br />
+  摘要：State spent years digging through Amazon's trash to prevent pollution.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/professor-says-west-point-fired-him-for-challenging-climate-science-censorship/">Professor says West Point fired him for challenging climate science censorship</a></strong><br />
+  摘要：His lawsuit claims the academy censored climate science and violated his speech rights.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/">You can now hail a robotaxi through Uber in Las Vegas</a></strong><br />
+  摘要：The robotaxis join those from Zoox and Waymo on the streets of Sin City.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/the-quick-guide-for-protecting-yourself-against-measles-now-that-its-back/">Do adults need a measles booster vaccine? It's complicated.</a></strong><br />
+  摘要：The quick guide for protecting yourself against measles now that it's back</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1108400/">[$] LWN.net Weekly Edition for December 3, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed. Briefs : PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111126/">Mastodon 5.0 released</a></strong><br />
+  摘要：Version 5.0 of the Mastodon fediverse platform has been released. Notable changes in this release include a number of user-interface changes, moving moderation tools into a single page, a performance fix that reduces the number of notifications sent to other servers when accounts are deleted, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110591/">[$] Hardening system-call dispatch</a></strong><br />
+  摘要：Much of the work the kernel does is in response to system calls, each of which is identified by a unique number. When the kernel receives a system-call request, it must map that number to a specific function to call within the kernel. This dispatch operation, clearly, must be carefully done; if dispatch goes off the rails, the integrity and security of the system will be lost in the ensuing wreckage. So it is not surprising that attackers often focus on system-call dispatch as a way to compromise a system. Much work has been done to harden this part of the kernel over the years; this early-November patch series from Peter Zijlstra is a set of small changes that aims to increase the security of this crucial kernel operation.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111100/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), Debian (libheif and okular), Fedora (chromium, copyparty, coturn, flatpak, fluidsynth, fontconfig, java-25-openjdk, krb5, libfontenc, libgsf, libXfont2, mariadb-connector-c, mediawiki, mod_auth_openidc, nodejs-pnpm12, p11-kit, perl-Cpanel-JSON-XS, perl-Net-DNS, python-pillow, rust-crypto-primes, rust-pkcs1, rust-pkcs1_0.7, rust-rsa, rust-rsa0.9, tcpreplay, and thunderbird), Re…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1108400/">[$] LWN.net Weekly Edition for December 3, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : Assymetric cryptography; System-call dispatch; Tainting manual driver binding; DNF4 going away; Larger BPF programs; Agama and Tumbleweed. Briefs : PHP fixes; Last 5.x kernls; CachyOS release; openSUSE election; Pop!_OS 26.04; Firefox 161.0; LLVM relicencing; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111126/">Mastodon 5.0 released</a></strong><br />
+  摘要：Version 5.0 of the Mastodon fediverse platform has been released. Notable changes in this release include a number of user-interface changes, moving moderation tools into a single page, a performance fix that reduces the number of notifications sent to other servers when accounts are deleted, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110591/">[$] Hardening system-call dispatch</a></strong><br />
+  摘要：Much of the work the kernel does is in response to system calls, each of which is identified by a unique number. When the kernel receives a system-call request, it must map that number to a specific function to call within the kernel. This dispatch operation, clearly, must be carefully done; if dispatch goes off the rails, the integrity and security of the system will be lost in the ensuing wreckage. So it is not surprising that attackers often focus on system-call dispatch as a way to compromise a system. Much work has been done to harden this part of the kernel over the years; this early-November patch series from Peter Zijlstra is a set of small changes that aims to increase the security of this crucial kernel operation.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111100/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (emacs, fence-agents, frr, gimp, gimp:2.8, git, grafana, grafana-pcp, json-glib, kernel, kernel-rt, krb5, libfontenc, libgsf, libmodulemd, maven:3.9, nodejs:22, nodejs:24, nodejs:26, perl-Net-DNS, postgresql16, postgresql:18, python-markdown, python-pyasn1, python3.9, qt6-qt5compat, resource-agents, rsyslog, sqlite, tomcat, xorg-x11-server, and xorg-x11-server-Xwayland), Debian (libheif and okular), Fedora (chromium, copyparty, coturn, flatpak, fluidsynth, fontconfig, java-25-openjdk, krb5, libfontenc, libgsf, libXfont2, mariadb-connector-c, mediawiki, mod_auth_openidc, nodejs-pnpm12, p11-kit, perl-Cpanel-JSON-XS, perl-Net-DNS, python-pillow, rust-crypto-primes, rust-pkcs1, rust-pkcs1_0.7, rust-rsa, rust-rsa0.9, tcpreplay, and thunderbird), Re…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/Zivora-Logic-Ventures/agentkit-cli">Show HN: AgentKit – Sandboxing AI agents with Linux namespaces</a></strong><br />
+  摘要：Show HN: AgentKit – Sandboxing AI agents with Linux namespaces</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/ashot0907/RamPlus">Safely set up swap and zswap on Linux, with rollback</a></strong><br />
+  摘要：Safely set up swap and zswap on Linux, with rollback</p>
+</li>
+<li>
+<p><strong><a href="https://www.ether.dev/">Ether: The AI operating system organizations run on</a></strong><br />
+  摘要：Ether: The AI operating system organizations run on</p>
+</li>
+<li>
+<p><strong><a href="https://twitter.com/FortniteStatus/status/2128130519758234032">Fortnite is now available on Linux through Proton</a></strong><br />
+  摘要：Fortnite is now available on Linux through Proton</p>
+</li>
+<li>
+<p><strong><a href="https://www.webminal.org/static/kernellab/">Show HN: Write your first Linux kernel module only using a browser</a></strong><br />
+  摘要：Start with basic Linux Kernel module lessons. It uses https:&#x2F;&#x2F;github.com&#x2F;pithings&#x2F;unkernel runs Linux as WebAssembly in the tab. Inside it, gcc builds your module and QEMU boots a small Linux 6.18 kernel to load it into. Build and boot take a minute or two each.</p>
+</li>
+<li>
+<p><strong><a href="https://regentis.ai/">Show HN: Regentis – A self-learning process mining model</a></strong><br />
+  摘要：Hi HN, I&#x27;m one of the founders of Regentis ( https:&#x2F;&#x2F;regentis.ai ). I&#x27;ve always been a data person, and I think we&#x27;re still pretty bad at using the data we already have to improve day-to-day business operations. Companies generate a ton of data through emails, CRM records, support tickets, internal conversations, and other tools. Yet figuring out what&#x27;s not working well and what could be automated is still largely a manual process. Most automation tools give you an editor and expect you to know what you want to build. Process mining tools like Celonis address some of this, but they take a different approach and are often overkill for smaller companies. That&#x27;s what got me started with Regentis. The idea is that Regentis starts by looking at publicly availa…</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/arm/topo">Show HN: Topo – Deploy Docker Compose Apps to ARM64 Linux over SSH</a></strong><br />
+  摘要：Show HN: Topo – Deploy Docker Compose Apps to ARM64 Linux over SSH</p>
+</li>
+<li>
+<p><strong><a href="https://onlineservices.epicgames.com/news/eac-linux-v2-brings-fortnite-to-linux-in-beta">Fortnite is now available on Linux</a></strong><br />
+  摘要：Fortnite is now available on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://blog.nawaz.org/posts/2026/Dec/fixing-my-hauppauge-tv-tuner-card-on-linux/">Fixing My Hauppauge TV Tuner Card on Linux</a></strong><br />
+  摘要：Fixing My Hauppauge TV Tuner Card on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/vahmoh/Veda">Veda: An Agentic Hobby Operating System</a></strong><br />
+  摘要：Veda: An Agentic Hobby Operating System</p>
+</li>
+<li>
+<p><strong><a href="https://twitter.com/superalesha/status/2127470584405565897">I deleted Linux AND every app on the OS</a></strong><br />
+  摘要：I deleted Linux AND every app on the OS</p>
+</li>
+<li>
+<p><strong><a href="https://blogs.nvidia.com/blog/local-ai-openshell-rtx-spark-gtc-dc/">Nvidia Announces Linux Support for RTX Spark on Ubuntu and Omarchy</a></strong><br />
+  摘要：Nvidia Announces Linux Support for RTX Spark on Ubuntu and Omarchy</p>
+</li>
+<li>
+<p><strong><a href="https://blog.afoot.net/p/how-ai-native-companies-turn-new">The Dual Operating System for AI-Native Companies</a></strong><br />
+  摘要：The Dual Operating System for AI-Native Companies</p>
+</li>
+<li>
+<p><strong><a href="https://gomodel.enterpilot.io/">Show HN: GoModel – an open-source AI gateway – LiteLLM alternative</a></strong><br />
+  摘要：In April 2026 I launched GoModel on HN. GoModel was 4-month-old project those days and nobody used it in prod. I&#x27;m grateful for the warm and enthusiastic reactions. Today GoModel has 145K+ docker pulls, 45+ contributors. Some companies decided to migrate from LiteLLM or OmniRoute. Wait - what is AI gateway ? It&#x27;s software for governing AI - you route all your traffic through it, and you can measure every dollar spend, observe every request, set-up budgets, rate limits, or block anything with guardrails. Also, with an AI gateway you can talk to all providers &#x2F; models with one dialect - OpenAI-compatible API or Anthropic-compatible API. What did we ship since April ? MCP proxy, guardrails, plugin system, messages&#x2F;Anthropic-compatible api, rate limits, LiteLLM migration co…</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot">FreeBSD Receives 464k EUR To Work On UEFI Secure Boot, Improve Bhyve &amp; More</a></strong><br />
+  摘要：In recent years the FreeBSD Foundation has been receiving significant funding from Germany's Sovereign Tech Agency / Sovereign Tech Fund for improving FreeBSD infrastructure, reproducible builds, and other initiatives. They are now receiving more money to work on UEFI Secure Boot, Bhyve virtualization, and other important projects...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish">Linux Patches Finish Enabling MaxLinear Lightning Mountain - The Former Intel SoCs</a></strong><br />
+  摘要：Back in 2019, Phoronix was first to report on a new Intel SoC codenamed "Lightning Mountain" appearing in Linux patches with Lightning Mountain having not been announced prior to that point. That work from 2019 confirmed Lightning Mountain being derived from their Atom Airmont cores and serving network CPU uses. MaxLinear ended up acquiring Intel's Home Gateway Platform Division in 2021 and then the Linux enablement fizzled away with little activity. Five years later, that work is now being finished up...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Lemonade-2026.49">Experimental HRX Loom Backend Lands In Lemonade 2026.49 For Faster AI</a></strong><br />
+  摘要：Just released was Lemonade 2026.49 as the newest version of this AMD-backed, open-source local AI server. Making Lemonade 2026.49 very interesting is that it now offers an experimental back-end for HRX Loom to provide much better performance on the latest RDNA4 GPUs as well as the likes of Strix/Gorgon Halo...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/pop-os-2604-cachyos">CachyOS vs. Pop!_OS vs. Ubuntu On The System76 Thelio Prime</a></strong><br />
+  摘要：With the brand new System76 Thelio Prime launched alongside Pop!_OS 26.04 LTS, I recently ran some benchmarks looking at Pop!_OS 24.04 vs. Pop!_OS 26.04 on this AMD Ryzen powered desktop. To put those results into more perspective, here is a look at the Thelio Prime performance on Ubuntu 26.04 LTS for which Pop!_OS 26.04 is based, the latest Ubuntu 26.10 release, and also the performance-optimized Arch Linux based CachyOS distribution.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Sashiko-0.9.6">Sashiko 0.9.6 Now Provides First-Class AI Code Review For LLVM/Clang &amp; Binutils-GDB</a></strong><br />
+  摘要：Google's Sashiko project for agentic AI code review is most commonly associated with the Linux kernel for reviewing patches and proving to be of great assistance to upstream kernel developers. Its scope has been expanding though and with this week's Sashiko v0.9.6 release the open-source project now has first-class integration for LLVM/Clang and Binutils-GDB patch review workflows...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Epic-Fortnite-Linux-Beta">Epic Games Brings Fortnite To Linux In Beta Form With EAC v2</a></strong><br />
+  摘要：Following the October announcement of Epic Games improving Easy Anti-Cheat "EAC" on Linux with a new solution built around an anti-cheat systemd service and EBPF and UEFI Secure Boot, today Epic Games announced that their Fortnite game is in beta on Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Weston-17.0-Alpha">Wayland's Weston 17 Alpha Released With Vulkan Improvements, LLM Usage Guidelines</a></strong><br />
+  摘要：Weston 17.0 Alpha was released today as the first test release of this updated reference Wayland compositor...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Rustls-0.23.47">Rustls 0.23.47 Released With Another Security Fix</a></strong><br />
+  摘要：Rustls 0.23.47 as a modern TLS library written in the Rust programming language debuted today with another security fix, a bug fix, and some API updates...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Radeon-Software-Linux-26.17">Radeon Software For Linux 26.17 Includes HDMI 2.1 Support</a></strong><br />
+  摘要：While the vast majority of Linux enthusiasts / gamers / desktop users are running just the out-of-the-box AMD Radeon graphics driver stack provided by the Linux kernel and Mesa components of their running distro, AMD does continue to produce the "Radeon Software for Linux" packaged driver stack that ships updated AMDGPU/AMDKFD kernel modules as DKMS modules and updated Mesa builds for those on enterprise Linux distributions. AMD recently released Radeon Software for Linux 26.17 that now provides HDMI 2.1 support and other features for those running this packaged driver stack...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVDRIVER-0.2">AI-Developed NVDRIVER v0.2 Brings Improved Installer, Hardware Fixes</a></strong><br />
+  摘要：Coming as a surprise last week was NVDRIVER as an AI generated, reverse-engineered open-source NVIDIA driver. Separate from the likes of the Nova and Nouveau drivers, NVDRIVER is a new Rust kernel driver that's out-of-tree and supporting newer NVIDIA GPUs with the GPU System Processor (GSP) as well as pre-GSP hardware. With the brisk pace of AI, there is already a new feature release of NVDRIVER...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Multikernel-RISC-V">Linux Multikernel Effort Now Works On RISC-V, AMD IOMMU Integration</a></strong><br />
+  摘要：The out-of-tree Multikernel effort for Linux that allows multiple independent kernels to co-exist on the same running system for minimizing downtime on kernel updates and rebootless kernel crash recovery is out today with a new update...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/subquadratic-savant-context-window/">4 million tokens for 40 cents — the economics of RAG just changed</a></strong><br />
+  摘要：The economics of long-context inference have shaped how developers architect AI agents. Cheaper multimillion-token inference could reduce context management outside The post 4 million tokens for 40 cents — the economics of RAG just changed appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/cncf-tech-radar-2026/">The CNCF’s Tech Radar report explores why a boring tool can be a developer’s first recommendation</a></strong><br />
+  摘要：A tool can be thoroughly unexciting and still be the first thing a developer recommends. Liam Bollmann-Dodd of SlashData hears The post The CNCF&#8217;s Tech Radar report explores why a boring tool can be a developer’s first recommendation appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/cloudflare-acquires-varlock-secrets/">Cloudflare’s open source shopping spree has netted Astro, VoidZero, and Deno. Now it’s going for secrets management.</a></strong><br />
+  摘要：Cloudflare&#8217;s collection of open source developer tools is getting bigger, with news that it has snapped up the team behind The post Cloudflare&#8217;s open source shopping spree has netted Astro, VoidZero, and Deno. Now it&#8217;s going for secrets management. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/edb-altinity-postgres-clickhouse-kubecon/">What EDB and Altinity want to make boring about AI databases</a></strong><br />
+  摘要：An AI agent can help a developer build a dashboard in an afternoon. The database behind it still has to The post What EDB and Altinity want to make boring about AI databases appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/openai-dots-plus-enterprise/">OpenAI just turned on dots by default in ChatGPT Enterprise. Here’s what they can access.</a></strong><br />
+  摘要：On Wednesday, OpenAI is enabling dots by default in ChatGPT Enterprise and expanding access to Plus subscribers and all Business The post OpenAI just turned on dots by default in ChatGPT Enterprise. Here’s what they can access. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-aws-on-prem/">Anthropic’s Claude goes on-prem for the first time, locked in an AWS cage</a></strong><br />
+  摘要：At AWS re:Invent on Wednesday, AWS and Anthropic announced that enterprises and governments can now run Anthropic&#8217;s Claude models inside The post Anthropic&#8217;s Claude goes on-prem for the first time, locked in an AWS cage appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/02/lessons-from-production-scaling-opentelemetry-and-measuring-ebpf-overhead/">Lessons from production: Scaling OpenTelemetry and measuring eBPF overhead</a></strong><br />
+  摘要：Why the data had to get better In December 2025 we shared how we built an observability platform with OpenTelemetry (OTel) and a central LGTM backend (Loki, Grafana, Tempo, Mimir). In our second post, we introduced...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/20/when-a-sync-window-closes-how-argo-cd-self-heal-skipped-the-migration-hook/">When a sync window closes: How Argo CD self-heal skipped the migration hook</a></strong><br />
+  摘要：The uncomfortable question A few days ago, a customer asked me a question that sounded simple: &#8220;Argo CD said the sync succeeded, so why didn&#8217;t our migration run?&#8221; They had pushed a release while a deny...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/19/how-to-support-your-app-on-kubernetes-environments-you-dont-control/">How to support your app on Kubernetes environments you don’t control</a></strong><br />
+  摘要：Running an application in Kubernetes is one thing, but supporting that application in Kubernetes environments your customers run is something else entirely. You don’t control the cluster configuration, its upgrade schedule, the surrounding tooling, or the...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/16/your-runtime-security-tool-is-not-your-baseline-silos-dressed-as-autonomy-in-cloud-native-teams/">Your runtime security tool is not your baseline: Silos dressed as autonomy in cloud native teams</a></strong><br />
+  摘要：A deadline creates pressure, and a team decides to solve its part of the problem directly. I once saw this play out in a Kubernetes security initiative. The team had capable engineers, a clear objective and...</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/why-governed-automation-prerequisite-enterprise-ai-red-hat-named-leader-q4-2026-forrester-wavetm">Why Governed Automation Is the Prerequisite for Enterprise AI: Red Hat Named a Leader in the Q4 2026 Forrester Wave™</a></strong><br />
+  摘要：Across every industry, C-suite leaders are balancing a mandate: modernize complex hybrid infrastructure, eliminate operational bottlenecks, and turn artificial intelligence investments into measurable bottom-line value—all without sacrificing security, compliance, or cost control.Yet many organizations still rely on disconnected, siloed automation tools that exacerbate skill gaps and drive up expenses. In the AI era, piecemeal automation is no longer sustainable. A unified automation strategy is now a prerequisite for success.That is why I am proud to share that Red Hat has been named a Lead</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/simplifying-sql-server-deployment-red-hat-enterprise-linux-azure">Simplifying SQL Server deployment on Red Hat Enterprise Linux in Microsoft Azure</a></strong><br />
+  摘要：Deploying Microsoft SQL Server on Red Hat Enterprise Linux (RHEL) in Microsoft Azure is becoming more flexible and efficient.Earlier this year, Red Hat and Microsoft announced support for the SQL Server IaaS Agent extension on RHEL-based Azure Virtual Machines (VMs), allowing greater licensing flexibility, improved visibility, and simplified management for SQL Server workloads. Building on this integration, Microsoft has introduced a new script-based deployment experience (Public Preview) for provisioning SQL Server on RHEL Azure VMs. This approach simplifies deployment by automatically inst</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/securing-autonomous-enterprise-zero-trust-agentic-ai-red-hat-ai-red-hat-openshift-and-nvidia-bluefield-part-red-hat-ai-factory-nvidia">Securing the autonomous enterprise:  Zero-trust for agentic AI with Red Hat AI, Red Hat OpenShift, and NVIDIA BlueField as part of Red Hat AI Factory with NVIDIA</a></strong><br />
+  摘要：The architectural shift: Trusted mode versus zero-trust modeTo understand the security leap, we must look at how the infrastructure control plane is managed and where workloads reside. Modern environments co-locate infrastructure workloads (like networking and security) and tenant AI workloads on the same servers, expanding the attack surface.The architectural differences between trusted and zero-trust modes fundamentally redefine this trust boundary:Trusted mode (host-managed): In this deployment, the lifecycle management of the software components on the NVIDIA BlueField™ Data Processing U</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/red-hat-named-leader-forrester-wavetm-infrastructure-automation-platforms-q4-2026">Red Hat named a Leader in The Forrester Wave™: Infrastructure Automation Platforms, Q4 2026</a></strong><br />
+  摘要：We’re proud to announce that Forrester Research has named Red Hat Automation Platform as a Leader in The Forrester Wave™: Infrastructure Automation Platforms, Q4 2026. Red Hat received the highest possible scores across 17 of the 26 evaluated criteria and the top scores in both the Current Offering and Strategy categories. To us, this recognizes the strong execution and momentum of Ansible Automation Platform, built on a foundation of standardizing governed automation and orchestration. To share more context on the evaluation from our perspective, we’ve answered some of the most frequen</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/maximizing-cost-efficiency-red-hat-openshift-service-aws">Maximizing cost efficiency with Red Hat OpenShift Service on AWS</a></strong><br />
+  摘要：As organizations balance existing on-premises environments with modern cloud deployments, managing, and optimizing infrastructure costs has quickly become a top priority for IT leaders. Whether modernizing data centers or migrating to the cloud, organizations are facing heightened scrutiny over rising operational expenses. The challenge is clear: Businesses must find ways to optimize compute resources and reduce operational overhead while keeping production workloads running and continuing to innovate.If you're feeling the pressure of rising infrastructure costs and having to do more with less</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/hpe-morpheus-software-hvm-hypervisor-now-validated-rhel">HPE Morpheus Software HVM hypervisor now validated for RHEL</a></strong><br />
+  摘要：For more than 25 years, our engineering and product teams have worked alongside Hewlett Packard Enterprise (HPE) to solve operational friction in the datacenter. As enterprise teams balance traditional virtualized environments with containerized workloads and emerging AI initiatives, collaborative engineering matters more than ever.Today, Red Hat and HPE are deepening that collaboration through the validation of HPE’s HVM hypervisor for Red Hat Enterprise Linux (RHEL). The primary operational benefit here is direct: HPE expands its Level-1 and Level-2 support for RHEL subscriptions purchased</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/how-red-hat-and-nvidia-are-turning-enterprise-ai-risk-management-practical-protection-asago-community">How Red Hat and NVIDIA are turning enterprise AI risk management into practical protection with the asago community</a></strong><br />
+  摘要：Teams across the enterprise today are tasked with building highly performant AI systems that can be trusted and operate within defined organizational and use case boundaries. Faced with a growing set of security challenges—from understanding agent actions and vulnerabilities to demonstrating policy compliance without black-box software—organizations need a way to turn enterprise AI risk management into practical protection: tooling that translates organizational policies into security tests, uncovers agent vulnerabilities, and validates defenses before deployment.Red Hat’s collaboration</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/empowering-ai-factories-nvidia-spectrum-x-ethernet-now-supported-red-hat-openshift">Empowering AI factories: NVIDIA Spectrum-X Ethernet now supported on Red Hat OpenShift</a></strong><br />
+  摘要：Red Hat and NVIDIA are collaborating closely to deliver high-performance, scalable infrastructure solutions for AI Factories. Because modern AI workloads operate at data-center-scale, they rely heavily on fast and efficient connectivity between distributed GPU servers. To meet these rigorous demands, we are announcing general availability of single-plane NVIDIA Spectrum-X Ethernet on Red Hat OpenShift 4.22.The network backbone for generative AIThe NVIDIA Spectrum-X Ethernet networking platform is the leading Ethernet fabric built specifically for AI workloads. By coupling NVIDIA Spectrum-X Eth</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/">Announcing the Workload Conformance Working Group</a></strong><br />
+  摘要：We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group . The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standard Certified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothing comparable exists for the workloads themselves, so cluster operators still check each application by hand before routine maintenance or a Kubernetes upgrade. The problems they find are familiar. A routine node drain is often how you discover that an application can't tolerate disruption. An upg…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/">Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)</a></strong><br />
+  摘要：Kubernetes v1.37 promotes the PersistentVolumeClaimUnusedSinceTime feature gate to Beta (enabled by default). With this feature, the PersistentVolumeClaim (PVC) protection controller adds an Unused condition to each PVC, telling you whether any running pod currently references it — no custom tooling or cross-referencing required. For the API definition of PVC conditions, see the PersistentVolumeClaim API reference . Read on to learn how the Unused condition works and how to use it. Why track PVC usage? In large-scale Kubernetes clusters, it is common for users to create PVCs and then delete the associated pods without cleaning up the storage, because Kubernetes does not automatically delete PVCs when their pods are removed (to protect against accidental data loss). Over time, these orphane…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/15/kubernetes-v1-37-pod-level-resource-managers-beta/">Kubernetes v1.37: Pod-Level Resource Managers graduated to Beta</a></strong><br />
+  摘要：With the release of Kubernetes v1.37, the Pod-Level Resource Managers feature has graduated to Beta status (disabled by default)! First introduced as an Alpha feature in Kubernetes v1.36 , this enhancement builds on Pod-Level Resources by equipping Kubelet's Topology Manager, CPU Manager, and Memory Manager to use Pod-level resource declarations ( .spec.resources ) directly when making hardware placement decisions. Bringing pod-level resources to node managers Before this feature, obtaining exclusive NUMA-aligned CPU cores or memory for latency-critical applications forced cluster operators into an all-or-nothing choice: assign integer resource requests to every container in the Pod, or forfeit exclusive NUMA alignment entirely. For modern workloads running lightweight sidecars (such as lo…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
