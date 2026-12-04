@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-04</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-04</h1>
+      <span class="meta">2026-12-04 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-04</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT">Amazon Looks To Expand Linux's Core Scheduling To Fend Off More Side Channel Attacks</a></strong><br />
+  摘要：The Linux kernel for several years now has supported the notion of core scheduling to address security issues around SMT/HT. With core scheduling up to now it's been focused on ensuring only trusted tasks can share a core with the SMT sibling and that any distrusted tasks are not simultaneously sharing a core via an SMT sibling. Amazon/AWS is now working on expanding the core scheduling to additional considerations for better isolating tasks in light of ongoing CPU side channel security concerns...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/OpenZFS-2.4.5-Released">OpenZFS 2.4.5 Released With Support For Linux 7.3</a></strong><br />
+  摘要：OpenZFS 2.4.5 is out today to incorporate all of the fixes for OpenZFS 2.4 that have accumulated since the prior point release all the way back in August...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Alpine-Linux-3.25">Alpine Linux 3.25 Released With Linux 7.3 Kernel, PostgreSQL 19 Default</a></strong><br />
+  摘要：Alpine Linux 3.25 is out today as the newest feature release for this Linux distribution that remains popular for embedded and container use-cases...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/memtest86-9.10">Memtest86+ 9.10 Released With NUMA Support For Multi-Socket Servers</a></strong><br />
+  摘要：The wonderful Memtest86+ memory testing program is out with a new version that adds multi-socket / multi-node support for better stressing today's high-end servers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/hp-zbook-ultra-g1a-2026">Revisiting AMD Ryzen AI Max+ Strix Halo For End Of 2026 With The HP ZBook Ultra G1a</a></strong><br />
+  摘要：With over 22 years reviewing Linux hardware on Phoronix, very rarely is a product still very exciting 1+ years after launch given the constant pace of innovation in the industry. One of the exceptions though that has aged remarkably well in today's times is the Ryzen AI Max+ "Strix Halo" platform. Back in May 2025 I reviewed the HP ZBook Ultra G1a with Ryzen AI Max+ PRO 395 and found it to offer outright incredible performance on Linux. A year and a half later it remains that way as a remarkable product in today's environment. Here is a look at how the HP ZBook Ultra G1a is doing now at the end of 2026 on Linux.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Inkscape-1.5-Alpha">Inkscape 1.5 Alpha Brings GTK4 UI, Tab Support For Multiple Documents</a></strong><br />
+  摘要：The Inkscape vector graphics editor is preparing for a big leap forward with the upcoming Inkscape 1.5 release...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Intel-Display-Linux-Driver">Intel Engineers Working On Creating New Intel-Display Kernel Module</a></strong><br />
+  摘要：A new patch series sent out today would establish the new "intel-display" kernel module for Linux in cleaning up shared code between their legacy i915 driver and modern Xe kernel graphics drivers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/HP-OmniBook-Linux-14-kr1xxx">Snapdragon X2 Plus Powered HP OmniBook X Laptop 14-kr1xxx Sees Linux Patches</a></strong><br />
+  摘要：The latest Qualcomm Snapdragon X2 series laptop seeing Device Tree patches for enabling Linux support is the HP OmniBook X Laptop 14-kr1xxx that makes use of an X2 Plus SoC...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Extmem">Google Engineers Exploring "Extmem" For Linux NUMA-Aware Boot Memory Carving</a></strong><br />
+  摘要：Posted to the Linux kernel mailing list on Wednesday was a new patch series called "Extmem" as a new NUMA-aware boot memory carving solution...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Mesa-ACO-Xbox">Microsoft Now Using Mesa's ACO Compiler As Experimental Shader Compiler On Xbox</a></strong><br />
+  摘要：As quite a surprising twist, Microsoft is now leveraging Mesa's ACO shader compiler as an experimental shader compiler on XBOX Series X|S. ACO is the compiler started by Valve engineers as part of improving the Linux graphics stack for Radeon GPUs as an alternative to the AMDGPU LLVM shader compiler...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/x86-simd-sort-8.0">x86-simd-sort 8.0 Ensures AVX2 Fallback, Compiler Fixes</a></strong><br />
+  摘要：The x86-simd-sort library began as a super fast AVX-512 sorting library from Intel and was picked up by OpenJDK, NumPy, and other software projects for faster sorting on modern x86_64 CPUs. As part of Intel's cutbacks, x86-simd-sort was impacted but fortunately adopted by the NumPy project and continuing forward. Out today is x86-simd-sort 8.0...</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-4-2026-red-hat">Friday Five — December 4, 2026 | Red Hat</a></strong><br />
+  摘要：Industry Research Firm Names Red Hat a Leader in Infrastructure AutomationRed Hat has been named a Leader in The Forrester Wave™: Infrastructure Automation Platforms, Q4 2026 for Ansible Automation Platform. Red Hat received the highest possible scores in 17 of 26 criteria spanning current offering and strategy, including governance, orchestration, vision, and innovation. Learn more Why Governed Automation Is the Prerequisite for Enterprise AI: Red Hat Named a Leader in the Q4 2026 Forrester Wave™Red Hat SVP and Chief Product Officer Ashesh Badani argues that unified, policy-driven automat</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/red-hat-satellite-62-limited-availability-here-accepted-program-participants">Red Hat Satellite 6.20 limited availability is here for accepted program participants</a></strong><br />
+  摘要：Enterprise management is changing. From the move toward containerized infrastructure to the looming necessity of post-quantum cryptography, your management plane must be as resilient as the workloads it protects.Today, Red Hat releases a limited availability version of Red Hat Satellite 6.20 through an application-based early access program. Only participants who apply and are accepted into the program can access this limited availability release.Satellite 6.20 offers a specialized opportunity to evaluate the foundational shift in how Satellite operates: moving to a container-based deployment</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/333-3-year-roi-payback-under-6-months-forrester-total-economic-impact-red-hat-openshift">333% 3-year ROI, payback in under 6 months: Forrester Total Economic Impact™ of Red Hat OpenShift</a></strong><br />
+  摘要：Applications don’t live in a single place anymore. They run on-premise and in the cloud, in virtual machines (VMs) and in containers, and each environment comes with its own set of tools and security standards. That sprawl makes it harder for platform teams to stay compliant, control costs, and give developers the self-service workflows they need to move fast. A unified application platform that runs VMs alongside containers can change that, with a single way to standardize governance and manage everything across your hybrid cloud.Red Hat OpenShift is built for this challenge. It provides st</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111447/">NixOS 26.11 released</a></strong><br />
+  摘要：Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME&#160;51 and GCC&#160;16.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109473/">[$] Publii: a headless CMS for static web sites</a></strong><br />
+  摘要：Static-site generators have long been popular with some bloggers and web-site administrators&mdash;but some non-technical users have tended to prefer WordPress and other content-management systems that offer WYSIWYG editors and push-button publishing. However, the constant stream of LLM-discovered security flaws makes static sites more attractive than ever. Publii , a cross-platform desktop application that serves as a headless content-management system (CMS), offers a compromise: a simple way to manage and publish sites without needing to secure a publicly accessible CMS. The most recent feature release introduced live site previews, an improved WordPress importer, and the ability to work on multiple sites at once.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111407/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, python-markdown, python-pyasn1, rsyslog, thunderbird, and xorg-x11-server-Xwayland), Debian (cups, linux-6.12, nginx, prosody, and wireless-regdb), Fedora (asymptote, cjose, composer, freerdp, java-25-openjdk, mysql8.4, python-virtualenv, roundcubemail, rust-rpm-sequoia, and tpm2-tss), Mageia (mongo-c-driver, ruby, and vim), Oracle (edk2, emacs, fence-agents, firefox, freerdp, frr, frr10, gimp, git, git-lfs, grafana, grafana-pcp, json-glib, kernel, libfontenc, libgsf, libmodulemd, libreswan, mariadb11.8, mariadb:10.11, maven:3.9, nodejs24, …</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111447/">NixOS 26.11 released</a></strong><br />
+  摘要：Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME&#160;51 and GCC&#160;16.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109473/">[$] Publii: a headless CMS for static web sites</a></strong><br />
+  摘要：Static-site generators have long been popular with some bloggers and web-site administrators&mdash;but some non-technical users have tended to prefer WordPress and other content-management systems that offer WYSIWYG editors and push-button publishing. However, the constant stream of LLM-discovered security flaws makes static sites more attractive than ever. Publii , a cross-platform desktop application that serves as a headless content-management system (CMS), offers a compromise: a simple way to manage and publish sites without needing to secure a publicly accessible CMS. The most recent feature release introduced live site previews, an improved WordPress importer, and the ability to work on multiple sites at once.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111407/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (awscli2, edk2, emacs, freerdp, frr, frr10, gimp, git-lfs, kernel, kernel-rt, libfontenc, mstflint, nodejs:26, oci-seccomp-bpf-hook, postgresql, postgresql-odbc, postgresql:12, postgresql:15, postgresql:16, python-markdown, python-pyasn1, rsyslog, thunderbird, and xorg-x11-server-Xwayland), Debian (cups, linux-6.12, nginx, prosody, and wireless-regdb), Fedora (asymptote, cjose, composer, freerdp, java-25-openjdk, mysql8.4, python-virtualenv, roundcubemail, rust-rpm-sequoia, and tpm2-tss), Mageia (mongo-c-driver, ruby, and vim), Oracle (edk2, emacs, fence-agents, firefox, freerdp, frr, frr10, gimp, git, git-lfs, grafana, grafana-pcp, json-glib, kernel, libfontenc, libgsf, libmodulemd, libreswan, mariadb11.8, mariadb:10.11, maven:3.9, nodejs24, …</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/">The NSA's six steps to prepare for post-quantum cryptography</a></strong><br />
+  摘要：Preparing for quantum-safe encryption means securing today's systems.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/">Man dies after eating cheesesteak, deepening mystery of tick-linked allergy</a></strong><br />
+  摘要：Researcher still don't know why tick bites sometimes spark deadly allergic reactions.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/">Amazon tightens safety rules after AI toys teach kids about knives and sex</a></strong><br />
+  摘要：Chatbot-powered toys need "pre-approval," content filtering before being sold.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/">Two intact royal tombs discovered in Guatemalan jungle</a></strong><br />
+  摘要：The find could help resolve a longstanding debate about a crucial period in Maya history.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/">The Apollo 11 memorabilia hiding in Rocky for 50 years</a></strong><br />
+  摘要：Happy Rocky Day!</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/">Google gives Googlebook OS some much-needed attention in big December update</a></strong><br />
+  摘要：Google is addressing several notable pain points in its new laptop OS.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/">Ukraine’s robot missions and Russian war casualties both reach record highs</a></strong><br />
+  摘要：Ukraine quadruples-down on robots as Russia commits more human soldiers.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/">NSA advises immediate transition to quantum-safe crypto. What you should know.</a></strong><br />
+  摘要：Something is definitely afoot, but the NSA's vagueness makes it hard to know what.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/">Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans</a></strong><br />
+  摘要：Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/">Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing</a></strong><br />
+  摘要：Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/">Ford issues massive recall after exhaust leaks kill two</a></strong><br />
+  摘要：Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/">Flock's cameras are everywhere. Its customers are starting to disappear.</a></strong><br />
+  摘要：Flock is realizing that mass surveillance has a PR problem.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/">Cheaper, better, more efficient? Ford’s next hands-free assist.</a></strong><br />
+  摘要：It will show up first in the sub-$30,000 Fathom, then other gas and electric models.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/">AMD gives Ryzen 8000 lineup a second run with 7 new variants</a></strong><br />
+  摘要：New chip models match old variants, with 100 MHz trimmed off the clock speed.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/">Amazon just broke its own record for the largest launch contract in history</a></strong><br />
+  摘要：Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://tarides.com/blog/2026-11-26-wax/">Wax: A User-Friendly Syntax for WebAssembly</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html">How I almost found the eMudhra d=4 Private Key</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://ankursethi.com/blog/terminal-emulators-complex-scripts/">I can’t type Hindustani into my terminal emulator, and that makes me very sad</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lr0.org/blog/p/winxp/">An interactive reading of the leaked Windows XP source code</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://theconsensus.dev/p/2026/12/02/interview-with-dov-alperin-of-materialize.html?focus=1">Interview with Dov Alperin from Materialize on (streaming) databases</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.superlogical.com/updates/rex-available-to-everyone">Rex is now available to everyone</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://brooker.co.za/blog/2026/11/30/correctness">A Correctness Approach for Modern Systems Software</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://oxetene.net/why-x86-is-unfathomably-bloated/">Why x86 is unfathomably bloated</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://kitsonkelly.com/posts/demise-of-deno">The Demise of Deno</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://cachebag.sh/journal/palindrome/">1.1.1.1 is a palindrome</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://ergaster.org/thoughts/mitos-helix-successor/">I realized that Mitos looks like an appealing successor to Helix</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://fzakaria.com/2026/11/30/tabnet-an-intranet-you-join-by-opening-a-tab">tabnet: an intranet you join by opening a tab</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://nixos.org/blog/announcements/2026/nixos-2611/">NixOS 26.11 released</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/openai-safety-eval-awareness/">OpenAI tested six AI models for safety — every one performed better in production</a></strong><br />
+  摘要：AI models recognized or suspected they were being tested in up to 83.7% of runs in a recent OpenAI safety The post OpenAI tested six AI models for safety — every one performed better in production appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/vercel-mcp-inference-tools/">Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key</a></strong><br />
+  摘要：Developers working in Claude Code, Codex, or other supported coding agents can now invoke AI models through Vercel&#8217;s AI Gateway The post Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/eks-kubernetes-ai-agents/">“I love boring software.” An Amazon EKS veteran makes the case for Kubernetes</a></strong><br />
+  摘要：Jesse Butler has been to about 10 KubeCons, by his count. He still likes seeing how many hands go up The post “I love boring software.” An Amazon EKS veteran makes the case for Kubernetes appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/nvidia-nemotron-4-models/">Nvidia’s next Nemotron models are built for coding agents that never clock out</a></strong><br />
+  摘要：Nvidia’s Nemotron 4 Super arrives in early 2027 for long-running coding agents. Here’s what it promises, what the leaks said, and what went into building it. The post Nvidia&#8217;s next Nemotron models are built for coding agents that never clock out appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-database-breaking-points/">ScyllaDB on where AI agent workloads break databases</a></strong><br />
+  摘要：As more organizations roll out and rely on agentic workloads, teams are seeing new demands across their cloud infrastructure. And The post ScyllaDB on where AI agent workloads break databases appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/webflow-agent-code-review/">What it takes to make a platform agent-ready, according to Webflow’s CTO</a></strong><br />
+  摘要：Imagine: You ask an AI agent to update a web page, and the result looks right. Before you publish it, The post What it takes to make a platform agent-ready, according to Webflow&#8217;s CTO appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/can-you-trust-an-ai-model/">What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model</a></strong><br />
+  摘要：Early on Monday morning, at AWS re:Invent, AI executives asked each other, &#8220;What makes a model trustworthy?&#8221; It&#8217;s a good The post What Anthropic, Nvidia, and Reflection look for in a trustworthy AI model appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5/">Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect</a></strong><br />
+  摘要：AWS launched Ergo on Tuesday at its annual re:Invent conference. An AI model that AWS is pitching for coding work, The post Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/openai-spacex-grok-build/">“This is a nothingburger”: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models</a></strong><br />
+  摘要：More than three months after OpenAI declared that it would withdraw direct access to its models from Cursor following the The post &#8220;This is a nothingburger&#8221;: OpenAI and SpaceX end 3-month standoff, but Grok Build subscribers will pay extra for GPT models appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/">Critical 21-year-old Linux flaw lets hackers bypass firewall rules</a></strong><br />
+  摘要：Critical 21-year-old Linux flaw lets hackers bypass firewall rules</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/oneamendez/crate-ios">Run Linux VMs on iPhone and iPad</a></strong><br />
+  摘要：Run Linux VMs on iPhone and iPad</p>
+</li>
+<li>
+<p><strong><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2098924">Firefox 161 exposed a Linux kernel memory leak of up to 430 MB/min</a></strong><br />
+  摘要：Firefox 161 exposed a Linux kernel memory leak of up to 430 MB/min</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50744588">A New Kernel, Monis</a></strong><br />
+  摘要：A bare-metal OS, x64, can launch apps from Linux using wayland, uses linux&#x27;s iwlwifi, and plays Minecraft 1.18. Go check it out on Github if ur interested, dont forget to read the README.md. github.com&#x2F;monis-os&#x2F;Monis</p>
+</li>
+<li>
+<p><strong><a href="https://linuxgazette.net/issue43/jacobowitz.xfce.html">XFce3: Now 100% Free Software Linux Gazette #43 (July 1999)</a></strong><br />
+  摘要：XFce3: Now 100% Free Software Linux Gazette #43 (July 1999)</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing">Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance</a></strong><br />
+  摘要：Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50741720">Show HN: Custom X64-86 Operating System Written from Scratch</a></strong><br />
+  摘要：hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is written by hand from me. Im hoping to get some support with it and i would love suggestions on what i should add next. the domain is boltos.dev, and github is at github.com&#x2F;adriantips&#x2F;boltossource. thank you.</p>
+</li>
+<li>
+<p><strong><a href="http://yohanelinux.com">Show HN: Libniji/Yohane Linux</a></strong><br />
+  摘要：Announcing Yohane Linux. ( https:&#x2F;&#x2F;yohanelinux.com ) I have reimplemented glibc in rust - not transliterated, rewritten from clean room and specs. It&#x27;s a project called &quot;libniji&quot; ( https:&#x2F;&#x2F;libniji.org ) and it is fully implemented as of glibc 2.39&#x27;s ABI (with some 2.41 compatibility). Yohane Linux is a minimal linux distribution that runs it. It is a fully operational distribution, with networking, coreutils, dns, and many of the packages that exercise libc, but it only uses libniji. I am not aware of any incompatibilities, though it has not been fully exercised with some of the more demanding packages. You are welcome to try it out, give feedback, and contribute. Note again: This is not a transliteration. It is actually quite a bit faster than glibc…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li><strong><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/">Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC</a></strong><br />
+  摘要：One of KubeVirtBMC&#8217;s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/">Spotlight on SIG Apps</a></strong><br />
+  摘要：As Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. At the same time, they must remain reliable during upgrades, scaling events, and infrastructure failures. Every Kubernetes user relies on SIG Apps, whether they realize it or not. Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs form the foundation of how applications are deployed, updated, scaled, and operated across the Kubernetes ecosystem. SIG Apps is focused on improving workload resilience, refining application lifecycle management, and addressing the operational challenges that emerge when applications encoun…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/">Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions</a></strong><br />
+  摘要：Kubernetes v1.37 brings important storage security features: emptyDir permission modes and bind mount options. They help application programmers and security professionals implement rigorous security policies, for example, prohibiting deletion of files across containers or execution of arbitrary binaries from writable volumes, directly in Kubernetes without any complicated circumvention. Linux storage and permission fundamentals Before diving into the new Kubernetes features, let us briefly review the low-level Linux security mechanisms that make them possible. Bind mount flags When Linux mounts or remounts a directory, Virtual File System (VFS) flags control what actions are permitted on that filesystem: noexec : Do not permit direct execution of any binaries on the mounted filesystem. no…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
