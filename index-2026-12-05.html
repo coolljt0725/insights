@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-05</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-05</h1>
+      <span class="meta">2026-12-05 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-05</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://modulovalue.com/blog/vectorizing-ascii-decoding/">ASCII Validation from 2.5 to 114 GB/s with SIMD</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://polyproto.org/blog/2026/12/04/pqc-situation">A Statement on Replacing Ed25519, and on Quantum-Secure polyproto</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://ziglang.org/devlog/2026/#2026-12-04">Package Conflict Management and Build System Documentation</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="http://luaj.org/luaj/3.0/README.html">luaj, an implementation of Lua for JVM/J2ME</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://bauer.codes/post/2026/12/post-quantum-github-ssh/">Post-Quantum GitHub SSH</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://evancz.dev/towards-proof-of-authorship">Towards Proof of Authorship</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lume.land/blog/posts/lume-4/">The future of Lume</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.timdbg.com/posts/dbgos-actor-model/">An OS with no threads - The Actor Model</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/igmf3e/what_are_you_doing_this_weekend">What are you doing this weekend?</a></strong><br />
+  摘要：Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVIDIA-621.73.03-Linux-Driver">NVIDIA 621.73.03 Linux Driver Released For Testing Latest Vulkan Capabilities</a></strong><br />
+  摘要：While the current, latest NVIDIA driver series on Linux is the NVIDIA 620 release branch, a NVIDIA 621.73.03 driver surfaced today in their Vulkan beta channel for helping to test their latest Vulkan API capabilities...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Wine-12.0-rc1-Released">Wine 12.0-rc1 Released Following Last Minute Changes</a></strong><br />
+  摘要：Like usual for early December, the Wine project is kicking off the feature freeze and release candidate process in working toward their next annual stable release. The release dance is now on toward the Wine 12.0 release that should occur in January...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/systemd-263-rc2">systemd 263-rc2 Comes With A Useful Change For Thunderbolt/USB4 Peripherals</a></strong><br />
+  摘要：Following the release of systemd 263-rc1 in late November that brought initial support for Rust programs, the new experimental pseudo TTY broker, the systemd-manifest tool, and more, out today is systemd 263-rc2...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver">TLMI: Lenovo Preps New Linux Driver Ahead Of 2027 ThinkPads, ThinkStations, ThinkCenters</a></strong><br />
+  摘要：Lenovo is rolling out a new, open-source and upstream-intended Linux kernel driver ahead of next year's ThinkPad, ThinkStation, and ThinkCenter systems...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel">Intel Linux Display Driver Maintainer Stepping Down After 12+ Years, Leaving The Company</a></strong><br />
+  摘要：Intel graphics driver engineer Jani Nikula sent out patches yesterday noting he was stepping down as the i915 DRM kernel driver maintainer and of the Intel display driver code used by both the i915 and Xe drivers. Today he elaborated that he's also leaving Intel...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Bald-Linker">Bald: A New Linker With A New Claim To "The World's Fastest Linker"</a></strong><br />
+  摘要：In recent years the Mold linker has captured the interest of many open-source developers for its very quick linking speeds compared to the likes of the GNU LD or LLVM LLD linkers. The Wild linker has also shown much potential too with very fast linking times. Now there is yet another new open-source linker out there with claims of being "the world's fastest linker" and that is Bald...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/VKD3D-Proton-3.2">VKD3D-Proton 3.2 Released With DXIL-SPIRV Overhaul So More Of The New Games "Just Work"</a></strong><br />
+  摘要：VKD3D-Proton 3.2 is available today as the newest feature release to this Direct3D 12 implementation atop the Vulkan API that is used by Valve's Steam Play (Proton)...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMDGPU-PF-SR-IOV-Host-Driver">AMD Posts Big Linux Patch Series For AMDGPU PF SR-IOV Host Driver</a></strong><br />
+  摘要：AMD today posted a request for comments (RFC) patch series of 34 patches introducing PF SR-IOV host driver support for the AMDGPU Linux kernel graphics driver. PF SR-IOV host driver functionality is for use in the host to control and configure a physical function (PF) on the SR-IOV capable graphics card and for creating and managing the virtual functions (VFs) for VMs/containers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ubuntu-Unifying-Documentation">Ubuntu Working To Unify Its Desktop &amp; Server OS Documentation</a></strong><br />
+  摘要：Technical authors at Canonical have been experimenting with unifying the Ubuntu Desktop and Ubuntu Server documentation as a single resource for users...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Nova-Lake-P-Xe3P-Stable-7.5">Intel Nova Lake P's Xe3P Graphics Enabled-By-Default For Linux 7.5</a></strong><br />
+  摘要：Following Linux 7.3 treating Nova Lake S graphics as stable along with the U, H, and HX variants in being enabled by default and no longer hidden behind the "force_probe" module parameter, the upcoming Linux 7.5 kernel will be providing similar treatment for Nova Lake P hardware...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Vulkan-1.4.370">Vulkan 1.4.370 Debuts With Some Useful New Extensions</a></strong><br />
+  摘要：Out today is the Vulkan 1.4.370 API update and with it comes four new extensions worth highlighting...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/WireGuard-v2-Development">WireGuard v2 In Development For Protecting Against AI Advances In Breaking Security</a></strong><br />
+  摘要：Due to ongoing concerns around advances in AI potentially breaking modern cryptography standards and affecting cryptographic security at large, WireGuard lead developer Jason Donenfeld confirmed this week that WireGuard v2 is in development...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Mir-2.32-Released">Mir 2.32 Allows Customizing Server-Side Decorations</a></strong><br />
+  摘要：Mir 2.32 released on Thursday for this library maintained by Canonical for developing Wayland shells. The notable feature with this new release is support for customizing server-side decorations...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-Zen-6-No-VMScape">New Linux Patch Confirms AMD Zen 6 CPUs Not Affected By VMScape</a></strong><br />
+  摘要：A new patch floated to the Linux kernel mailing list confirms AMD Zen 6 processors are not affected by the VMScape virtualization security vulnerability and thus no mitigation necessary...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/The-Ur-Project-Takes-Shape">The Ur Project Begins Taking Shape For Linux Distro Led By Former Intel Clear Linux Dev</a></strong><br />
+  摘要：Back in August was the announcement of The Ur Project as a new Linux distro being crafted by a former Intel Clear Linux architect. In the few months since the project began, it's beginning to take shape with more functionality being established...</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.winehq.org/announce/12.0-rc1">Wine 12.0 RC1 – Run Windows Applications on Linux, BSD, Solaris and macOS</a></strong><br />
+  摘要：Wine 12.0 RC1 – Run Windows Applications on Linux, BSD, Solaris and macOS</p>
+</li>
+<li>
+<p><strong><a href="https://osless.net/">OSless movement: Systems without an operating system</a></strong><br />
+  摘要：OSless movement: Systems without an operating system</p>
+</li>
+<li>
+<p><strong><a href="https://offlaneai.com/">Show HN: AI tools that run in browser via WebGPU with no uploads</a></strong><br />
+  摘要：Hi HN. I work at sea on merchant ships and I have been faced with the problem with slow internet on ships, and in that moment the idea came to me, to create a tool which will be possible to use on board and which will help me a lot to do my work much more quickly. For this tools I do not need expensive servers, everything works in my browser. There are fifty free tools for photos, video, audio and PDF. Some examples: background removal, subtitles for video, speech to text, video compression, converter. Files are not uploaded, everything stays on your device, the model downloads once and then it works offline. It runs on the GPU&#x2F;CPU and you dont need account. This 50 tools were created to help me with my own work and to make it faster, but in the end it became a product that can help m…</p>
+</li>
+<li>
+<p><strong><a href="https://cybersecuritynewsreport.com/2026-12-04-linux-ipv6-conntrack-cve-2026-139281-firewall-bypass.html">A u8 offset in Linux IPv6 conntrack let crafted fragments slip past firewalls</a></strong><br />
+  摘要：A u8 offset in Linux IPv6 conntrack let crafted fragments slip past firewalls</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/leaningtech/tabbench">Show HN: TabBench – benchmark for Linux runtimes in the browser</a></strong><br />
+  摘要：Hello HN! I built a benchmark to compare runtimes that run Linux programs inside a browser tab. It runs the same commands natively and in each runtime on one machine, and reports each result as a ratio to native. Only the commands are timed, once everything is booted and loaded. The first release covers three runtimes with different approaches: unkernel (the Linux kernel compiled to WebAssembly, running arm64 binaries on an emulated CPU), CheerpX (an x86-to-WebAssembly JIT, the engine behind WebVM) and BrowserPod (programs compiled to WebAssembly ahead of time, with JavaScript on the browser&#x27;s own engine). The workloads are shell tools (sort, gzip, sha256sum and a shell loop) and Node tools (npm ci, ESLint, the acorn parser and a CPU benchmark from unkernel&#x27;s tests). Next, I plan…</p>
+</li>
+<li>
+<p><strong><a href="https://namios.dev/">Nami: New easy package manager for macOS and Linux</a></strong><br />
+  摘要：Nami: New easy package manager for macOS and Linux</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/v3ai/tessera">Vera: A Linux based replacment for iOS</a></strong><br />
+  摘要：Vera: A Linux based replacment for iOS</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/eunomia-bpf/ebpfos">eBPFOS: Compile Linux into eBPF and make it a dynamically composable OS</a></strong><br />
+  摘要：eBPFOS: Compile Linux into eBPF and make it a dynamically composable OS</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/adriantips/boltossource">Show HN: Custom X64-86 Operating System Written from Scratch</a></strong><br />
+  摘要：hi hn, decided to post about my operating system, BoltOS. its an x64-86 hobby os written completley from scratch for desktop, and orange pi zero3 (ARM version using U-Boot). Its about 170K lines of code, and ai-assisted, but only about 10%, the website and some of the UI on the desktop version (im bad at ui and react design lol), all of the rest is written by hand from me. Im hoping to get some support with it and i would love suggestions on what i should add next. the domain is boltos.dev, and github is at github.com&#x2F;adriantips&#x2F;boltossource. thank you.</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/">California to chatbot-weary customers: Starting in 2027, you can demand a human agent</a></strong><br />
+  摘要：Large companies must offer a real person within 15 minutes or schedule a call.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/">Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt</a></strong><br />
+  摘要：LA used 100+ people and 2 helicopters in search for man.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/">“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing</a></strong><br />
+  摘要：Jensen Huang wants to believe Nvidia did nothing wrong.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/">Robo-soldier startup imploding after co-founder firing, missed payrolls</a></strong><br />
+  摘要：Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Chrome will stop trusting popular HTTPS certificates in March</a></strong><br />
+  摘要：Google is suddenly hitting the gas on post-quantum HTTPS.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/">Ars Live: How to make sure AI benefits society</a></strong><br />
+  摘要：Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/">Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report</a></strong><br />
+  摘要：The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/">The European Space Agency is seeking its own human spaceflight program</a></strong><br />
+  摘要："There's a huge uncertainty for Europe if we want to continue exploring space with humans."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/">Robot dogs and drones win DARPA's disaster triage challenge</a></strong><br />
+  摘要：How a university team mixed people and tech to decide who needs treatment fast.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/">Research roundup: 6 cool science stories we almost missed</a></strong><br />
+  摘要：Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/">Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity</a></strong><br />
+  摘要：Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/">An unprecedented El Niño is making a bad climate situation worse</a></strong><br />
+  摘要：The weather pattern could push nearly 50 million more people into food insecurity.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/">Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive</a></strong><br />
+  摘要：Help yourself to prizes by helping us raise money for good causes.</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/kubernetes-ai-agent-approvals/">What keeps CTOs up at night? An AI agent’s next move.</a></strong><br />
+  摘要：The Kubernetes dashboard is green. The customer record is gone. For a CTO running AI agents in production, the question The post What keeps CTOs up at night? An AI agent’s next move. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/rex-terminal-coding-agents/">Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect</a></strong><br />
+  摘要：Superlogical, whose founders include HashiCorp co-founder and Ghostty creator Mitchell Hashimoto, opened Rex to the public on Thursday after two The post Ghostty’s creator built a terminal that keeps AI coding agents running after you disconnect appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-development-speed-resilience/">AI-driven development: How resilience and speed go hand-in-hand</a></strong><br />
+  摘要：Developers began by using AI coding tools to complete individual tasks. Now those tools can write entire modules and services The post AI-driven development: How resilience and speed go hand-in-hand appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-coding-delivery-gap/">Harvard studied 445 million work events. AI sped up coding, but not shipping.</a></strong><br />
+  摘要：It&#8217;s the best time in history to create code. AI models are more intelligent than ever, coding harnesses are maturing, The post Harvard studied 445 million work events. AI sped up coding, but not shipping. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-code-400k-autocompact/">Claude Code will now summarize your session at 400K tokens instead of 1M</a></strong><br />
+  摘要：Claude Code now auto-compacts long sessions at 400K tokens instead of 1M. Anthropic believes this will help longer sessions but lets you switch back. The post Claude Code will now summarize your session at 400K tokens instead of 1M appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/alibaba-qwen4-open-weights/">Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens</a></strong><br />
+  摘要：As promised, Alibaba has launched the first open-weight model in its Qwen4 family, with a focus on enabling AI agents The post Alibaba&#8217;s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/gemini-live-voice-coding/">Google just gave Antigravity a voice. Here’s why developers will now talk to their codebase.</a></strong><br />
+  摘要：Google&#8217;s Gemini Audio Team announced Gemini 4 Live and Gemini 4 Live Translate on Wednesday. The technology is designed to The post Google just gave Antigravity a voice. Here&#8217;s why developers will now talk to their codebase. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aws-strands-stash-context/">AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder</a></strong><br />
+  摘要：An AI agent might need just a handful of lines from a document or database to complete a task, yet The post AWS open-sources Strands Stash so Claude Code and Codex can pull context from a single folder appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111121/">[$] A step toward scatterlist removal</a></strong><br />
+  摘要：In order to obtain reasonable performance, devices on a system must be able to perform I/O directly to and from system memory, without involving the CPU. Controlling these DMA transfers requires a fair amount of infrastructure within the kernel. One of the oldest pieces of this infrastructure is the "scatterlist", which describes an I/O transfer in the address spaces seen by both the CPU and the device in question. Scatterlists have been showing their age for some time, and various parts of the kernel have been moving away from them. This patch series from Alistair Popple is an attempt to move the dma-buf subsystem away from scatterlists, but it is meant to have wider applicability.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111598/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, li…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111121/">[$] A step toward scatterlist removal</a></strong><br />
+  摘要：In order to obtain reasonable performance, devices on a system must be able to perform I/O directly to and from system memory, without involving the CPU. Controlling these DMA transfers requires a fair amount of infrastructure within the kernel. One of the oldest pieces of this infrastructure is the "scatterlist", which describes an I/O transfer in the address spaces seen by both the CPU and the device in question. Scatterlists have been showing their age for some time, and various parts of the kernel have been moving away from them. This patch series from Alistair Popple is an attempt to move the dma-buf subsystem away from scatterlists, but it is meant to have wider applicability.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111598/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, li…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li><strong><a href="https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/">CRI-O ended support for container-level restore</a></strong><br />
+  摘要：TL;DR Background: Checkpoint and restore in CRI-O CRI-O is a container runtime that Kubernetes uses to run containers on each node. Normally, starting a container launches its application from the beginning. With container-level restore enabled, CRI-O...</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai">Prove it in the region, run it in the enclave: 4 questions for sovereign AI</a></strong><br />
+  摘要：Since June 2026, Codvo has run AI agents on a Red Hat OpenShift Service on AWS (ROSA) cluster with the model served inside the cluster. In the first full run, a 324 KB aircraft lease went through all 11 agent stages, and every model call was answered by IBM Granite running on Red Hat OpenShift AI in that same cluster. By August, the same application passed 16 of 16 end-to-end checks, and on one NVIDIA T4 GPU a model call took about 2 seconds.With a successful and proven pattern our next step is to leverage Red Hat's cloud to on-premise consistency to run the stack in our customers' own data ce</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/how-red-hat-lightspeed-helps-you-achieve-modern-management-readiness">How Red Hat Lightspeed helps you achieve modern management readiness</a></strong><br />
+  摘要：Introducing AI into enterprise IT doesn’t automatically simplify operations. Linux estates keep growing. Packages and support windows keep moving. Vulnerability volume is rising. Meanwhile, teams are connecting AI assistants to production data and asking a fair question: Can this actually help us operate?It’s not enough to just collect signals (alerts and notifications). Organizations need a path to action that fits how work already happens, including in the tools people use every day and increasingly in the AI assistants sitting beside them.New updates to Red Hat Lightspeed advance modern</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/">Scheduling the removal of the kube-proxy IPVS backend</a></strong><br />
+  摘要：The ipvs backend for kube-proxy was an experiment in providing a service proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS API has turned out to be a bad match for the Kubernetes Services API, and the ipvs backend was never able to implement all of the edge cases of Kubernetes Service functionality correctly. In Kubernetes 1.29, the project introduced the nftables backend for kube-proxy, which became GA in 1.33. Part of the plan behind adding the nftables backend was the idea that it would eventually replace both the iptables and ipvs backends. Because the ipvs backend in particular is complex, not 100% feature complete, and architecturally quite different from the other two backends (and thus more work to maintain), Ku…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/">From Working Group to SIG Architecture: spotlight on AI Conformance</a></strong><br />
+  摘要：In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. Introductions Frederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo : I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer since 2015, joining the community just as we were racing toward the 1.0 launch. I started my journey writing the core workload controllers that standardized how applications are orchestrated on Kubernetes. Today, I lead SIG Apps as a Co-chair &amp;a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/">Scaling Kubernetes Workloads with Node Swap</a></strong><br />
+  摘要：Memory is often the first hard limit a Kubernetes cluster hits. Nodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse. These workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt. That idle but resident memory is expensive, and it caps how many pods a node can hold. This is where swap helps. Kubernetes support for running nodes with swap enabled reached General Availability in v1.34, and by backing that swap with fast NVMe solid state drives (SSDs), a node can page out dormant memory and pack in far more pods. This post explains how we benchmarked that approach across three workloads, including CI/CD kernel builds, sandboxed headless browsers, and isolated Python runti…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/11/kubernetes-v1-37-native-histograms-beta/">Kubernetes v1.37: Native Histograms Graduates to Beta</a></strong><br />
+  摘要：I'm excited to announce that native histogram support for Kubernetes metrics is graduating to Beta and is enabled by default in Kubernetes v1.37! Native histograms (previously introduced as Alpha in Kubernetes v1.36 under KEP-5808 ) bring high-resolution, low-cardinality observability to Kubernetes metrics. By adopting Prometheus Native Histograms , Kubernetes components now expose latency and duration metrics with far greater accuracy while significantly reducing telemetry storage and scraping overhead. Why move beyond classic histograms? Since the early days of Kubernetes observability, duration and latency metrics (such as API server request latencies or scheduling durations) have relied on classic Prometheus histograms . Classic histograms require metric authors to define a static list…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
