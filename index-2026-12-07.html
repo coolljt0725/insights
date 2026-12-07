@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-07</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-07</h1>
+      <span class="meta">2026-12-07 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-07</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.OS)</h2>
+<ul>
+<li><strong><a href="https://arxiv.org/abs/2612.07017">Implementing AUTOSAR OS Schedule Tables in an OSEK-Compatible Real-Time Operating System</a></strong><br />
+  摘要：arXiv:2612.07017v1 Announce Type: new Abstract: OSEK/VDX OS, the operating system standard used in many automotive control units, is event-triggered. Tasks run when other tasks, interrupt routines or alarms activate them. Periodic and time-triggered task sequences have to be built from alarms and counters, which becomes hard to follow as the number of alarms grows. AUTOSAR OS keeps the OSEK programming model and adds Schedule Tables: statically configured timetables that activate tasks and set events at fixed offsets on a counter, and that can be synchronised to a global time base. The goal of this report is to show how Schedule Tables bring time-triggered activation into an event-triggered OSEK kernel, and what an implementation has to take care of. The report describes the semantics of A…</li>
+</ul>
+<h2>arXiv (cs.LG)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06328">Mixture-of-Chains: Learning Causal Graphs from Human Knowledge</a></strong><br />
+  摘要：arXiv:2612.06328v1 Announce Type: new Abstract: Human causal knowledge offers a valuable yet underexplored source of structural information for causal discovery. However, eliciting and using such knowledge can be nontrivial, since causal beliefs are typically heterogeneous across individuals and human judgments can be noisy. Existing methods tend to treat human input as auxiliary constraints or priors, failing to capture the underlying causal structure and frequently yielding unreliable or cyclic graphs. In this paper, we propose Mixture-of-Chains (MOC), a framework for directly learning causal graphs from human causal judgments by modeling them as a mixture of latent causal chains. Each chain represents a coherent pathway within human belief structures, which allows MOC to capture variati…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06329">Errata for the AutoLogi English Verifiers: Missing Global Rules, Mis-encoded Constraints, and Unsatisfiable Variants</a></strong><br />
+  摘要：arXiv:2612.06329v1 Announce Type: new Abstract: AutoLogi grades open-ended logic-puzzle answers with a program verifier for each puzzle. While using the English test set in our own experiments, we found answers that the official verifier accepts although they break a rule stated in the puzzle text, and correct answers that it rejects. We read the official verifier code of the 93 base puzzles behind the 698 tasks we use, without executing it, and wrote an independent checker for each puzzle from its text. 38 of the 93 base puzzles have a demonstrated verifier error, that is, an inconsistency with the text on at least one complete task (39 if we include base puzzle 139, whose official exemption we treat as a relaxation of the printed rule); 43 have a finding under our classification, and in …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06330">Level of Detail Attention: Allocating Resolution Instead of Sparsity</a></strong><br />
+  摘要：arXiv:2612.06330v1 Announce Type: new Abstract: Most sparse attention methods attend to a subset of keys, ignoring the rest and thereby amplifying any mistakes while entirely removing the ignored set from softmax normalization. We introduce Level of Detail (LoD) Attention, a training-free approximation to dense softmax attention that represents less important keys and values at reduced resolution instead of discarding them. For language inference, LoD requires no changes to pretrained model weights and achieves $O(N^{3/2})$ prefill work and $O(N^{1/2})$ work per decode step. Experiments on Qwen3.8 and K2 Horizon show that LoD largely preserves aggregate quality. On Qwen3.8, two-tier LoD accelerates attention computation by over 6x during both prefill and decode in our 128K prompt batch siz…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06331">FedRACE-P: Risk-Calibrated Personalized Federated Learning for Credit Risk under Heterogeneous Bank Portfolios</a></strong><br />
+  摘要：arXiv:2612.06331v1 Announce Type: new Abstract: Cross-institution credit modeling is a natural federated learning (FL) problem: borrower records are privacy-sensitive, while portfolios differ sharply in default prevalence, exposure scale, and risk composition. Yet standard FL optimizes average predictive loss, whereas a lender consumes probability of default (PD) estimates for decisions in which miscalibration and high-exposure missed defaults can matter more than a small change in average accuracy. We propose FedRACE-P, a risk-aligned personalized FL framework combining exposure-weighted tail learning, Brier regularization, bounded lender-risk-aware aggregation, proximal local adaptation, and local monotone calibration. We evaluate it on three public credit benchmarks plus 216,782 mature …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06332">CORE-DRAFT: Cost-Reward Modeling for Draft Length Routing in Batched Speculative Decoding</a></strong><br />
+  摘要：arXiv:2612.06332v1 Announce Type: new Abstract: Autoregressive large language model decoding advances one token per target-model step, leaving little parallel work within each request. Speculative decoding improves utilization by drafting multiple future tokens and verifying them together. However, the situation changes in large batches. Vanilla decoding already provides substantial parallelism across requests. Longer drafts then add work to the shared verification pass, while their marginal benefit becomes smaller. This makes draft-length selection a batch-level cost-reward tradeoff rather than an independent per-request choice. This work introduces \textbf{\textsc{CoRe-Draft}}, a cost-reward framework for draft length routing in batched speculative decoding. At each verification iteratio…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06333">Adversarial stability of null-space and residual networks</a></strong><br />
+  摘要：arXiv:2612.06333v1 Announce Type: new Abstract: Null-space networks add a learned correction to a regularized reconstruction only in the null space of the forward operator, so their output is consistent with the data. We show that, under adversarial perturbations, the reconstruction error splits exactly into a range and a null-space component. The range component equals that of the pseudoinverse, and its worst case is computable for given noise; the null-space component is identical for a null-space network and a residual network when their inner networks have the same weights, and is bounded by a local cross-calmness constant of this network. Accurate null-space completion forces this constant to be large for images that differ mainly in the null space. Experiments in limited-angle CT ill…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06335">Embedding Highly Localized Weather Conditions into Electricity Demand Forecasting through Deep Learning</a></strong><br />
+  摘要：arXiv:2612.06335v1 Announce Type: new Abstract: Electricity demand is driven, in part, by heterogeneous local weather conditions, which are shifting under climate change. Here, we present a data-centric framework based in a novel deep learning fusion model to predict electricity demand across US balancing authorities while preserving the critical local weather information. To demonstrate the applicability to demand forecasting, we conduct a retrospective and prospective demand analysis that shows how shifting weather conditions have already led to demand increases across much of the US and will continue to lead to increased demand in the future under climate change. Specifically, our fusion model achieves a mean absolute percentage error (MAPE) of 2.1-4.5 within the observational period. A…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06336">TG-PFT: A Topography-Guided Progressive Focused Transformer for Flood Map Downscaling</a></strong><br />
+  摘要：arXiv:2612.06336v1 Announce Type: new Abstract: Flood warning and emergency response require timely, accurate, and spatially detailed flood maps. Fine-grid hydrodynamic simulations provide such maps but are computationally expensive. Coarse-grid simulations are faster but less accurate and lack spatial detail. Flood map downscaling addresses this trade-off by refining coarse-grid flood maps onto a fine grid. Recent studies use deep learning models from image super-resolution to learn this refinement. However, these studies do not fully exploit the fine-grid topography as guidance and overlook the severe imbalance between dry and flooded cells. We therefore propose the Topography-Guided Progressive Focused Transformer (TG-PFT) with multi-scale topographic guidance, which fuses the fine-grid…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06337">BitECG: Ultra-Compact 1.58-bit Ternary Neural Networks for Real-Time Edge ECG Biometrics</a></strong><br />
+  摘要：arXiv:2612.06337v1 Announce Type: new Abstract: Deep learning models for Electrocardiogram (ECG) biometric identification are accurate, but their memory and energy demands are hard to meet on edge hardware. This paper presents BitECG, an ultra-compact 1.58-bit ternary 1D convolutional neural network trained from scratch with quantization-aware training and edge-preserving signal refinements. Hardware feasibility is assessed without accelerator bias on a single-thread CPU benchmark that profiles memory, single-core latency, operation counts, and a theoretical CMOS energy model; identification is evaluated on ECG-ID, CYBHi, and Heartprint. BitECG reaches 88.46% record identification on Heartprint and 81.48% on ECG-ID, within 2.1~points of its FP32 student on Heartprint and 0.7~points above i…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06338">Improving and Learning to Guide Heuristics for 2-Edge-Connectivity Augmentation: Efficient, Lightweight, and Generalizable</a></strong><br />
+  摘要：arXiv:2612.06338v1 Announce Type: new Abstract: In recent years, improving combinatorial optimization with machine learning has become an active area of research and experimentation. The 2-Edge-Connectivity Augmentation problem, which asks for a minimum-cost subset of candidate edges to add to a graph so that it becomes 2-edge-connected, is a fundamental NP-hard problem with important applications in network reliability and infrastructure design. In this paper, we first improve upon an existing heuristic by integrating structural reductions directly into the solving process while also significantly reducing the time complexity of the reductions. We then introduce the first machine learning approach for this problem, training a lightweight Graph Neural Network (GNN) on 30-node graphs and us…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06381">Clustering-Based Real-Time Traffic Accident Prediction with Explainable AI for Improved Risk Assessment</a></strong><br />
+  摘要：arXiv:2612.06381v1 Announce Type: new Abstract: This paper presents a novel approach for real-time traffic accident prediction that leverages a clustering-based methodology and integrates multiple data sources, including historical accident records, traffic conditions, weather information, and road infrastructure characteristics. The proposed system identifies accident-prone zones by analyzing geospatial patterns in accident occurrences and clusters these zones based on multi-criteria similarities. Subsequently, six predictive models are trained separately on each cluster to capture context-specific risk factors. The performance of the cluster-based models is evaluated against a global model trained on the entire dataset, showing that specialized models outperform the global model in detec…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06446">Scaling Parallel Spiking Language Models on WikiText-2: Benchmarking StateLeaky and Two Higher-Order Extensions</a></strong><br />
+  摘要：arXiv:2612.06446v1 Announce Type: new Abstract: Spiking neural networks (SNNs) promise sparse, event-driven computation, but training them on language has been limited by sequential backpropagation through time. StateLeaky, a reset-free leaky integrate-and-fire layer that trains as a parallel convolution, removes this bottleneck. We benchmark it on WikiText-2 against parameter-matched Transformer and GRU baselines, and we add two parallelizable extensions: ComplexStateLeaky, which uses oscillatory complex eigenvalues, and SecondOrderStateLeaky, which cascades two leaky filters and reads out both states. A grid of 109 runs covers three model sizes (1.9M to 17.5M parameters), five context lengths (128 to 2048), and two ablations under an identical 40M-token budget. At the small scale, StateL…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06453">Variance Path Diffusion: Per-Region Noise Schedules for Inpainting and Motion In-Betweening</a></strong><br />
+  摘要：arXiv:2612.06453v1 Announce Type: new Abstract: Diffusion models corrupt each coordinate on a single, predefined noise schedule, yet most conditional tasks, such as inpainting, local editing, and motion in-betweening, require noise levels that differ across space and time. Existing methods specify such region-wise schedules separately for each task. We study the problem by treating the variance as a random variable. Variance Path Diffusion (VPD) models the cumulative noise as a Gamma process pinned in expectation to a nominal schedule, making variance allocation a free design variable. We show that under a shared rate, a well-behaved low-noise regime forces the path to be nearly deterministic, and repair it with a Time-Varying-Rate (TVR) construction based on Beta thinning, which restores …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06454">Judging chains of thought before they end</a></strong><br />
+  摘要：arXiv:2612.06454v1 Announce Type: new Abstract: A reasoning model works through a chain of thought before it answers, and every step it writes costs computation. Serving or training one means deciding when a chain's answer is settled enough to stop, how to split a budget across problems, and how to reward steps. A process reward model, a second model that grades each step, turns a chain into a running tally of evidence on whether its final answer will be right. When the grades are calibrated and, given whether the chain is correct, independent and equally informative, a correct chain needs on average about $\log((1-\delta)/\delta)/K$ steps to call its outcome with confidence $1-\delta$, where $K$ is the evidence one grade adds. So more confidence costs only logarithmically more steps, whil…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06459">Few-shot Task Learning via Compositional Concept Inference</a></strong><br />
+  摘要：arXiv:2612.06459v1 Announce Type: new Abstract: Humans can learn new tasks from just a few demonstrations. Prior methods like behavior cloning struggle to replicate this ability because they imitate demonstrations without learning the underlying concepts, such as goals, positional relations, and constraints. To address this challenge, we propose COIN, an approach that solves novel tasks by inferring familiar concepts from contextual demonstrations then composing them. We implement this approach with a diffusion model, and show that it is effective at few-shot learning across diverse domains. On tasks including object rearrangement and goal-oriented navigation, COIN recombines previously seen concepts to solve novel tasks at inference time. On the LIBERO robotics benchmark, COIN achieves a …</p>
+</li>
+</ul>
+<h2>arXiv (cs.AI)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06323">Why Personalized LLM Agents Fail at Implicit Preference Updates</a></strong><br />
+  摘要：arXiv:2612.06323v1 Announce Type: new Abstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts through life events rather than explicit declarations. Whether a preference revision successfully registers with the assistant is therefore a property of the coupled interaction system rather than a capability of the model in isolation. We introduce a novel diagnostic framework that rigorously isolates implicit event-to-preference inference from standard memory retrieval. Evaluating nine models on 27,720 items, we find that assistants honor explicitly declared revisions with near-perfect accuracy but barely recognize revisions implied by events, performing significantly below chance at 2.2 to 13…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06327">How Large Language Models Can Autonomously Perform Decision Analysis: Where the Boundary Lies, on a Classical Influence Diagram</a></strong><br />
+  摘要：arXiv:2612.06327v1 Announce Type: new Abstract: Can a large language model autonomously perform decision analysis correctly? We test seven models from four providers on the Oil Wildcatter influence diagram, a classical problem with a known correct answer. The answer depends on where the computation is done. Computed in context, narrow single-step tasks are reliable once a previously unrecognized structured-output defect is fixed (a reasoning field must precede the numeric answer), but integration across steps fails through several distinct mechanisms, and one representation can make a step numerically ill-conditioned. Delegated to code, the picture changes. Across the seven models, writing a program yields a fully correct top-down answer in 82% of runs versus 39% answering directly (60% un…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06334">SWO: Structured Workflow Optimization for Self-Improving AI Agents</a></strong><br />
+  摘要：arXiv:2612.06334v1 Announce Type: new Abstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow component, and repeatedly re-evaluate the system. This challenge becomes more severe as agent workflows grow more complex and failures can arise from prompts, tools, routing logic, workflow structure, or code. We introduce Structured Workflow Optimization (SWO), an evaluation-driven framework for iterative agent self-improvement. SWO provides the meta-optimizer with three forms of structured context: (1) structured failure evidence, (2) an explicit editable-surface representation over prompts, tools, workflow scaffolding, and executable code, and (3) cross-iteration optimization memory that record…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06341">OwnPI: Your Own Principal Investigator</a></strong><br />
+  摘要：arXiv:2612.06341v1 Announce Type: new Abstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains challenging. Here, we present a research agent, OwnPI, designed to achieve end-to-end research from an initial question through the preparation of a scientific manuscript and its accompanying materials. OwnPI currently focuses on neuroscience and closely related areas, and its architecture separates a general research core from domain-specific extensions. The core organizes work into stages, applies iterative produce--review cycles to research objectives, and provides high-level guidance on the overall direction of a project. It also supports the management of research progress, ongoing processes…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06345">Language-Mass Precision: A Measure-Theoretic View of Finite Logs and Infinite Model Languages</a></strong><br />
+  摘要：arXiv:2612.06345v1 Announce Type: new Abstract: In process mining, precision assesses how much behaviour permitted by a process model is unsupported by the observed event log. We propose Language-Mass Precision (LMP): a quotient-based measure of model-language precision, defined as the mass of observed traces admitted by the model divided by the mass of the entire model language. These masses are not empirical frequencies and do not constitute a stochastic model of the process. Rather, they are derived from a a fixed, full-support, reference measure that renders language precision well-defined for infinite languages and supports additive trace-level attribution of imprecision. We demonstrate that LMP satisfies the precision axioms of Tax et al. LMP separates precision from fitness, respect…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06351">TRACE: Benchmarking Agentic Causal Estimation from Text under Covariate and Posterior Shift</a></strong><br />
+  摘要：arXiv:2612.06351v1 Announce Type: new Abstract: Average treatment effect (ATE) estimation is central to causal inference, but extending it to settings with open-ended text covariates is not straightforward. An estimator must connect information in individual narratives to a target-population effect, even when source and target populations differ in their covariates and causal mechanisms. Large language models (LLMs) can interpret text and perform mathematical reasoning, but those abilities alone do not ensure reliable effect estimates. To study this gap, we introduce TRACE-Bench, an end-to-end benchmark built from social narratives for evaluating ATE estimation across shifted source and target domains. Generic LLM agents, including direct estimation and planning-based approaches, are unrel…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06375">Nomi-Mem: Hippocampus-Neocortex-Inspired Sparse-Dense Memory Self-Organization for LLM Agents</a></strong><br />
+  摘要：arXiv:2612.06375v1 Announce Type: new Abstract: Memory is essential for LLM agents to retain and reuse information, but reliable associative access remains challenging over extended interactions. Relevant evidence may span temporally distant interactions, yet existing methods often decouple associative memory organization from fine-grained evidence retrieval and therefore miss related information. Inspired by hippocampus-neocortex interactions in human memory, we propose Nomi-Mem, a sparse-dense memory self-organization framework for LLM agents. Within the resulting memory bank, Sparse Attractor (SA) performs associative indexing over topic basins, while Dense Representation (DR) supports fine-grained memory consolidation over candidate chunks. Sparse-to-dense activation and dense-to-spars…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06379">Interpretability Needs Four Levels: Recognition, Behavior, Decision, and Prediction</a></strong><br />
+  摘要：arXiv:2612.06379v1 Announce Type: new Abstract: We propose four compositional levels of intelligence as a framework for interpreting machine learning models: Recognition, Behavior, Decision, and Prediction. Recognizing an object identifies what it is, and knowing its behavior specifies what it does and what an agent can do with it. A decision selects a path through those possibilities toward a goal. Next-token prediction and passive probabilistic extrapolation can operate at any level. Level 4 Prediction asks a different question: how would events unfold over time if the agent made a different decision, and why? Each level supplies the explanatory vocabulary for the next, even when a running model loops across all four in parallel. Current interpretability tools focus on Recognition and sh…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06384">From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades</a></strong><br />
+  摘要：arXiv:2612.06384v1 Announce Type: new Abstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective judging methods offer statistical error guarantees but typically require pre-deployment calibration data, which may be unavailable in online scenarios, whereas JEV-based cascading leverages informative native confidence scores to reduce reliance on such data but lacks explicit error control. To address this gap, we propose JASCO (Judging with Adaptive Selective Cascades Online), a closed-loop framework that integrates online confidence calibration, adaptive cascading under a shared error budget, and selective human feedback. Together, these components enable online error control without requiring…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.06385">HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift</a></strong><br />
+  摘要：arXiv:2612.06385v1 Announce Type: new Abstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions under distribution shift. We introduce HARNESS-SHIFT, a procedure for revising decision rules in LLM agents. It acquires outcomes where admissible edits disagree and saves their consensus with the original policy as a fallback. We characterize what diagnostic queries can identify and bound accuracy changes by the fraction of inputs on which an admissible edit can change a decision. Of 24 simulated episodes, 19 had a uniquely identifiable target. A symbolic decision tree recovered the target in all identifiable episodes using 54 labels in total. A local language model succeeded in 13 episodes us…</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline">Avent of TinyGo: //go:inline</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://r1w1s1.github.io/articles/nixos-manifesto/">NixOS is not just a distro — it's a manifesto</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://ahelwer.ca/post/2026-12-06-tla-tutorial/">Create your own TLA+ tools</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://hackernoon.com/the-last-human-release-of-sqlite">The Last Human Release of SQLite</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf">Expert commentaries on AI-generated mathematical proofs</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://ryelang.org/blog/posts/filter-map-reduce-of-error-handling/">What are the filter / map / reduce of error handling?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.notebookcheck.net/Intel-finds-Hyper-Threading-bug-affecting-multiple-Core-CPU-generations-but-has-no-fix-for-it.1468434.0.html">Intel Hyper-Threading bug in multiple Core CPU generations</a></strong><br />
+  摘要：Intel erratum documentation: https://edc.intel.com/output/DownloadPdfDocument?id=11862 Comments</p>
+</li>
+<li>
+<p><strong><a href="https://klauria.tech/for-random-numbers-on-the-gpu-encrypt-a-counter/">For random numbers on the GPU, encrypt a counter</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://discourse.nixos.org/t/100-of-bird-configuration-in-nix/81302">Turning BIRD configuration language into NixOS modules through lexer and parser specifications</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://carette.xyz/posts/intel_xe3_vs_apple_m2_bf16_gap/">Intel Xe3 vs Apple M2 bfloat16 gap</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.forester-notes.org/K9UX/">How we sped up Forester by 10x</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://rodrigodd.github.io/2026/12/05/rust-embedded-from-scratch.html">Embedded Rust from Scratch</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://puszke.itch.io/asepritemodelmaker">Aseprite Model Maker 3D</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111669/">Kernel prepatch 7.4-rc6</a></strong><br />
+  摘要：The 7.4-rc6 kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early: Put another way: the next merge window will be a very leisurely one and I expect to drag my feet because I have family around and other things to do. But that does <em>not</em> mean that pull requests could then be late. Quite the reverse: I would want everybody else to get their pull requests lined up early, so that all the other maintainers can also go into holiday food coma hibernation mode. Let's make the holiday season quiet and calm for everybody. Line everything up <em>before</em> xmas. Send me your pull request for 7.5, and then just close up shop.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111654/">Five more stable kernel updates</a></strong><br />
+  摘要：The 7.3.8 , 6.18.67 , 6.12.121 , 6.6.164 , and 6.1.194 stable kernel updates have been released; each contains another large set of important fixes.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1108358/">[$] DNF4 and modularity slated to go away in Fedora 46</a></strong><br />
+  摘要：The Fedora Project switched to DNF5 , a C++ rewrite of the DNF package manager , with the Fedora&#160;41 release in October&#160;2024. However, remnants of the legacy DNF4 stack remain in the distribution as well as throughout the tooling used to build and release Fedora Linux. This will require more planning and porting work before the DNF4 components are removed for good. After a few weeks of deliberation and discussion, the Fedora Engineering Steering Committee (FESCo) has given the green light to move forward with a change proposal to finally remove the legacy DNF4 software stack as well as the support for the modularity initiative that allowed multiple components with different lifecycles.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111669/">Kernel prepatch 7.4-rc6</a></strong><br />
+  摘要：The 7.4-rc6 kernel prepatch is out for testing. Linus said that things are beginning to settle, and is encouraging maintainers to get their 7.5 pull requests ready early: Put another way: the next merge window will be a very leisurely one and I expect to drag my feet because I have family around and other things to do. But that does <em>not</em> mean that pull requests could then be late. Quite the reverse: I would want everybody else to get their pull requests lined up early, so that all the other maintainers can also go into holiday food coma hibernation mode. Let's make the holiday season quiet and calm for everybody. Line everything up <em>before</em> xmas. Send me your pull request for 7.5, and then just close up shop.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111654/">Five more stable kernel updates</a></strong><br />
+  摘要：The 7.3.8 , 6.18.67 , 6.12.121 , 6.6.164 , and 6.1.194 stable kernel updates have been released; each contains another large set of important fixes.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1108358/">[$] DNF4 and modularity slated to go away in Fedora 46</a></strong><br />
+  摘要：The Fedora Project switched to DNF5 , a C++ rewrite of the DNF package manager , with the Fedora&#160;41 release in October&#160;2024. However, remnants of the legacy DNF4 stack remain in the distribution as well as throughout the tooling used to build and release Fedora Linux. This will require more planning and porting work before the DNF4 components are removed for good. After a few weeks of deliberation and discussion, the Fedora Engineering Steering Committee (FESCo) has given the green light to move forward with a change proposal to finally remove the legacy DNF4 software stack as well as the support for the modularity initiative that allowed multiple components with different lifecycles.</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-rc6">Linux 7.4-rc6 Released With Plenty More AI Bug Fixes</a></strong><br />
+  摘要：While the Linux 7.4 kernel cycle should be slowing down with the "-rc6" now released, changes continue to flow heavy in this AI/LLM driven world. Linux 7.4 is still working toward the stable release before the end of December but patch activity remains high and hopefully will not interfere with Linus Torvalds' food-coma plans for the holidays...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/USB4STREAM-Coupling">Intel Further Enhancing USB4STREAM PC-To-PC Transfers With New Coupling Feature</a></strong><br />
+  摘要：Earlier this year Intel introduced USB4STREAM to Linux for transferring raw packets from one host to another via USB4/Thunderbolt. This can allow for some nifty uses of high speed transfers over USB4 between systems. For Linux 7.5, they are preparing to introduce a new coupling feature to USB4STREAM to help with setups where more than two systems are connected via USB4...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Intel-Wildcat-Lake-R-Linux">First Linux Patch Appears For Intel Wildcat Lake R</a></strong><br />
+  摘要：The first patch surfaced on the Linux kernel mailing list this week for "Wildcat Lake R". There have been rumors of a Wildcat Lake Refresh launching in 2027 to provide more performance and on the Intel 18A-P process while "Panther Lake R" has also appeared in the Linux kernel in recent months as the rugged version of Panther Lake...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Zlib-Update">Linux 7.5 Finally Updating Zlib DEFLATE Code From The Late 1990s</a></strong><br />
+  摘要：The Linux kernel's in-tree ZlibDEFLATE code is used by various file-systems like Btrfs and F2FS for offering compression, the Crypto API, crash/panic diagnostics compression, and other areas. Yet that lib/zlib_deflate code within the kernel to now has been based on Zlib version 1.1.3. Zlib 1.1.3 debuted back in July of 1998. Finally for Linux 7.5 that in-kernel Zlib code is being updated against the latest upstream Zlib code...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Android-NDK-ARM64-Linux-Host">Android NDK Finally Supporting ARM64 Linux Hosts</a></strong><br />
+  摘要：A surprisingly long overdue change to Android's Native Development Kit (NDK) for the upcoming r31 version is finally supporting ARM64 Linux hosts alongside x86_64...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-rc6-NVMe-Fixes">Linux 7.4-rc6 Bringing Workaround For Micron 2100 and UMIS AM6B0 SSDs</a></strong><br />
+  摘要：The Linux 7.4-rc6 kernel release due out later today is heavy on NVMe fixes...In the AI era and with quirky hardware still coming to market...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GNOME-Moose-1.0">GNOME-Focused Moose Local AI App Reaches v1.0</a></strong><br />
+  摘要：Moose is one of the applications working on local AI integration for the GNOME desktop. The third-party project built around GTK/libadwaita and leveraging Ollama for the heavy lifting is now at version 1.0...</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/velocityzen/Plays">Show HN: Plays – a video player for macOS and Linux that gets HDR right</a></strong><br />
+  摘要：Hi HN, Plays is a video player for macOS and Linux focused on accurate HDR: Dolby Vision profile 5 without the purple-and-green tint, and screenshots that keep correct colors. - Maps HDR10, HDR10+, HLG and Dolby Vision (profiles 5, 7, 20) correctly; EDR on macOS, tone mapped elsewhere - Takes screenshots with correct colors - Casts to Chromecast, Google TV, Apple TV, DLNA, with HDR passthrough or SDR conversion - Plays many files or streams side by side, each in its own block with its own audio output - <code>plays</code> CLI with JSON output, plus Lua scripting - Hardware decoding: VideoToolbox, VA-API, NVDEC, VDPAU. Built on gpui (Zed&#x27;s UI framework) The blocks layout and Lua scripting were inspired by Rex, Superlogical&#x27;s terminal multiplexer ( https:&#x2F;&#x2F;www.superlogical.com&#x2F;…</p>
+</li>
+<li>
+<p><strong><a href="http://allthingsembedded.blogspot.com/2026/12/cubie-a7z-v2-boot-up-on-mainline-linux.html">Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU</a></strong><br />
+  摘要：Mainline Linux 7.1 on the $29 Cubie A7Z – Dual 4-Lane ISP and Open NPU</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/seunggabi/jetbrains-window-tabs">Show HN: Project Tabs for JetBrains IDEs on Windows and Linux</a></strong><br />
+  摘要：Show HN: Project Tabs for JetBrains IDEs on Windows and Linux</p>
+</li>
+<li>
+<p><strong><a href="https://itsfoss.com/news/openeuler-as-agentic-os/">AI Agents Need an Operating System Designed Around Them</a></strong><br />
+  摘要：AI Agents Need an Operating System Designed Around Them</p>
+</li>
+<li>
+<p><strong><a href="https://opsh.dev/">Show HN: Opsh – A terminal AI assistant for Linux servers over SSH</a></strong><br />
+  摘要：Show HN: Opsh – A terminal AI assistant for Linux servers over SSH</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50783800">Ask HN: What apps are not preinstalled with standard Linux distros, but should?</a></strong><br />
+  摘要：Clarifying here cause the title would be too long otherwise: By &quot;apps&quot; I mean any kind of program, not just products similar to iOS&#x2F;Andorid apps. By &quot;standard distros&quot; I mean full-featured OS addressed to be as general as possible, that is, graphical user interface based installation packages aimed at replacing as much need for Windows from an average user as possible, if not a true drop-in-replacement (not strictly necessary for this deifinition, but sure would help a lot). By &quot;should&quot; I mean your opinion, not some localized corporate average. I seek human thoughts here. Thank y&#x27;all for any answers!</p>
+</li>
+<li>
+<p><strong><a href="https://shubham0204.github.io/blogpost/programming/cuda-executable-ioctl">How Userspace CUDA Programs Communicate with Nvidia GPUs on Linux</a></strong><br />
+  摘要：How Userspace CUDA Programs Communicate with Nvidia GPUs on Linux</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/">Prime Video drops Vought Rising trailer at CCXP Brazil</a></strong><br />
+  摘要："We will transform you from tools of the military into symbols of prosperity."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/">Steam's canceled Next Fest leaves indie developers scrambling to survive</a></strong><br />
+  摘要：Waiting four more months isn't an option for developers “on the cusp of insolvency."</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/compute-pointer-migration-rollback/">The migration pattern that turns rollback into a config change, not a fire drill</a></strong><br />
+  摘要：Every data platform migration has the same hidden variable: the cost of a bad rollback. That one number &#8212; how The post The migration pattern that turns rollback into a config change, not a fire drill appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/coding-agents-try-again/">Try again, please: Why coding agents should go back and check their work.</a></strong><br />
+  摘要：If at first you don&#8217;t succeed, try, try again. It&#8217;s a saying so old that nobody is quite sure who The post Try again, please: Why coding agents should go back and check their work. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/camille-fournier-system-context/">Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up</a></strong><br />
+  摘要：Camille Fournier, author of The Manager&#8217;s Path and Platform Engineering, opened her Monster Scale Summit keynote earlier this year with The post Camille Fournier: Your optimization won’t matter if downstream systems can’t keep up appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li><strong><a href="https://www.redhat.com/en/blog/migrating-virtual-machines-red-hat-openshift-service-aws">Migrating virtual machines to Red Hat OpenShift Service on AWS</a></strong><br />
+  摘要：When it comes to moving your virtual machines (VMs) to a new platform, having the right resources and a clear strategy is critical. Red Hat and Amazon Web Services (AWS) are here to help you maximize the value of your VM migrations to Red Hat OpenShift Service on AWS (ROSA). Whether you are exploring ROSA to escape rising legacy hypervisor costs, adopting a true hybrid cloud strategy or charting a modernization strategy for the future, we have a solution tailored for you. What is Red Hat OpenShift Virtualization on ROSA?Red Hat OpenShift Virtualization is an included operator with ROSA. It giv</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/30/from-runtime-alert-to-merge-request-an-ai-agent-that-mitigates-kubernetes-threats-with-falco-and-kyverno/">From runtime alert to merge request: An AI agent that mitigates Kubernetes threats with Falco and Kyverno</a></strong><br />
+  摘要：Kubernetes has become the standard platform for running business applications, from ecommerce services to cloud-native network functions. Workloads are created, scaled and replaced every few minutes, and every container is a potential entry point for an...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/27/control-the-harness-own-your-sovereignty/">Control the harness, own your sovereignty</a></strong><br />
+  摘要：AI has grown up fast. It&#8217;s not a lab experiment anymore &#8211; it&#8217;s running in production, powering real decisions, in every industry one can name. But sit in on any conversation about scaling AI and it...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/18/optimizing-kubernetes-admission-control-where-kyvernos-cel-admission-cost-actually-goes/">Optimizing Kubernetes admission control: Where Kyverno’s CEL admission cost actually goes</a></strong><br />
+  摘要：Kyverno&#8217;s CEL (Common Expression Language)-based engines exist to evaluate policy expressions. So when we profiled the admission path, we expected to find the bulk of the cost in CEL evaluation. It was not there. About 86%...</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
