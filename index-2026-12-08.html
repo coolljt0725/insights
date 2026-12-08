@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-08</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-08</h1>
+      <span class="meta">2026-12-08 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-08</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/">NASA's Roman telescope opens its eyes to an infinitude of galactic wonders</a></strong><br />
+  摘要："I think you'll just be left in a state of wonder at what is out there."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/shady-spreadsheets-altered-scantrons-arkansas-bar-exam-scandal-blows-wide-open/">Recovered files expose years of bar exam tampering in Arkansas</a></strong><br />
+  摘要：Alleged tampering went on for 5 years.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/new-obesity-drug-retatrutide-confirmed-as-most-powerful-yet-in-head-to-head/">New obesity drug, retatrutide, confirmed as most powerful yet in head-to-head</a></strong><br />
+  摘要：People on retatrutide lost up to 29% of weight, while those on tirzepatide lost up 23.5%.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/california-orders-wireless-carriers-to-publish-accurate-signal-strength-maps/">California orders wireless carriers to publish accurate signal strength maps</a></strong><br />
+  摘要：AT&#038;T, Verizon, and T-Mobile want to keep their internal coverage data secret.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/iran-claims-it-captured-us-drone-boat-that-rescued-f-16-pilot-near-strait-of-hormuz/">Iran claims it captured US drone boat that rescued F-16 pilot near Strait of Hormuz</a></strong><br />
+  摘要：Iran posted photos and video of a beached US Saronic Corsair drone boat.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/">Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious</a></strong><br />
+  摘要：Admission highlights how Steam's AI disclosure rules can be insufficient.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/f1-in-abu-dhabi-an-unexpectedly-good-race-even-if-the-stakes-were-low/">F1 in Abu Dhabi: Now no one has to drive these cars again</a></strong><br />
+  摘要：The 2026 season delivered some good racing despite flawed technical regulations.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/">2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV</a></strong><br />
+  摘要：The new GT-S is more performance-focused than the Grand Touring.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/">A love letter to arcades: How I helped make Arcade Dreams</a></strong><br />
+  摘要：Arcade Dreams explores arcade history, from early mechanical amusements to modern games.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/">Tidal is getting rid of 29 million AI songs nobody asked for</a></strong><br />
+  摘要：About 85,000 AI songs hit Tidal daily, and 96% never get a single listen.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/spacex-and-tesla-abandon-merger-cant-agree-on-how-much-tesla-is-worth/">SpaceX and Tesla abandon merger, can't agree on how much Tesla is worth</a></strong><br />
+  摘要：Musk thinks merger "would be a good idea," but Tesla's shareholders might not.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/">It's been a long wait, but here's the Beyond the Spider-Verse trailer</a></strong><br />
+  摘要：“You always gotta make a choice, Miles, or the choice will make you.”</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://postbirdapp.com/">Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows</a></strong><br />
+  摘要：Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows</p>
+</li>
+<li>
+<p><strong><a href="https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/">21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</a></strong><br />
+  摘要：21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets</p>
+</li>
+<li>
+<p><strong><a href="https://www.openwall.com/lists/oss-security/2026/12/07/3">Unprivileged users can hijack TCP ports on Linux kernels since 4.11</a></strong><br />
+  摘要：https:&#x2F;&#x2F;agus.red&#x2F;writeups&#x2F;tcp-port-hijack&#x2F;</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/joe-butler-23/hrm-kernel">Probabilistic home-row modifiers for QMK and Linux</a></strong><br />
+  摘要：Probabilistic home-row modifiers for QMK and Linux</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix">Linus Torvalds Uncovers Ath10k Linux Driver Fix After Years of Unreliable WiFi</a></strong><br />
+  摘要：Linus Torvalds Uncovers Ath10k Linux Driver Fix After Years of Unreliable WiFi</p>
+</li>
+<li>
+<p><strong><a href="https://namios.dev/namios">NamiOS: Declarative, Opinionated and Polished Linux</a></strong><br />
+  摘要：NamiOS: Declarative, Opinionated and Polished Linux</p>
+</li>
+<li>
+<p><strong><a href="https://age-of-product.com/personal-ai-operating-system/">Creating Your Personal AI Operating System Is Worth the Effort</a></strong><br />
+  摘要：Creating Your Personal AI Operating System Is Worth the Effort</p>
+</li>
+<li>
+<p><strong><a href="https://wasmdroid.dev/">Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</a></strong><br />
+  摘要：Android 17 running in a browser tab on Linux compiled to WebAssembly (unkernel)</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/FastFlowLM-Fully-Open-Source">AMD's FastFlowLM NPU Backend For Ryzen AI Now "Fully Open-Source"</a></strong><br />
+  摘要：FastFlowLM "FLM" is the local AI inference runtime built for NPUs built out of university research and released as open-source while focusing on Ryzen AI NPU support and ultimately the developers joining AMD this past summer. FastFlowLM is what finally made AMD Ryzen AI NPUs useful under Linux since earlier this year. While an open-source project, it turns out there were some non-open-source blobs involved but as of this week is now considered "fully open-source"...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Dozens-Critical-Linux-Patches">Linux Patches Posted Today For Dozens Of Critical &amp; High Rated Kernel Bugs</a></strong><br />
+  摘要：It looks like it's going to be another busy week in the Linux kernel development space with the seemingly never-ending flow of security bugs discovered via AI/LLMs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/LLVM-Begins-Landing-Intel-PISA">LLVM Begins Merging Intel's GPU Portable ISA - PISA Is Their Answer To NVIDIA's PTX</a></strong><br />
+  摘要：This year Intel's GPU software developers have been working a lot on PISA as their new GPU portable ISA. PISA is a programming model and ISA for general purpose parallel programming that is designed to offe "close to the metal" performance while being portable across different GPU models/families. Intel's PISA is akin to NVIDIA's PTX intermediate representation / ISA...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Kwi-0.2-Released">Kwi 0.2 Released As KDE's New &amp; Very Promising Terminal Emulator</a></strong><br />
+  摘要：Kwi 0.2 is out today as the newest feature release to this new and very promising terminal emulator for the KDE Plasma desktop...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/IP-Tunnels-BIG-TCP-Packets">BIG TCP Packets Coming To IP Tunnels In Linux 7.5 For Higher Throughput</a></strong><br />
+  摘要：Building upon Linux's BIG TCP support that allows for larger TSO.GRO packet sizes and can yield some significant performance improvements, BIG TCP packets are next coming to IP tunnel functionality in Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ath10k-One-Line-Torvalds-Fix">Linus Torvalds Uncovers One-Line Ath10k Linux Driver Fix After Years Of Unreliable WiFi</a></strong><br />
+  摘要：For the first time in years, one of Linus Torvalds' laptops has long-term reliability for its WiFi after he uncovered a one-line change to the Ath10k wireless driver. That fix is now merged for the Linux 7.4 kernel and potentially benefiting other wireless adapters too on this Qualcomm Atheros QCA988x / 802.11ac driver...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/amd-aocc-6-halo">AMD AOCC 6.0 Compiler Performance On Ryzen AI Max vs. GCC &amp; Clang</a></strong><br />
+  摘要：Last month when AMD announced the EPYC 9006 SP7 availability, they also quietly released AOCC 6.0 as the newest version of their in-house LLVM/Clang-derived compiler optimized for Zen CPUs. I haven't yet had the time to try out AOCC 6.0 on the new EPYC 9006 (Zen 6) processors, but for those curious how AOCC 6.0 is performing with Zen 5 CPUs, here is a look on Ryzen AI Max+ "Strix Halo" compared to the upstream LLVM Clang and GCC compilers.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/LLVM-Model-Arrow-Panther-Lake">LLVM Changes Arrow Lake &amp; Panther Lake To Using Lunar Lake Scheduling Model</a></strong><br />
+  摘要：The LLVM compiler stack has changed its Intel Arrow Lake, Panther Lake, and Wildcat Lake targeted code to use the Lunar Lake scheduling model rather than the old Alder Lake model...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-MD-RAID6-Faster-x86_64">Faster MD RAID6 Is On The Way For Linux x86_64 Systems</a></strong><br />
+  摘要：A small set of patches to the Linux MD RAID6 code is set o provide some modest performance boosts for Linux x86_64 RAID6 setups thanks to reworking some of the hand-written Assembly code...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/QEMU-AI-Changes">QEMU Now Allowing AI Contributions, Restricting Scope Of Security Disclosures</a></strong><br />
+  摘要：QEMU as an important part of the open-source Linux virtualization stack formerly banned AI-based contributions. But as AI/LLMs have improved and facing the realities of today, QEMU will now permit reasonable AI usage. QEMU is also now restricting the scope of security disclosures in QEMU's codebase due to the overwhelming number of bug reports in recent months...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/CachyOS-More-PGO-EOY2026">CachyOS Finding Great Success With Profile Guided Optimizations (PGO)</a></strong><br />
+  摘要：Developers behind the Arch Linux based CachyOS have been recently going through and re-evaluating their packages with the compiler-based Profile Guided Optimizations (PGO). Various packages have been fixed while some packages are newly PGO optimized...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-AMD-Guest-ESMT">Linux 7.5 Ready With The Guest Support For AMD's Enhanced SMT Protection</a></strong><br />
+  摘要：Enhanced SMT Protection "ESMTP" is a new feature of newer (Zen 5+) AMD EPYC server processors with SEV-SNP to ensure sibling threads of a CPU core are either in an idle state in host more or executing a vCPU from the same VM. ESMTP also supports defining the relationship between vCPUs for noting which vCPUs may run on the same CPU core. With the upcoming Linux 7.5 kernel, the guest support for ESMTP appears ready to ship...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Raspberry-Pi-5-Suspend-To-RAM">Raspberry Pi 5 Finally Sees Suspend To RAM Support</a></strong><br />
+  摘要：The Raspberry Pi 5, Raspberry Pi CM5, and Raspberry Pi 500/500+ devices now have preview-level support for Suspend To RAM...</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://mrbruh.com/zoom/">Finding a zero-day RCE in Zoom's custom video codec</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://dial9-rs.github.io/blog/allocator-contention-in-a-tokio-service/">If you use Tokio, you should override the default allocator</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://agus.red/writeups/tcp-port-hijack/">Unprivileged Linux TCP port hijack (CVE-2026-143532)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://edvong.com/stop-generic-type-explosion/">How to Stop Generic Type Explosion in Rust</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://kerkour.com/rust-fast-cryptography">Modern cryptography is fast, so you have no excuse for continuing to use C and Assembly</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives">GitHub needs collective moderation primitives</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://hex.pm/blog/security-incident-follow-up">Security incident follow-up</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://refactoringenglish.com/blog/tech-stack-first-book/">The Tech Stack for My First Book</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/">The CertiRocq Verified Compiler</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://gracefulliberty.com/articles/document-everything/">Document Everything</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xogium.me/sans-ai-reads-fine-to-ai">Sans AI reads fine to AI. It doesn't read at all to me</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/31am7r/what_are_you_doing_this_week">What are you doing this week?</a></strong><br />
+  摘要：What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.</p>
+</li>
+<li>
+<p><strong><a href="https://simonkoeck.com/writeups/google-formbox-django-template-rce">How I Found an RCE on www.google.com</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.happyfellow.dev/economics-be-damned/">Economics be damned</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.int08h.com/post/how-cooked-are-your-keys/">Yes, P-256 is probably cooked</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/cognition-devin-red-teaming/">Devin is no longer just a coding agent — now it hacks software, too</a></strong><br />
+  摘要：Cognition on Monday launched Devin Red Teaming, a managed penetration testing service that uses swarms of autonomous coding agents to The post Devin is no longer just a coding agent — now it hacks software, too appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-search-production-costs/">Your AI search pilot worked. Elastic asks what it will cost to keep it running.</a></strong><br />
+  摘要：For an enterprise moving AI search from pilot to production, retrieval quality is only part of the decision. While a The post Your AI search pilot worked. Elastic asks what it will cost to keep it running. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/amodei-frontier-ai-legislation/">Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits</a></strong><br />
+  摘要：Anthropic CEO Dario Amodei is taking responsibility for mistakes in his company&#8217;s leaked federal AI legislative proposal, conceding in a The post Anthropic’s CEO admits he never read leaked AI bill — and backs AI speed limits appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Kernel.org</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.kernel.org/">next-20261207: linux-next</a></strong><br />
+  摘要：Version: next-20261207 (linux-next) Released: 2026-12-07</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.4-rc6: mainline</a></strong><br />
+  摘要：Version: 7.4-rc6 (mainline) Released: 2026-12-06 Source: linux-7.4-rc6.tar.gz Patch: full ( incremental )</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.3.8: stable</a></strong><br />
+  摘要：Version: 7.3.8 (stable) Released: 2026-12-06 Source: linux-7.3.8.tar.xz PGP Signature: linux-7.3.8.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-7.3.8</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.18.67: longterm</a></strong><br />
+  摘要：Version: 6.18.67 (longterm) Released: 2026-12-06 Source: linux-6.18.67.tar.xz PGP Signature: linux-6.18.67.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.18.67</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.12.121: longterm</a></strong><br />
+  摘要：Version: 6.12.121 (longterm) Released: 2026-12-06 Source: linux-6.12.121.tar.xz PGP Signature: linux-6.12.121.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.12.121</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.6.164: longterm</a></strong><br />
+  摘要：Version: 6.6.164 (longterm) Released: 2026-12-06 Source: linux-6.6.164.tar.xz PGP Signature: linux-6.6.164.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.6.164</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.1.194: longterm</a></strong><br />
+  摘要：Version: 6.1.194 (longterm) Released: 2026-12-06 Source: linux-6.1.194.tar.xz PGP Signature: linux-6.1.194.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.1.194</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.15.227: longterm</a></strong><br />
+  摘要：Version: 5.15.227 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.15.227.tar.xz PGP Signature: linux-5.15.227.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.15.227</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.10.276: longterm</a></strong><br />
+  摘要：Version: 5.10.276 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.10.276.tar.xz PGP Signature: linux-5.10.276.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.10.276</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1107815/">[$] A native API for Linux configuration: varlink + systemd</a></strong><br />
+  摘要：At Open Source Summit Europe 2026, held in Prague, Czechia in October, Lennart Poettering gave a presentation on the varlink interprocess-communication mechanism and how systemd is using it to provide remote-access APIs for controlling Linux systems. Varlink is fairly minimal, unlike D-Bus , which is effectively being replaced in systemd; existing D-Bus functionality is being maintained, but new features are likely to be varlink-only. Overall, he believes that more projects should be considering a move to varlink.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112004/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird), Debian (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp), Fedora (c-icap, curl, delve, dnsmasq, erlang, gimp, gopass, gopass-hibp, gopass-jsonapi, kernel, libdxfrw, librecad, mariadb12.3, mercurial, mingw-gcc, mingw-python-pip, mingw-zstd, mod_perl, mongo-c-driver, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, ngircd, openvpn, php-pecl-mongodb2, pipx, python-discovery, pytho…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110270/">[$] Asymmetric cryptography is feeling the squeeze</a></strong><br />
+  摘要：Asymmetric cryptography depends on having problems that are easy to solve if some private information is known, and hard to solve otherwise. What exactly "easy" and "hard" mean in this context may need some rethinking, however, following recent mathematical discoveries. Integer factorization (which RSA encryption relies on) has been discovered to be easier than previously thought. Researchers from the Max Planck Institute for Security and Privacy and Ruhr University Bochum may have also figured out how to solve the discrete-logarithm problem (which elliptic-curve cryptography relies on) in sub-exponential time on a classical computer. Researchers from Zhejiang University then refined that algorithm to operate deterministically . Finally, a separate advance may expose theoretical flaws in t…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110805/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), Debian (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), Fedora (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), Mageia (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), Oracle (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), Red Hat (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), SUSE (bson-de…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1107815/">[$] A native API for Linux configuration: varlink + systemd</a></strong><br />
+  摘要：At Open Source Summit Europe 2026, held in Prague, Czechia in October, Lennart Poettering gave a presentation on the varlink interprocess-communication mechanism and how systemd is using it to provide remote-access APIs for controlling Linux systems. Varlink is fairly minimal, unlike D-Bus , which is effectively being replaced in systemd; existing D-Bus functionality is being maintained, but new features are likely to be varlink-only. Overall, he believes that more projects should be considering a move to varlink.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112004/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (389-ds-base, dnsmasq, fence-agents, firefox, freeradius, glib2, ipa, kernel, mariadb:10.11, mstflint, perl-HTTP-Date, postgresql-odbc, postgresql18, postgresql:16, python3, and thunderbird), Debian (chromium, corosync-qdevice, ffmpeg, freerdp2, kernel, libde265, libheif, opensc, openvpn, prosody, rtpengine, and shibboleth-sp), Fedora (c-icap, curl, delve, dnsmasq, erlang, gimp, gopass, gopass-hibp, gopass-jsonapi, kernel, libdxfrw, librecad, mariadb12.3, mercurial, mingw-gcc, mingw-python-pip, mingw-zstd, mod_perl, mongo-c-driver, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, ngircd, openvpn, php-pecl-mongodb2, pipx, python-discovery, pytho…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110270/">[$] Asymmetric cryptography is feeling the squeeze</a></strong><br />
+  摘要：Asymmetric cryptography depends on having problems that are easy to solve if some private information is known, and hard to solve otherwise. What exactly "easy" and "hard" mean in this context may need some rethinking, however, following recent mathematical discoveries. Integer factorization (which RSA encryption relies on) has been discovered to be easier than previously thought. Researchers from the Max Planck Institute for Security and Privacy and Ruhr University Bochum may have also figured out how to solve the discrete-logarithm problem (which elliptic-curve cryptography relies on) in sub-exponential time on a classical computer. Researchers from Zhejiang University then refined that algorithm to operate deterministically . Finally, a separate advance may expose theoretical flaws in t…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110805/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (edk2, git, gpgme, libreswan, mariadb11.8, mysql8.4, mysql:8.4, nodejs22, nodejs24, nodejs26, opentelemetry-collector, python-urwid, sqlite, and tomcat), Debian (hsqldb1.8.0, imagemagick, libapache2-mod-perl2, libreoffice, opensaml, pdns, poetry, shibboleth-sp, and wordpress), Fedora (coturn, mariadb12.3, perl-JSON-XS, perl-libnet, perl-Mail-SPF, perl-Net-DNS, python-pillow, python3.15, tuned, and xen), Mageia (brotli, git, mariadb, net-snmp, packages, python-pillow, rclone, roundcubemail, rply, and virtualbox-kvm, kmod-virtualbox, virtualbox), Oracle (emacs, git, gpgme, grafana, kernel, krb5, nodejs24, python-urwid, python3.12, sqlite, tomcat, and xorg-x11-server), Red Hat (freerdp, nodejs24, nodejs26, nodejs:24, and nodejs:26), SUSE (bson-de…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/">Choosing a vendor-neutral AI coding harness</a></strong><br />
+  摘要：AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/01/building-secure-ai-agent-infrastructure-with-openshell/">Building secure AI agent infrastructure with OpenShell</a></strong><br />
+  摘要：A rich AI ecosystem needs more than powerful models and agents. It needs a shared foundation where developers can build the security, infrastructure, and operational tools that AI applications depend on. Kubernetes gave the cloud ecosystem...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/11/25/%f0%9f%9a%80-the-story-behind-drone-2-my-kubecon-cloudnativecon-north-america-2026-keynote/">🚀 The story behind “Drone 2”: My KubeCon + CloudNativeCon North America 2026 keynote</a></strong><br />
+  摘要：An open source adventure featuring Kubernetes, agent-substrate, kagent, AI agents, drones, and more! Just 30 seconds before going live for the KubeCon + CloudNativeCon NA 2026 closing keynote, “Cloud Native Without Limits: What Can AI Agents...</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li><strong><a href="https://www.redhat.com/en/blog/why-single-node-cluster-not-ideal-hub">Why a single-node cluster is not an ideal hub</a></strong><br />
+  摘要：For telco and edge platform architects designing fleet management clusters, using single-node OpenShift as a hub to save hardware costs is a risky trade-off. A hub cluster exists to install, upgrade, and recover [usually many] spoke sites — a job fundamentally different from running a Red Hat OpenShift cluster at a cell site. When the hub itself is 1 node, then all it takes is a hardware fault, a kernel update, or a MachineConfig reboot to take down Red Hat Advanced Cluster Management, the assisted installer, GitOps, and the image registry together. Spoke recovery waits on the same box that</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/">Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</a></strong><br />
+  摘要：I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different. PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/">Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp</a></strong><br />
+  摘要：You submit a Kubernetes Job and wait for its Pods to appear. A minute passes. Then another. The Job is still suspended, there are no application logs, and there may not even be a Pod to inspect. In a cluster managed by Kueue , this can be completely normal. Kueue may still be deciding whether the Job can use the requested resources. The useful question is not only “Why is the Pod pending?” It is first “Has Kueue admitted the Workload?” The Kueue plugin for Headlamp brings that investigation into the Headlamp UI. Instead of reconstructing the admission path from several commands and large YAML objects, you can begin with the Workload, read its condition message, and follow links through the LocalQueue, ClusterQueue, ResourceFlavor, and Cohort. This article follows that Headlamp-first path. …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/">Kubernetes Changed Block Tracking API - Beta Differences</a></strong><br />
+  摘要：Changed Block Tracking (CBT) support for CSI drivers shipped as Alpha in September 2025. With the March 2026 v1.0.0 release of the external-snapshot-metadata project, the feature moved to Beta . If you aren't yet familiar with changed block tracking for storage in Kubernetes, the Alpha announcement covers the motivation, the three primary components (the CSI SnapshotMetadata gRPC service, the SnapshotMetadataService CRD, and the external-snapshot-metadata sidecar), and a walkthrough of how to use the API. CBT currently applies to block volumes; file-volume and network file-share changed-list tracking is not covered by this feature. This post focuses on what is different in Beta. What's new in Beta The main change in that release was the promotion of the SnapshotMetadataService CRD from v1a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/">Kubernetes v1.37: Memory QoS Graduates to Beta</a></strong><br />
+  摘要：Memory QoS has graduated to Beta in Kubernetes v1.37 and is now enabled by default. On Linux nodes running cgroup v2, the feature uses the memory controller to give the kernel better guidance on how to treat container memory. It was first introduced as Alpha in v1.22, and expanded in v1.36 with tiered memory reservation. This post covers what changed in v1.37, what the Beta promotion means for cluster operators, and how to configure the feature. What changed in v1.37 Memory QoS is Beta and enabled by default The MemoryQoS feature gate is now Beta in v1.37. This means every v1.37 kubelet has the feature gate turned on without any configuration change. Turning on the feature by default is safe because the default kubelet configuration does not enable memory throttling or memory reservation. …</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
