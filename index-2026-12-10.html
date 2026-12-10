@@ -1,0 +1,506 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-10</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-10</h1>
+      <span class="meta">2026-12-10 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-10</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Disable-Driver-Override">Linux 7.5 Plans To Disable Driver Overriding By Default To Help Reduce Bug Report Noise</a></strong><br />
+  摘要：Similar to other attempts at reducing AI and fuzzing bot bug reports over impractical driver usage, Linux 7.5 aims to disable driver overriding by default except for select uses. The driver_override functionality allows for user-space to force a device to match only to a driver rather than the typical PCI/DT/device ID matching behavior...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Zed-Splits-Out-GPUI">Zed Editor Splits Out Its GPUI Rust UI Framework</a></strong><br />
+  摘要：Developed as part of the Zed text editor has been GPUI as their GPU-accelerated Rust UI framework. There are some other open-source projects already leveraging GPUI while to make it easier for adoption, it's now been split out from the Zed codebase...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-More-GFX13-Mesa-27.0">AMD Enables More GFX13 Support In Mesa Linux Drivers, Revealing Few More RDNA5 Details</a></strong><br />
+  摘要：Merged today to Mesa 27.0-devel was more enabling of the AMD GFX13 graphics processor IP that is expected to be what's found with the next-gen RDNA5 graphics cards...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Redox-OS-November-2026">Redox OS Lands Wayland Support For Orbital Desktop, OOM Handling &amp; System Recovery</a></strong><br />
+  摘要：Redox OS developers had a busy month of November landing many high profile features into this open-source, Rust-written operating system...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Mesa-26.3.2-Released">Mesa 26.3.2 Released With Dozens Of Graphics Driver Fixes</a></strong><br />
+  摘要：Coming just under one week late is the Mesa 26.3.2 point release for the collection of stable back-ported fixes to these open-source OpenGL and Vulkan drivers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/gmktec-linux-distros">CachyOS vs. Fedora 45 vs. Ubuntu 26.10 On The GMKtec EVO-X2 Ryzen AI Max Mini PC</a></strong><br />
+  摘要：While the GMKtec EVO-X2 Strix Halo mini PC was in the lab for review, in addition to looking at the Windows 11 vs. Ubuntu 26.10 performance on it, I also checked out how a few popular Linux distributions were competing on this Ryzen AI Max+ mini PC. To little surprise, running the Arch Linux based CachyOS helped squeeze additional performance out of this neat little PC.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Open-IOV-1.0-Pre-Release">Open-IOV Enabling NVIDIA vGPU Support With Unmodified NVIDIA Linux Driver Stack</a></strong><br />
+  摘要：Open-IOV is a new open-source project providing an open-source, clean-room virtualization layer for NVIDIA GPUs. Open-IOV allows the unmodified NVIDIA Linux drivers to run within VMs while enjoying CUDA, OpenGL, Vulkan, and other typical NVIDIA GPU acceleration support without needing any NVIDIA vGPU licenses, GeForce GPU restrictions, etc. Open-IOV works by implementing the NVIDIA GSP and GSP-RM firmware interfaces over VFIO mediated devices...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Nova-Rust-DRM">Linux 7.5 To Add Option For Easily Selecting Between Nouveau &amp; Nova For NVIDIA GPUs</a></strong><br />
+  摘要：The Nova DRM kernel driver continues being built out by NVIDIA and Red Hat for this future open-source, in-kernel NVIDIA GPU kernel driver. Along with Nova the Rust DRM infrastructure around it continues being built and integrated with more functionality coming for Linux 7.5...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-RAID5-Improvement">RAID5/RAID6 Software RAID Can See Better Performance With Linux 7.5</a></strong><br />
+  摘要：In addition to MD RAID6 improvements for Linux x86_64 systems coming in Linux 7.5, this next kernel version is separately bringing a nice improvement too for software RAID5/RAID6 usage...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/LVFS-EOY2026">LVFS Serving More Than Three Million Linux Firmware Updates Per Month</a></strong><br />
+  摘要：With the end of the calendar year fast approaching, Red Hat's Richard Hughes who leads the development of the Linux Vendor Firmware Service (LVFS) and Fwupd has provided some tidbits to recap the year...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-MSM">Adreno 829 &amp; Adreno 753 Graphics To Be Supported By Linux 7.5</a></strong><br />
+  摘要：Rob Clark today sent out all of the Qualcomm MSM DRM driver updates intended for the upcoming Linux 7.5 merge window...</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://mcp.hermitbox.dev">Show HN: Paste one URL into Claude Code and it gets its own Linux machine</a></strong><br />
+  摘要：Show HN: Paste one URL into Claude Code and it gets its own Linux machine</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/alesha-pro/llm.asm">Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver</a></strong><br />
+  摘要：Boot straight to RTX3090 with zero Linux, zero CUDA, zero Nvidia driver</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/goccy/go-linux">Go-Linux: A Linux machine inside a Go process</a></strong><br />
+  摘要：Go-Linux: A Linux machine inside a Go process</p>
+</li>
+<li>
+<p><strong><a href="https://olo-desktop.com/">Olo – A whole desktop for Linux, in the spirit of BeOS</a></strong><br />
+  摘要：Olo – A whole desktop for Linux, in the spirit of BeOS</p>
+</li>
+<li>
+<p><strong><a href="https://drive.google.com/file/d/1XIoNBiIua-HqFkVqzF1HnF7GKTAX_n6W/view?usp=sharing">Student's Handbook Guide to Operating System Concepts</a></strong><br />
+  摘要：Student's Handbook Guide to Operating System Concepts</p>
+</li>
+<li>
+<p><strong><a href="https://taiji-os.huggingai.cn/#browser">Show HN: Taiji OS – A lightweight operating system for AI agents</a></strong><br />
+  摘要：Show HN: Taiji OS – A lightweight operating system for AI agents</p>
+</li>
+<li>
+<p><strong><a href="https://en.andros.dev/blog/c5795b91/native-desktop-apps-with-clojure-cljfx-and-graalvm-macos-linux-and-windows/">Native Desktop Apps with Clojure, Cljfx and GraalVM (macOS, Linux and Windows)</a></strong><br />
+  摘要：Native Desktop Apps with Clojure, Cljfx and GraalVM (macOS, Linux and Windows)</p>
+</li>
+<li>
+<p><strong><a href="https://blog.bosscher.ch/posts/linux_memory_hierarchy/">Surviving the RAMpocalypse: swap, zram and zswap on Linux</a></strong><br />
+  摘要：Surviving the RAMpocalypse: swap, zram and zswap on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://jayjay.hewig.dev/">Show HN: JayJay – A Native Jujutsu (jj) GUI for macOS (SwiftUI) and Linux (GPUI)</a></strong><br />
+  摘要：Show HN: JayJay – A Native Jujutsu (jj) GUI for macOS (SwiftUI) and Linux (GPUI)</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/">Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines</a></strong><br />
+  摘要：At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowell and Diana Todea presenting at...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/">CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule</a></strong><br />
+  摘要：Flagship event returns 15–18 March in Barcelona with over a dozen tracks on autonomous agent operations, AI inference economics, sovereign cloud infrastructure, and security resilience Key Highlights KubeCon + CloudNativeCon Europe 2027 takes place 15–18 March...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/03/rebuilding-2500-vm-test-lab-on-kubevirt/">Rebuilding a 2,500-VM test lab on KubeVirt: Keeping IPMI provisioning with KubeVirtBMC</a></strong><br />
+  摘要：One of KubeVirtBMC&#8217;s adopters rebuilt its 2,500-VM test lab on CNCF projects: Kubernetes as the platform, KubeVirt to run the VMs, and Metal3 to provision and manage them over IPMI, with cert-manager and Helm handling certificates...</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111140/">[$] LWN.net Weekly Edition for December 10, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii. Briefs : Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110599/">[$] More debate around the hierarchical bandwidth server</a></strong><br />
+  摘要：The Linux kernel has supported realtime process scheduling since 1995, but it has not been easy to configure realtime processes correctly. The existing settings, while functional, make it possible to destabilize a system and add undue complexity to the scheduler code. The hierarchical constant bandwidth server is designed to address that problem. The patch series was posted by Yuri Andriaccio, although it contains work from Luca Abeni as well, and is now in its seventh revision . It has prompted a lengthy discussion about what the user-visible interface for the bandwidth server should look like. There is a tradeoff to make between precise control and intuitive clarity; the scheduling developers seem to have decided on the former.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112672/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by Debian (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), Fedora (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, jfrog-cli, kdelibs, kdelibs3, libcupsfilters, libppd, libreoffice, libtevent, lprint, netatalk, nodejs22, nodejs26, open-vm-tools, pappl, pappl-retrofit, paps, perl-JSON-PP, perl-Net-CUPS, plasma-print-manager, printer-driver-brlaser, prosody, ptouch-driver, python-aiohttp, python-cups, python-pycryptodomex, python-pysequoia, qpdfview, qt5-qtbase, q…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111447/">NixOS 26.11 released</a></strong><br />
+  摘要：Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME&#160;51 and GCC&#160;16.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109473/">[$] Publii: a headless CMS for static web sites</a></strong><br />
+  摘要：Static-site generators have long been popular with some bloggers and web-site administrators&mdash;but some non-technical users have tended to prefer WordPress and other content-management systems that offer WYSIWYG editors and push-button publishing. However, the constant stream of LLM-discovered security flaws makes static sites more attractive than ever. Publii , a cross-platform desktop application that serves as a headless content-management system (CMS), offers a compromise: a simple way to manage and publish sites without needing to secure a publicly accessible CMS. The most recent feature release introduced live site previews, an improved WordPress importer, and the ability to work on multiple sites at once.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111140/">[$] LWN.net Weekly Edition for December 10, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : Varlink + systemd; APT repositories; Scatterlist removal; Debating the hierarchical bandwidth server; Publii. Briefs : Bluefin beta; NixOS 26.11; Firefox 162.0; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1110599/">[$] More debate around the hierarchical bandwidth server</a></strong><br />
+  摘要：The Linux kernel has supported realtime process scheduling since 1995, but it has not been easy to configure realtime processes correctly. The existing settings, while functional, make it possible to destabilize a system and add undue complexity to the scheduler code. The hierarchical constant bandwidth server is designed to address that problem. The patch series was posted by Yuri Andriaccio, although it contains work from Luca Abeni as well, and is now in its seventh revision . It has prompted a lengthy discussion about what the user-visible interface for the bandwidth server should look like. There is a tradeoff to make between precise control and intuitive clarity; the scheduling developers seem to have decided on the former.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112672/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by Debian (dbus, glibc, kernel, pgbouncer, strongswan, and util-linux), Fedora (389-ds-base, boomaga, budgie-control-center, c2esp, chromium, cinnamon-settings-daemon, cups, cups-browsed, cups-filters, cups-pdf, cups-pk-helper, darktable, dymo-cups-drivers, dymo-cups-drivers-lw5xx, foo2zjs, freeipa, freerdp, freerdp2, ghostscript, gnome-control-center, gnome-settings-daemon, gtk2, gtk3, gtk4, gutenprint, hplip, jfrog-cli, kdelibs, kdelibs3, libcupsfilters, libppd, libreoffice, libtevent, lprint, netatalk, nodejs22, nodejs26, open-vm-tools, pappl, pappl-retrofit, paps, perl-JSON-PP, perl-Net-CUPS, plasma-print-manager, printer-driver-brlaser, prosody, ptouch-driver, python-aiohttp, python-cups, python-pycryptodomex, python-pysequoia, qpdfview, qt5-qtbase, q…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111447/">NixOS 26.11 released</a></strong><br />
+  摘要：Version 26.11 of the NixOS distribution has been released. This release includes 8,486 new packages, on top of the 23,965 existing packages that have been updated. Significant updates include GNOME&#160;51 and GCC&#160;16.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1109473/">[$] Publii: a headless CMS for static web sites</a></strong><br />
+  摘要：Static-site generators have long been popular with some bloggers and web-site administrators&mdash;but some non-technical users have tended to prefer WordPress and other content-management systems that offer WYSIWYG editors and push-button publishing. However, the constant stream of LLM-discovered security flaws makes static sites more attractive than ever. Publii , a cross-platform desktop application that serves as a headless content-management system (CMS), offers a compromise: a simple way to manage and publish sites without needing to secure a publicly accessible CMS. The most recent feature release introduced live site previews, an improved WordPress importer, and the ability to work on multiple sites at once.</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/">NASA's Mars Odyssey orbiter runs out of fuel after 25 years</a></strong><br />
+  摘要："There is a time for many words, and there is also a time for sleep."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/">Microsoft finally addresses years of complaints about Windows Search</a></strong><br />
+  摘要：Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/">US babies may need extra measles shot as virus runs wild, pediatricians say</a></strong><br />
+  摘要：A "dose zero" is recommended for babies 6–11 months old in certain circumstances.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/">Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar</a></strong><br />
+  摘要：Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/">Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China</a></strong><br />
+  摘要：First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/">Google will spin up quantum computer at MIT in 2028</a></strong><br />
+  摘要：Google is being paid an undisclosed sum to build and operate the computer for MIT.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/">Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations</a></strong><br />
+  摘要：Court says 1988 video privacy law applies even when consumers don't buy a video.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/">The catastrophic New Glenn failure appears to have transformed Blue Origin</a></strong><br />
+  摘要：Has the sleeping giant of the US space industry finally awoken?</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/">Backblaze customer found a tracking pixel that sent user file names to LinkedIn</a></strong><br />
+  摘要：Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/">Ancient DNA shows no sign of modern dog breeds until the Middle Ages</a></strong><br />
+  摘要：Until recently, European dogs were genetically a lot like their Bronze Age ancestors.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/">Kodak revives microfilm production as analog backup with 500-year shelf life</a></strong><br />
+  摘要：Microfilm offers analog backup against risk of cyberattacks, digital data loss.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/">Chiding EPA, scientists say it’s clear climate change impacts health</a></strong><br />
+  摘要：Review calls emissions an “indisputable danger to human health.”</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/">A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.</a></strong><br />
+  摘要：Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/">Vinyl in 2026: The state of an unlikely music-industry survivor</a></strong><br />
+  摘要：And what do you need if you want to join in on the fun?</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://alexsci.com/blog/uuids-and-idor/">Why UUIDs won't protect your secrets</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/s51rmb/lobsters_nyc_meetup_on_11th_december">Lobsters NYC Meetup on the 11th of December</a></strong><br />
+  摘要：At 7PM, we will: Hudson Eats on floor 2 of Brookfield Place at 230 Vesey St, New York, NY 10282. It’s a block west of One World Trade Center. If you'll be there earlier or have an idea where to be later in the evening, be sure to write/comment. There's also a signal group.</p>
+</li>
+<li>
+<p><strong><a href="https://www.youtube.com/watch?v=XJ351LOvpf0">Building a home wifi router</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.the-independent.com/tech/security/microsoft-bug-vulnerability-urgent-update-warning-b3099817.html">Et tu .NET?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://docs.projectbluefin.io/blog/welcome-to-the-all-new-bluefin/">Welcome to the all new Bluefin</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://people.csail.mit.edu/rachit/post/specs/">Systems &amp; Specs</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://neovim.io/news/release-0.13/">Neovim 0.13: Multicursor, Remote-SSH, vim.async</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13694">Quantum attacks on elliptic curve cryptography within the block times of most cryptocurrencies</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://kyle.cascade.family/posts/solving-the-k8s-1m-problem/">Solving the k8s-1m Problem</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://dataswamp.org/~solene/2026-12-09-bivouac-ubuntu-desktops-as-code.html">Managing Ubuntu desktops</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://elm-lang.org/news/proofs-for-free">Proofs for free</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://journal.bsd.cafe/2026/12/09/installing-netbsd-11-1-on-a-hp-jornada-680-in-2026/">Installing NetBSD 11.1 on a HP Jornada 680 in 2026</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/l9iu1f/what_is_your_personal_infosec_setup">What is your personal infosec setup?</a></strong><br />
+  摘要：With all the recent breaches and lots more to come, what are you all doing for your personal security?</p>
+</li>
+<li>
+<p><strong><a href="https://www.slcyber.io/research/nemesiis-writeup">NemesIIS: The Path to RCE in Microsoft IIS</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/minimax-harness-token-benchmark/">The same AI model used nearly 3x more tokens — and the model wasn’t the reason</a></strong><br />
+  摘要：MiniMax found that the same AI model consumed nearly three times as many tokens depending on which agent harness it The post The same AI model used nearly 3x more tokens — and the model wasn&#8217;t the reason appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/bash-only-agent-harness/">A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half</a></strong><br />
+  摘要：Google DeepMind staff engineer Philipp Schmid reduced his coding agent from 16 tools and 12,400 tokens of system instructions and The post A Google DeepMind engineer deleted 90% of his AI agent harness — and cut inference costs in half appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/shopify-webgpu-skateboarding-game/">How Shopify fit a multiplayer 3D game into a 20 MB browser download</a></strong><br />
+  摘要：Building 3D for the browser means working inside tight limits. On our latest project, four of them came up again The post How Shopify fit a multiplayer 3D game into a 20 MB browser download appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/jetbrains-kite-slack-agent/">Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in.</a></strong><br />
+  摘要：JetBrains has unveiled its latest effort to make Air the hub for agentic software development across engineering teams, bringing AI The post Slack is becoming a home for AI coding agents. With Kite, JetBrains wants in. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/java-8-openjdk-support/">Your Java 8 app can keep getting patches. Do you need to upgrade yet?</a></strong><br />
+  摘要：When news of Java4Shell, the OpenJDK vulnerability disclosed on November 17, broke, it sent Java teams scrambling to check their The post Your Java 8 app can keep getting patches. Do you need to upgrade yet? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/mergers-acquisitions-cloud-inventory/">Your acquisition closed. Its cloud accounts are now your problem.</a></strong><br />
+  摘要：Verizon learned about Yahoo&#8217;s breaches after it signed the deal, bringing the price down by $350 million. Marriott was ultimately The post Your acquisition closed. Its cloud accounts are now your problem. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-coding-agent-autonomy/">The 5 levels of AI coding agent autonomy end at verification</a></strong><br />
+  摘要：Every team running AI coding agents ends up asking the same question: how much can we let this thing do The post The 5 levels of AI coding agent autonomy end at verification appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/servicenow-craft-sharing-protocol/">ServiceNow launches an open protocol for sharing AI agent lessons</a></strong><br />
+  摘要：With the advent of agents, people are increasingly creating skills and using agent memory to teach their agents how they The post ServiceNow launches an open protocol for sharing AI agent lessons appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/ai-gateway-36-laying-foundation-ai-native-gateway-capabilities">Red Hat AI 3.6: Laying the foundation for AI-native gateway capabilities</a></strong><br />
+  摘要：AI is changing what a gateway needs to do.Traditional gateways were designed to route APIs, protect endpoints, and apply predictable controls to relatively compact requests. AI workloads are different. Model selection, token use, safety signals, and even routing decisions can live inside a request body. Responses can stream for minutes. Agent workflows can call tools, retain state, and span multiple model interactions.With the AI gateway, we are building more than just a new API with AI features added on. It's a path toward an AI-native traffic-management layer and gateway architecture designe</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/more-choice-virtual-desktops-omnissa-horizon-red-hat-openshift-virtualization">More choice for virtual desktops with Omnissa Horizon on Red Hat OpenShift Virtualization</a></strong><br />
+  摘要：A virtualization renewal or hardware refresh is an opportunity to rethink where your desktops run. For existing Omnissa Horizon customers, that means finding a new infrastructure foundation while preserving the desktop experience employees depend on. For organizations building a new virtual desktop infrastructure (VDI) environment, it means choosing a platform that fits today's requirements, and it leaves room for what comes next.Red Hat and Omnissa are working together to give customers that choice. Omnissa Horizon 8 support for Red Hat OpenShift Virtualization is now in limited availability</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/crypto-agility-practical-steps-deploying-post-quantum-cryptography">Crypto-agility: practical steps for deploying post-quantum cryptography</a></strong><br />
+  摘要：Based on headlines in the news lately, you might be asking whether cryptography has been cracked, and if you need to update all your algorithms today!? Cryptography didn't break, but the time interval between "it could" and "it broke" just got a lot shorter.Let’s look past the alarming headlines and examine the actual threat model.On October 6, 2026, OpenAI released a ton of research on the math it had solved, which sparked concerns about whether advances like these could put pressure on the math used in cryptography. It followed a September 8 attempt in which 10,000 coordinated agents spen</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/automate-pqc-discovery-remediation-ansible">Automating post-quantum cryptography discovery with scoped remediation</a></strong><br />
+  摘要：In this blog:A cryptographically relevant quantum computer does not need to exist yet for organizations to have a post-quantum cryptography (PQC) problem. Sensitive data captured today can potentially be decrypted later. Security operations teams need policy, identity and compliance evidence. IT operations teams need a safe way to discover, test and modernize supported controls in measured phases. Automation connects these responsibilities.Why post-quantum cryptography matters right now Advancements in quantum computing are expected to break many of today’s widely used public-key encryption</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/">Spotlight on SIG Apps</a></strong><br />
+  摘要：As Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. At the same time, they must remain reliable during upgrades, scaling events, and infrastructure failures. Every Kubernetes user relies on SIG Apps, whether they realize it or not. Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs form the foundation of how applications are deployed, updated, scaled, and operated across the Kubernetes ecosystem. SIG Apps is focused on improving workload resilience, refining application lifecycle management, and addressing the operational challenges that emerge when applications encoun…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/">Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions</a></strong><br />
+  摘要：Kubernetes v1.37 brings important storage security features: emptyDir permission modes and bind mount options. They help application programmers and security professionals implement rigorous security policies, for example, prohibiting deletion of files across containers or execution of arbitrary binaries from writable volumes, directly in Kubernetes without any complicated circumvention. Linux storage and permission fundamentals Before diving into the new Kubernetes features, let us briefly review the low-level Linux security mechanisms that make them possible. Bind mount flags When Linux mounts or remounts a directory, Virtual File System (VFS) flags control what actions are permitted on that filesystem: noexec : Do not permit direct execution of any binaries on the mounted filesystem. no…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
