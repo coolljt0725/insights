@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-11</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-11</h1>
+      <span class="meta">2026-12-11 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-11</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.AI)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13797">A Controlled Benchmark of NeuralSound and Moises for Two-Stem Music Source Separation</a></strong><br />
+  摘要：arXiv:2612.13797v1 Announce Type: new Abstract: Commercial music source-separation services are widely used for vocal isolation and instrumental extraction, yet standardized evaluations of their performance remain limited. This study presents a developer-conducted comparison of NeuralSound and Moises using all 50 recordings from the MUSDB18-HQ test set in a two-stem vocals/accompaniment setting. Both services processed identical, unmodified mixtures, and their outputs were evaluated using SI-SDR, SI-SIR, SI-SAR, BSS Eval v4, global SDR, spectral distances, and CLAP-based Fr\'echet Audio Distance (FAD). Statistical comparisons employed paired Wilcoxon signed-rank tests with Holm correction and bootstrap confidence intervals. NeuralSound achieved higher scores on most objective metrics, with…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13798">Human Understanding at Machine Speed: A Decision Model of Research Comprehension, with Conditional Bounds and Simulations</a></strong><br />
+  摘要：arXiv:2612.13798v1 Announce Type: new Abstract: Research now arrives in greater volume and larger pieces, some produced and checked by machines, and understanding has not been shown to keep pace. We ask what limits a researcher's understanding of a research article, and study one part by computation: how much a short assessment of a reader can save when the system's model of that reader is wrong. We pose comprehension as a decision problem under uncertainty about what a reader knows, with the outcome fixed first: the active time needed to reach a stated quality, unaided, at a delay, on changed problems. Thirteen elementary propositions give conditional bounds. On eight published proof graphs with simulated readers, a system asks ten questions, then teaches or skips each unit. When its mode…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13814">SDGYM Benchmarking generative relational models for synthetic data generation</a></strong><br />
+  摘要：arXiv:2612.13814v1 Announce Type: new Abstract: SDGym benchmarks generative relational models (GRMs) across datasets on two measures: synthetic data quality and runtime. It asks a practical question: How much better is the synthetic data when we spend more on compute? To win on a dataset, a technique must produce higher-quality synthetic data than GaussianCopula, a baseline with roots in the 1960s. It must also run faster or produce higher-quality data than each competing technique. These criteria help enterprises shortlist techniques worth evaluating. To our surprise, a GRM method based on GaussianCopula itself remains competitive on quality and runtime across many datasets.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13878">Myla: Maximizing Yield on Lean Hardware for Resource-Constrained MoE Inference</a></strong><br />
+  摘要：arXiv:2612.13878v1 Announce Type: new Abstract: Older GPUs remain in workstations and compute clusters, yet modern inference software increasingly targets newer hardware, leaving these devices with limited support or poor performance on emerging workloads. We present Myla, a runtime that repurposes resource-constrained CPU-GPU systems for local Mixture-of-Experts (MoE) inference. Rather than treating the CPU as a passive offload device, Myla makes it a first-class compute engine, adapting to each platform's GPU memory, CPU throughput, arithmetic support, and PCIe bandwidth. Hardware measurements guide expert-granular GPU residency and phase-specific execution. Reuse-aware prefill decides when to execute experts on the CPU or stream their weights to the GPU, while decode keeps weights stati…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13894">git-signoff: Bringing Human Accountability Back to Agent-Powered Research</a></strong><br />
+  摘要：arXiv:2612.13894v1 Announce Type: new Abstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and human rubber-stamping. While future models may reliably catch bugs that currently require human oversight, improved capability does not override two fundamental principles: (1) human practitioners remain accountable for the correctness of the final artifact, and (2) justified confidence in a system requires genuine comprehension of it. Yet the volume and speed of agent-generated code make thorough human review prohibitively slow, and short-term financial and academic incentives do little to reward the effort. To begin addressing this gap, we present git-signoff, a harness-agnostic protocol tha…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13901">ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum</a></strong><br />
+  摘要：arXiv:2612.13901v1 Announce Type: new Abstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing methods (model compression, distributed partitioned LLM inference) often compromise either response quality or efficiency. To this end, we reposition speculative decoding for robust and efficient LLM inference at the collaborative edge-cloud continuum. A lightweight edge-based draft LLM generates candidate tokens, which a powerful cloud-based target LLM batch-verifies to preserve cloud LLM-level output quality. However, naively deploying speculative decoding at edge-cloud falls short in: (1) suboptimal edge draft LLM configurations can waste local computations and slow candidate token generation, i…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13924">PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?</a></strong><br />
+  摘要：arXiv:2612.13924v1 Announce Type: new Abstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix is visible to everyone and flagged to no one. This is the patchless window: attackers can read the commit and work out the vulnerability, while the scanners defenders rely on wait for the advisory and stay silent. For recent high-severity fixes the window is almost always open, and most of their commit titles give no hint that the change is a security fix. PatchlessBench measures whether coding agents can find such fixes inside the window: each task gives an agent five repositories and 200 recent commits and asks it to raise the high-severity fixes among them, 89 in all. We evaluate eight agent …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13959">DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming</a></strong><br />
+  摘要：arXiv:2612.13959v1 Announce Type: new Abstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They combine the first-order, relational representation of logic programs with the probability, decision, and utility semantics of decision networks. To solve DTLPs, the leading technique is based on knowledge compilation. However, existing solutions scale poorly, as they either compile the full decision theory or enumerate decision strategies exhaustively. To address this, we present DTLPAC, an approximate solver for one-shot DTLPs that reformulates and compiles the expected utility objective into an arithmetic circuit amenable to efficient gradient-based optimization. Furthermore, we develop a $k$-bes…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13965">Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation</a></strong><br />
+  摘要：arXiv:2612.13965v1 Announce Type: new Abstract: The proliferation of Retrieval-Augmented Generation (RAG) systems has driven distributed vector datastores to unprecedented scales, where retrieval latency and throughput become critical bottlenecks. Prior work has shown that partitioning datastores and routing queries to relevant shards can reduce retrieval overheads, but leaves significant performance on the table due to load imbalance across partitions and fixed search parameters that waste compute on easy queries. To further improve retrieval efficiency and system throughput, we present Aldebaran, an algorithm-system co-design framework that addresses these bottlenecks through two key contributions. First, we introduce a micro-cluster balancing approach, which decouples semantic grouping …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.13974">Choosing the Second Check: Provenance-Guided Verification for AI Agents</a></strong><br />
+  摘要：arXiv:2612.13974v1 Announce Type: new Abstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind spots. This phenomenon of shared blindness severely undermines simple multi-agent verification panels, as checkers fail on the exact same edge cases as the primary generator. While prior work advocates for general harness diversity or uniform human expert allocation, we propose a dynamic alternative: provenance-guided verification path selection. Rather than running a static suite of checkers, our system dynamically selects an optimal second check based on the execution trace and lineage of the primary agent's first attempt. In this paper, we formalize this framework as a cost-sensitive decisio…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://seg6.space/underlay/">Show HN: Underlay, Arch Linux full screen on a Mac without dual booting</a></strong><br />
+  摘要：Show HN: Underlay, Arch Linux full screen on a Mac without dual booting</p>
+</li>
+<li>
+<p><strong><a href="https://developer.espressif.com/blog/2026/12/linux-on-esp32-s31/">Linux on a Microcontroller: The ESP32-S31</a></strong><br />
+  摘要：Linux on a Microcontroller: The ESP32-S31</p>
+</li>
+<li>
+<p><strong><a href="https://testpilot.ci/blog/compiling-linux-3x-faster-than-github-actions.html">Compiling the Linux kernel 3x faster than GitHub Actions</a></strong><br />
+  摘要：Compiling the Linux kernel 3x faster than GitHub Actions</p>
+</li>
+<li>
+<p><strong><a href="https://merrai.co/">Show HN: Merrai – A General Interface for AI with Interoperable Context</a></strong><br />
+  摘要：Hi HN, We are Muneeb and Daniyaal, founders of Merrai. Merrai is intelligence that lives on your desktop and on the web. It is a voice-first system, where you can build personalised software, control all your agents from one interface, with an assistant that works across the system - on screen, on device and on the web. All with interoperable context that can be used across your tools. We wanted to reimagine how we interact with AI in our lives. This is our first step towards building that future, one where intelligence personalises around you across the surfaces you use today, and the ones we&#x27;ve yet to invent. So whether you start using a new assistant, add a new suite of tools at work, or juggle 50 different tools, Merrai powers them with interoperable context and lets you control t…</p>
+</li>
+<li>
+<p><strong><a href="https://www.makeuseof.com/your-mac-your-playstation-and-your-router-are-running-the-operating-system-that-lost/">Your Mac, your PlayStation, and your router are running BSD</a></strong><br />
+  摘要：Your Mac, your PlayStation, and your router are running BSD</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/DanielDornhardt/the-documentation-pyramid">Show HN: The Documentation Pyramid – docs structure for humans and coding agents</a></strong><br />
+  摘要：My attempt at a simple and effective structure for the documentation necessary to implement a software system well. I built it while developing an Elixir SAAS app with a crew of coding agents and was looking for a place to put the docs; and I wanted them to be structured and readable as well. The agents kept losing track of decisions, so the docs became four layers: vision, architecture, modules, operations, with an index that tells the agent what to read for a task. You install it by pasting one line to your agent. Live demos created for NetHack and Lua: https:&#x2F;&#x2F;dornhardt.com&#x2F;pyramid&#x2F;nethack&#x2F; and https:&#x2F;&#x2F;dornhardt.com&#x2F;pyramid&#x2F;lua&#x2F; . Longer write-up: https:&#x2F;&#x2F;dornhardt.com&#x2F;writing&#x2F;the-documentation-pyramid In-repo and mos…</p>
+</li>
+<li>
+<p><strong><a href="https://edgepane.zionstack.com">Show HN: A desktop for your Linux servers</a></strong><br />
+  摘要：Show HN: A desktop for your Linux servers</p>
+</li>
+<li>
+<p><strong><a href="https://www.youtube.com/watch?v=yJAzCBEoRCw">Compounding Pays: Why Your Personal AI Operating System Is Worth the Effort</a></strong><br />
+  摘要：Compounding Pays: Why Your Personal AI Operating System Is Worth the Effort</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/vahmoh/Veda">The agentic native operating system, veda can now run with local LLMs</a></strong><br />
+  摘要：The agentic native operating system, veda can now run with local LLMs</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/grfdsasdvef/awesome-ebpf-linux-tracing">Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance</a></strong><br />
+  摘要：Show HN: Production eBPF and XDP Tracing Toolkit for Linux Kernel Performance</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/partially-human/monochord-daw">Show HN: Monochord – Agent-driven Linux DAW and composition</a></strong><br />
+  摘要：Show HN: Monochord – Agent-driven Linux DAW and composition</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">GitLab Pushes a Prompt Injection to Every Instance</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://buttondown.com/hillelwayne/archive/formal-methods-theater/">Formal Methods Theater</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://vague-desktop.org/">VAGUE Desktop Project</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.benjoffe.com/fast-hebrew-date">A 10x faster Hebrew Date algorithm</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">God Mode at the Border: Compromising Global Passport, Visa, and Immigration Systems</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://pdiffley.dev/blog/rust_tokio_vs_std_mutex">Rust Tokio Mutex vs Std Mutex: It's not about performance</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lemire.me/blog/2026/12/09/the-x86-64-levels-do-not-match-the-hardware/">The x86-64 levels do not match the hardware</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://figsoda.github.io/nix-quiz/">nix quiz</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/">Unpatched critical vulnerabilities in orjson</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.hartwork.org/posts/libexpat-and-soronaxyz-are-not-on-the-same-team/">libexpat and Sorona.xyz are not on the same team</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://dashbit.co/blog/formal-verification-of-elixir-set-theoretic-types">Formal verification of Elixir's set-theoretic types</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://samhenri.gold/blog/20261209-rebuild-what-exactly/">Rebuild What, Exactly?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.redox-os.org/news/this-month-261130/">This Month in Redox - November 2026</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Godot-4.8-Released">Godot 4.8 Continues Advancing This Leading Open-Source Game Engine</a></strong><br />
+  摘要：Godot 4.8 is out today and continues evolving this leading open-source, cross-platform game engine...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMDGPU-Linux-Enabling-NVE">AMD Begins Bringing Up New "NVE" Neural Video Engine Under Linux For RDNA5 GPUs</a></strong><br />
+  摘要：Following all the recent GFX13 patches for the open-source Linux graphics driver stack for what's presumed to be the Radeon RDNA5 graphics processors, there are now patches for a new hardware block: NVE. This new NVE hardware block looks like it will be found with the upcoming RDNA5 GPUs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Apple-DT-M4-M5">Linux 7.5 To Introduce Initial Support For Apple M4 Pro/Max, M5 MacBook Air/Pro</a></strong><br />
+  摘要：The Apple Device Tree (DT) updates were sent out today to the SoC tree for queuing ahead of the Linux 7.5 merge window opening up around the holidays. Notable this cycle is more Apple Silicon M4 and M5 enablement...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Better-DRM-Log">Linux DRM Kernel Boot Logger Client Being Improved In Linux 7.5</a></strong><br />
+  摘要：The "drm/log" kernel log renderer is for displaying kernel messages onto the screen via the Direct Rendering Manager (DRM) interfaces without relying on the frame-buffer console or virtual terminal (VT). With Linux 7.5 there are some nice enhancements inbound for drm/log...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Intel-CRI-Stable">Linux 7.5 To Treat Intel GPU D Series "Crescent Island" Driver Support As Stable</a></strong><br />
+  摘要：Ahead of the Intel GPU D Series known as Crescent Island reaching availability in 2027 for those enterprise AI accelerators, the upcoming Linux 7.5 kernel cycle with its Xe driver will treat the hardware as stable in no longer being hidden behind a module parameter to enable the support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/amd-epyc-venice-1p">AMD EPYC 9996 &amp; EPYC 9686F 1P Performance Benchmarks</a></strong><br />
+  摘要：Today already marks one month since AMD announced availability of the EPYC 9006 SP7 series powered by Zen 6. What an incredibly fun month of benchmarking and as a Linux performance fanatic it was the highlight of my year. These new AMD EPYC Venice processors have shown incredible performance that is simply unmatched at this point, SMT still paying dividends, 16 channels of MRDIMM-12800 satisfying memory bandwidth hungry workloads, and also checking in on the Zen 1 vs. Zen 6 performance and even going as far back comparing 6th Gen EPYC to Opterons from nearly 20 years ago. One area not covered until today though was looking at the single socket (1P) performance of EPYC Zen 6. It's been one of the most common reader requests, so here is a look at how lone EPYC 9996 and EPYC 9686F processors …</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Red-Hat-1K-Plus-Vulnerabilities">Red Hat &amp; IBM Report Finding More Than 1,000 Novel Vulnerabilities With AI</a></strong><br />
+  摘要：Back in October Red Hat and IBM reported finding more than 400 new vulnerabilities with a focus on real-world Java code. Now with their AI-driven Lightwell open-source software supply chain initiative they are reporting more than 1,000 novel vulnerabilities that have been uncovered...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Faster-Builds">Linux 7.5 To Land More Patches For Speeding Up The Kernel Build Process</a></strong><br />
+  摘要：One of the useful benefits out of AI this year for Linux kernel development were uncovering bottlenecks in the Linux kernel build process. Patches worked on by Lorenzo Stoakes of Arm lead to much faster build times. Some of that work began landing in Linux 7.4 while the upcoming Linux 7.5 kernel will continue landing more of those Kbuild improvements...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/RADV-GFX6-Compute-Queues">RADV Driver Now In Good Shape For Compute Queues On GCN 1.0 GPUs</a></strong><br />
+  摘要：Last year for Christmas Timur Kristóf of Valve's Linux graphics team had an excellent gift for those using old AMD Radeon GPUs on Linux... GCN 1.0/1.1 GPUs transitioned to the AMDGPU driver rather than the legacy Radeon driver. This brought Vulkan support, better performance, and more. One year later he's still enhancing old GCN 1.0/1.1 era graphics cards on the open-source Linux driver stack. This year's gift are compute queues now working nicely on those GFX6 era GPUs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-TPM-Preps-PQC">Linux 7.5 TPM Code Preps For Post-Quantum Cryptography</a></strong><br />
+  摘要：The Trusted Platform Module (TPM) device driver changes were sent out today in advance of the Linux 7.5 merge window opening later this month. One of the notable additions for this next kernel are TPM 2.0 preparations for supporting Post-Quantum Cryptography (PQC)...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Azure-Linux-3.0.20261207">Azure Linux 4.0 Reaches GA, Azure Linux 3.0.20261207 Brings Fixes For 247 CVEs</a></strong><br />
+  摘要：Azure Linux 3.0.20261207 released yesterday with fixes for 247 CVEs in different packages from the Linux kernel to X.Org components. While digging through that Azure Linux 3.0 update, I noticed Azure Linux 7.0 reached general availability (GA) status in November without much attention...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Gear-26.12">KDE Gear 26.12 Released For Shipping The Latest KDE Apps</a></strong><br />
+  摘要：KDE Gear 26.12 is out today for shipping the latest bundle of KDE apps for going along nicely with the recently released KDE Plasma 6.8 desktop...</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-11-2026-red-hat">Friday Five — December 11, 2026 | Red Hat</a></strong><br />
+  摘要：What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threatsLightwell has identified, remediated, and packaged more than 1,000 novel vulnerabilities in production Java environments, with more than 100,000 validated Java and Python packages delivered. Mike McGrath argues AI-driven attackers make undocumented flaws newly urgent, and that binary-compatible backporting—not just scanning—is the operational response. Learn more Techaisle - Red Hat AI 3.6: Control comes first, agents followRed Hat AI 3.6 positions the platform as an enterprise control point for mod</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/what-remediating-1000-novel-vulnerabilities-taught-us-about-era-ai-driven-threats">What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threats</a></strong><br />
+  摘要：When IBM and Red Hat announced in October that Lightwell had uncovered and backported fixes for more than 400 previously unknown vulnerabilities across enterprise Java, we weren’t just highlighting a metric. We validated something that system and Internet “plumbers” have suspected, if not outright known, for some time: The software running the world’s most critical workloads is both incredibly durable and quietly fragile.Today, Lightwell crossed a larger milestone, with more than 1,000 novel vulnerabilities identified, remediated, and packaged for active production Java environments. T</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/vulnerability-management-reduces-real-risk">Vulnerability management that reduces real risk</a></strong><br />
+  摘要：The dashboard is green. But are we safer?Zero Common Vulnerabilities and Exposures (CVEs) sounds like a useful goal, and it certainly is simple and easy to explain on a slide. But it measures a scanner result, not whether the system is secure or protected. Zero CVE is an accounting activity, not a security outcome.That distinction matters more than ever thanks to the Vulnpocalypse: the era where AI-assisted research can find potential flaws faster than teams can validate, fix, and deploy protections for them. That’s not an argument against disclosure. Good, responsible, and coordinated discl</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/troubleshooting-selinux-ai">Troubleshooting SELinux with AI</a></strong><br />
+  摘要：You know the situation: you deploy an application, change a few configuration options, and start troubleshooting. Why isn’t it working?An application can’t read a file, or a service fails to start. You check the audit log and discover that Security-Enhanced Linux (SELinux) is blocking the operation. Finding the SELinux denial logged as an Access Vector Cache (AVC) is straightforward. But reading through the logs and understanding what’s going on? That can be time-consuming and challenging.You can use generative AI in your command line to parse these denials and recommend exact policy adj</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/introducing-ai-skills-red-hat-ansible-automation-platform">Introducing AI skills for Red Hat Ansible Automation Platform</a></strong><br />
+  摘要：AI assistants are beginning to work alongside IT teams, not just answer their questions. With the MCP server for Red Hat Ansible Automation Platform, an AI assistant can connect to the platform, inherit the user’s role-based access controls (RBACs), and access only the capabilities the user is authorized to perform. That includes reading the automation environment and, when permitted, running existing automation.A Model Context Protocol (MCP) server can expose available actions. But the tools alone don’t define which actions belong together, what to check first, or how to interpret the res</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/dell-red-hat-and-openai-collaborate-bring-codex-dell-ai-factory">Dell, Red Hat, and OpenAI collaborate to bring Codex to Dell AI Factory</a></strong><br />
+  摘要：Dell Technologies, Red Hat, and OpenAI are delivering a reference architecture that brings Codex to Dell AI Factory running inside a governed Red Hat OpenShift Dev Spaces workspace. Developers keep working through familiar Codex clients, while Dev Spaces provides standardized, isolated, and centrally managed workspaces on customer-managed Dell infrastructure. Dell AI Factory adds validated infrastructure, persistent storage, Codex specific configuration, central policy, and governed enterprise context through the Dell AI Data Platform.Coding agents have moved well beyond code completion. They</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/">NIH director says "Havana syndrome" research was manipulated, unethical</a></strong><br />
+  摘要：Jay Bhattacharya says another investigation will be conducted outside NIH.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/">Critical Windows vulnerability is under mass exploitation by a hacker free-for-all</a></strong><br />
+  摘要：Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/amazon-will-release-mobile-ai-gadgets-in-2027-customers-want-it-panay-says/">Amazon will release mobile AI gadgets in 2027. Customers “want it,” Panay says.</a></strong><br />
+  摘要：Panos Panay hints at smart glasses and various form factors.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/polymarket-sues-utah-says-gambling-ban-violates-first-amendment-speech-rights/">Polymarket sues Utah, says gambling ban violates First Amendment speech rights</a></strong><br />
+  摘要：Polymarket claims speech violation after being forced to halt trading in Utah.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/">Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser</a></strong><br />
+  摘要：Egg: "Let’s go on a campaign. Siege a castle, squash a rebel lord!"</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/gemini-notebook-upgrade-promises-93-fewer-hallucinations/">Gemini Notebook upgrade promises 93% fewer hallucinations</a></strong><br />
+  摘要：Google's model upgrade promises faster and better answers in Gemini Notebook.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/">The 2027 Rivian R2 more than lives up to the hype</a></strong><br />
+  摘要：The electric midsize SUV goes right to the head of the pack.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/">The US needs rare earth minerals. This startup has a cleaner way to get them.</a></strong><br />
+  摘要：Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/">Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog</a></strong><br />
+  摘要："Launch capacity remains the biggest constraint to unlocking the global space economy."</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/cloudflare-artifacts-git-repos/">Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge</a></strong><br />
+  摘要：Git repositories tend to stick around for years, but some of the platforms built around AI coding agents are creating The post Cloudflare now creates 500,000 Git repositories a day — and AI agents are driving the surge appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/anjan-kundavaram-fivetran-interview/">Why Fivetran thinks your AI agents need a dictionary</a></strong><br />
+  摘要：An AI agent can generate a beautiful business dashboard in about 10 seconds. Whether the numbers on that dashboard bear The post Why Fivetran thinks your AI agents need a dictionary appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/tensorwave-netbox-gpu-infrastructure/">The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs</a></strong><br />
+  摘要：In the middle of the night two years ago, TensorWave DevOps and Infrastructure manager Josh O&#8217;Brien was trying to figure The post The 4 a.m. lesson from TensorWave’s climb past 10,000 GPUs appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ecr-public-premium-repositories/">Amazon ECR Public: One registry for free and premium container content</a></strong><br />
+  摘要：Developers rely on container images from third-party software publishers throughout the application development lifecycle. Teams need access to trusted container The post Amazon ECR Public: One registry for free and premium container content appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-go-payment-outage/">A few lines of Go made a payment outage worse. The clue was in the timing.</a></strong><br />
+  摘要：We used AI to help write code that lets our software resume processing payments after an interruption. During an outage, The post A few lines of Go made a payment outage worse. The clue was in the timing. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/grafana-observability-ai-models/">Grafana’s new AI model is built to catch agents that quietly fail</a></strong><br />
+  摘要：Small, dedicated AI models can be cheaper to run than general-purpose frontier models, especially when a company needs a model The post Grafana&#8217;s new AI model is built to catch agents that quietly fail appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agent-search-economics/">One question, many searches. It’s the economics of agentic retrieval.</a></strong><br />
+  摘要：For most of search&#8217;s history, one question meant one query. A person typed something, scanned the top ten results, and The post One question, many searches. It’s the economics of agentic retrieval. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/mintlify-autopilot-docs-agents/">AI agents now drive 80% of documentation traffic — and it’s changing how developers write</a></strong><br />
+  摘要：Engineering teams have spent much of the past year figuring out how to ship code faster with AI agents, but The post AI agents now drive 80% of documentation traffic — and it&#8217;s changing how developers write appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-rewriting-open-source/">AI is rewriting the rules of open source. Here’s what 10 tech leaders told us.</a></strong><br />
+  摘要：Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post AI is rewriting the rules of open source. Here&#8217;s what 10 tech leaders told us. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/relevance-is-your-moat/">Relevance is your moat. Why limit AI agents to vector search?</a></strong><br />
+  摘要：To solve a problem, you need intelligence and information. You could ask the most intelligent person in the world to The post Relevance is your moat. Why limit AI agents to vector search? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/vespa-ai-agent-search/">The Google-style search box is holding your agents back. Here’s what comes next.</a></strong><br />
+  摘要：Humans love a search box. It&#8217;s simple to understand, easy to use, and reflects a user interface format popularized when The post The Google-style search box is holding your agents back. Here&#8217;s what comes next. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-code-bun-aot/">Anthropic found a way to speed up Claude Code without a Rust rewrite</a></strong><br />
+  摘要：Anthropic has started compiling Claude Code straight to machine code, using a Bun compiler that isn’t in any stable release The post Anthropic found a way to speed up Claude Code without a Rust rewrite appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/qwen4-qwen38-coding-comparison/">Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill</a></strong><br />
+  摘要：Alibaba released Qwen4-35B-A3B last week, announced Qwen3.8 in July, and released Qwen3.8-27B in August. Now the company says Qwen4-35B-A3B performs The post Qwen4-35B-A3B vs. Qwen3.8-27B: Same scores a third of the time, and a 50x smaller bill appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/own-the-code-agents-write/">You still own the code your agent writes</a></strong><br />
+  摘要：I was on call recently when a ticket came in that needed a careful fix. I used an agent to The post You still own the code your agent writes appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agents-outpacing-testing/">Your test suite got outpaced by AI coding agents: Here is how to catch up.</a></strong><br />
+  摘要：Take a team with an e-commerce app and about 200 automated tests: unit, integration, API, and a reasonable set of The post Your test suite got outpaced by AI coding agents: Here is how to catch up. appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111617/">[$] Progress in the slow removal of high memory</a></strong><br />
+  摘要：The Linux kernel has evolved considerably over the years, a process that often requires moving beyond core architectural decisions that no longer make sense. Doing so can take a long time; the removal of the big kernel lock required a focused effort over many years. The high-memory abstraction is another aspect of the kernel's design that reflects an earlier era; on current systems, it adds considerable complexity without bringing any benefits. Removing high memory will be a multi-year task, but it would appear that the pace of this work is about to pick up somewhat.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112853/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), Debian (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), Fedora (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), Mageia (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), Slackware (httpd), SUSE (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brot…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111121/">[$] A step toward scatterlist removal</a></strong><br />
+  摘要：In order to obtain reasonable performance, devices on a system must be able to perform I/O directly to and from system memory, without involving the CPU. Controlling these DMA transfers requires a fair amount of infrastructure within the kernel. One of the oldest pieces of this infrastructure is the "scatterlist", which describes an I/O transfer in the address spaces seen by both the CPU and the device in question. Scatterlists have been showing their age for some time, and various parts of the kernel have been moving away from them. This patch series from Alistair Popple is an attempt to move the dma-buf subsystem away from scatterlists, but it is meant to have wider applicability.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111598/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, li…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111617/">[$] Progress in the slow removal of high memory</a></strong><br />
+  摘要：The Linux kernel has evolved considerably over the years, a process that often requires moving beyond core architectural decisions that no longer make sense. Doing so can take a long time; the removal of the big kernel lock required a focused effort over many years. The high-memory abstraction is another aspect of the kernel's design that reflects an earlier era; on current systems, it adds considerable complexity without bringing any benefits. Removing high memory will be a multi-year task, but it would appear that the pace of this work is about to pick up somewhat.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112853/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (flatpak, gcc-toolset-16-gcc, glib2, iscsi-initiator-utils, kernel, luksmeta, maven:3.8, netpbm, osbuild-composer, python-zstandard, python3.9, qt5-qtbase, resource-agents, rpm, valkey, wpa_supplicant, and zstd), Debian (apache2, containerd, exim4, firefox-esr, imagemagick, and thunderbird), Fedora (bpfman, curl, erlang-cowlib, exim, janus, perl-Email-Address-XS, pipx, and rust-sequoia-openpgp), Mageia (apache-mod_perl, fuse-overlayfs, librelp, libtirpc, libvisio, packages, and tpm2-tss), Slackware (httpd), SUSE (alsa, amazon-ssm-agent, cosign, fltk, gcc16, glibc, gnutls, libass, libnfs, libslirp, libxml2, libXtst, netpbm, nfs-utils, openssh, openssh-askpass-gnome, pcre2, perl-MIME-tools, postgresql15, postgresql16, python-aiohttp, python-brot…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111121/">[$] A step toward scatterlist removal</a></strong><br />
+  摘要：In order to obtain reasonable performance, devices on a system must be able to perform I/O directly to and from system memory, without involving the CPU. Controlling these DMA transfers requires a fair amount of infrastructure within the kernel. One of the oldest pieces of this infrastructure is the "scatterlist", which describes an I/O transfer in the address spaces seen by both the CPU and the device in question. Scatterlists have been showing their age for some time, and various parts of the kernel have been moving away from them. This patch series from Alistair Popple is an attempt to move the dma-buf subsystem away from scatterlists, but it is meant to have wider applicability.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1111598/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (389-ds-base, 389-ds:1.4, clevis, freeradius, haproxy, mstflint, perl-HTTP-Date, perl-Net-DNS, postgresql-odbc, postgresql:15, python3.12, thunderbird, and tigervnc), Debian (chromium, freeradius, libvisio, mercurial, openssl, and tiff), Fedora (chromium, compat-gpgme124, erlang, fontconfig, gpgme, libdxfrw, librecad, mercurial, mkvtoolnix, moby-engine, mysql9.7, open-vm-tools, openvpn, perl-Email-Address-XS, php-zumba-json-serializer, python-uv-build, rust-archive-trait, rust-astral_async_http_range_reader, rust-astral_async_zip, rust-blake2, rust-blake2_0.10, rust-tar-codec, rust-tar-framing, and uv), Mageia (nodejs, perl-Dancer2, and spice), Oracle (.NET 10.0, gcc, glibc, and nodejs22), Slackware (ffmpeg and xz), SUSE (libbd_btrfs-devel, li…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/">More than fake nodes: Who uses KWOK and how</a></strong><br />
+  摘要：It started with a poster At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Dibyo Mukherjee, Lead Software Engineer at Adobe, presented a poster on November 11: Snapshot, Replay, Verify: A KWOK CI Pattern...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/">Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation</a></strong><br />
+  摘要：Trust is the beating heart of Linkerd. OK, fine, we can be a little less dramatic about that. But one of the most important things that Linkerd does is set things up to allow microservices to...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/04/cri-o-ended-support-for-container-level-restore/">CRI-O ended support for container-level restore</a></strong><br />
+  摘要：TL;DR Container-level restore is unsupported across all supported CRI-O versions. It resumes an individual container from saved process state, but the existing path cannot enforce trusted-only checkpoint input or the destination&#8217;s security policy. Checkpoint creation remains...</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/">Scheduling the removal of the kube-proxy IPVS backend</a></strong><br />
+  摘要：The ipvs backend for kube-proxy was an experiment in providing a service proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS API has turned out to be a bad match for the Kubernetes Services API, and the ipvs backend was never able to implement all of the edge cases of Kubernetes Service functionality correctly. In Kubernetes 1.29, the project introduced the nftables backend for kube-proxy, which became GA in 1.33. Part of the plan behind adding the nftables backend was the idea that it would eventually replace both the iptables and ipvs backends. Because the ipvs backend in particular is complex, not 100% feature complete, and architecturally quite different from the other two backends (and thus more work to maintain), Ku…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/">From Working Group to SIG Architecture: spotlight on AI Conformance</a></strong><br />
+  摘要：In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. Introductions Frederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo : I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer since 2015, joining the community just as we were racing toward the 1.0 launch. I started my journey writing the core workload controllers that standardized how applications are orchestrated on Kubernetes. Today, I lead SIG Apps as a Co-chair &amp;a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/">Scaling Kubernetes Workloads with Node Swap</a></strong><br />
+  摘要：Memory is often the first hard limit a Kubernetes cluster hits. Nodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse. These workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt. That idle but resident memory is expensive, and it caps how many pods a node can hold. This is where swap helps. Kubernetes support for running nodes with swap enabled reached General Availability in v1.34, and by backing that swap with fast NVMe solid state drives (SSDs), a node can page out dormant memory and pack in far more pods. This post explains how we benchmarked that approach across three workloads, including CI/CD kernel builds, sandboxed headless browsers, and isolated Python runti…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
