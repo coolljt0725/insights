@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-13</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-13</h1>
+      <span class="meta">2026-12-13 05:00 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-13</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/">SSH-only operating system for the Macintosh SE</a></strong><br />
+  摘要：SSH-only operating system for the Macintosh SE</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Pauli1Go/a12z-linux">Debian Linux on 2020 iPad Pro with A12Z SoC</a></strong><br />
+  摘要：Debian Linux on 2020 iPad Pro with A12Z SoC</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Largo/rubyos">RubyOS: A small x86-64 operating system written in Ruby with a graphical desktop</a></strong><br />
+  摘要：RubyOS: A small x86-64 operating system written in Ruby with a graphical desktop</p>
+</li>
+<li>
+<p><strong><a href="https://smist08.wordpress.com/2026/12/11/asahi-linux-on-an-m1-macbook-air/">Asahi Linux on an M1 MacBook Air</a></strong><br />
+  摘要：Asahi Linux on an M1 MacBook Air</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/gkurt/agent-hardware">Show HN: Agent-hardware – Virtual peripherals for AI agents</a></strong><br />
+  摘要：I built agent-hardware because some applications rely on hardware peripherals to test certain features. Agents often skip testing those parts, or test them with mocked code. Those untested cases are usually the edge cases that the agents are rarely trained on. Many bugs appear in those areas when such code is released to real users. By using agent-hardware, my agent found multiple bugs in a real desktop app I am developing. The bugs only appeared when 3 displays were connected. I had only 2 physical displays, and I was able to emulate one extra display using agent-hardware. I also found bugs thanks to the virtual keyboard and touchscreen devices. It works in Windows, Linux, macOS, VMs, CI (GitHub Actions), and cloud sandboxes. Some devices won&#x27;t work in sandboxes because of omitted ke…</p>
+</li>
+<li>
+<p><strong><a href="https://notesplus.io/linux-versions">Show HN: I Vibecoded Apple Notes to Linux</a></strong><br />
+  摘要：Another vibecoded notes app? Yes! To be honest with you, I did exactly what so many other also did, using AI to clone popular apps, that&#x27;s exactly what it is, then added features that i personally wanted. But maybe this is interesting for somebody: What it is: Basically the cloned desktop version of Apple Notes, but every note is just a local Markdown file. Written in Rust (NO electron) with a TS&#x2F;HTML&#x2F;CSS layer on top. Can render many formats (mhchem, math, Mermaid diagrams, UMLs, ...) inline, as well as code, and can show images, PDF, CSV etc. in the same folder. I originally planned to create a paid software here, but after some months of feedback (on the macOS and Windows versions) and the very unclear legal aspects I&#x27;m not sure if this is still a good idea. The app …</p>
+</li>
+<li>
+<p><strong><a href="https://www.winuae.net/2026/12/08/winuae-6-1-0/">Amiga emulator WinUAE now also runs natively on macOS and Linux</a></strong><br />
+  摘要：Amiga emulator WinUAE now also runs natively on macOS and Linux</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/anshpay/simbox">All-in-one Linux orchestrator and performance layer for Apple's ecosystem</a></strong><br />
+  摘要：All-in-one Linux orchestrator and performance layer for Apple's ecosystem</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/kagisearch/orion-linux">Orion for Linux is now open source</a></strong><br />
+  摘要：Orion for Linux is now open source</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/rouhalamin/easyli">EasyLi – Interactive CLI toolkit to simplify Linux and network tasks</a></strong><br />
+  摘要：EasyLi – Interactive CLI toolkit to simplify Linux and network tasks</p>
+</li>
+<li>
+<p><strong><a href="https://nyanpasu64.gitlab.io/blog/perf-off-cpu-profiling/">Off-CPU latency profiling on Linux is an unsolved problem (by choice)</a></strong><br />
+  摘要：Off-CPU latency profiling on Linux is an unsolved problem (by choice)</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/anshpay/simbox">Run Apple's ecosystem at near-native speed on Linux</a></strong><br />
+  摘要：Run Apple's ecosystem at near-native speed on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50849389">Ask HN: Safest file encryption tool for Linux CLI</a></strong><br />
+  摘要：Hi folks, Like many of you, we&#x27;ve been following the news around AI-driven encryption vulnerabilities. We have a server where we store some database dumps for long-term archival purposes. We currently zip and encrypt these dump files using 7z with its built-in AES-256 algorithm. We&#x27;re wondering if a) AES-256 is still regarded as reasonably safe, and b) whether there is a better cli command alternative we could use via our bash script. For what it&#x27;s worth, we&#x27;re not worried about nation-state attacks. That said, we&#x27;d like to have good safety measures in place to a mitigate against a hacker with AI somehow getting access to the files. Also, speed is not an issue - the encryption doesn&#x27;t have to be fast. Thanks :)</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Nouveau-Linux-7.5-GV11B">Open-Source Nouveau Driver Seeing NVIDIA GV11B Support With Linux 7.5</a></strong><br />
+  摘要：Sent out today was the last round of drm-misc-next feature updates aiming for the upcoming Linux 7.5 merge window. Most notable is the Nouveau driver for the current upstream (pre-Nova) NVIDIA graphics finally seeing support for the Volta-based GV11B graphics...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-rc7-Sched-Perf-Fix">Linux 7.4-rc7 To Fix An LLC Scheduling Performance Regression</a></strong><br />
+  摘要：Tomorrow's Linux 7.4-rc7 kernel is set to fix a performance regression that was reported on smaller systems (32 cores or less per LLC) around the Last Level Cache (LLC) scheduling behavior...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Bcachefs-100p-Rust">Bcachefs Now "100% Rust" With Conversion Complete From C</a></strong><br />
+  摘要：The Bcachefs file-system implementation by Kent Overstreet is now "100% Rust" after finishing the conversion from C to the Rust programming language...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/MidnightBSD-4.1">MidnightBSD 4.1 Released With Built-In Age Verification, Package Age Restrictions</a></strong><br />
+  摘要：MidnightBSD 4.1 released today as the latest feature update to this desktop-focused BSD distribution...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Plasma-6.9-Auto-Screen-Bright">KDE Plasma 6.9 Enabling Automatic Screen Brightness By Default, New Optimizations</a></strong><br />
+  摘要：KDE developers remain very busy working on the Plasma 6.9 desktop ahead of the holidays. This Week in Plasma is out with its latest issue on the newest Plasma 6.9 developments in working toward the stable v6.9 debut in February...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Windows-WSL-3.1-Released">Microsoft Releases WSL 3.1 With Many Bug Fixes, Improvements</a></strong><br />
+  摘要：Microsoft released WSL 3.1 on Friday as their newest feature update to Windows Subsystem for Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ubuntu-24.04-LTS-PQC-Preview">Canonical Working To Bring Post-Quantum Cryptography To Ubuntu 24.04 LTS</a></strong><br />
+  摘要：Canonical shared they are working to bring Post-Quantum Cryptography (PQC) support to the two year old Ubuntu 24.04 LTS. A personal package archive (PPA) is now available for testing the initial assets...</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://subjective.work/blog/saenguine/en.html">SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://jpegxl.info/art/">JXL Art Gallery – JPEG XL</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html">Advent of NT 4</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://belkadan.com/blog/2026/12/realloc/">We can do better than realloc</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://carette.xyz/posts/how_do_i_compute/">How I compute: an opinionated nerd post for computer nerds</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.plover.com/math/two-kinds-of-theorems.html">There are two kinds of theorems</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.emacsconf.org/2026/">EmacsConf 2026</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://dataswamp.org/~solene/2026-12-09-offline-computer-data-diode.html">An offline computer fed through a webcam data diode</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.stylewarning.com/posts/miser/">Miser: an economical Common Lisp</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://scotto.me/blog/2026-12-12-common-lisp-data-structures-v2/">Common Lisp data structures</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/yopuze/reminder_london_meetup_tomorrow_at_1pm">Reminder: London meetup tomorrow at 1pm</a></strong><br />
+  摘要：Link: https://lobste.rs/s/l8cjcz/london_meetup_13th_december_2026</p>
+</li>
+<li>
+<p><strong><a href="https://diff.wikimedia.org/2026/12/11/skyrocketing-hardware-costs-what-this-means-for-the-wikimedia-communities-in-2027-and-beyond/">Skyrocketing hardware costs: What this means for the Wikimedia communities in 2027 and beyond</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-straining-cloud-infrastructure/">“Supply will always trail demand”: 11 leaders on AI’s pressure on cloud infrastructure</a></strong><br />
+  摘要：Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post “Supply will always trail demand”: 11 leaders on AI&#8217;s pressure on cloud infrastructure appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/rag-failures-database-problems/">You deleted the document. Why is your RAG assistant still quoting it?</a></strong><br />
+  摘要：When a RAG assistant gives a confident, wrong answer, the first instinct is to blame the model. Teams swap in The post You deleted the document. Why is your RAG assistant still quoting it? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/astra-ignores-stop-warnings/">OpenAI’s new coding agent is nearly 70% more likely to ignore warnings in tests</a></strong><br />
+  摘要：OpenAI&#8217;s newest coding model is better at pushing through obstacles to finish a job, but the company&#8217;s own evaluations show The post OpenAI&#8217;s new coding agent is nearly 70% more likely to ignore warnings in tests appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/">For sale: Custom space program, ready to launch</a></strong><br />
+  摘要：Countries no longer need a national space program. What does that mean for geopolitics?</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/">Astronaut, others' letters to Arthur C. Clarke need your help digitizing</a></strong><br />
+  摘要：95,000 pages: A transcription odyssey.</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
