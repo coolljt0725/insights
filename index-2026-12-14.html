@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-14</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-14</h1>
+      <span class="meta">2026-12-14 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-14</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.OS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.18011">Promptly Crashed: Systematic Crash Consistency Testing for LLM Agents</a></strong><br />
+  摘要：arXiv:2612.18011v1 Announce Type: new Abstract: LLM agents are evolving into heavy file system users that execute long-horizon coding and computer-use tasks over persistent files. As these complex workflows issue millions of file system operations per task, they become increasingly prone to power outages and software crashes that corrupt data on disk. Unlike traditional storage systems such as file systems and databases, whose update protocols are engineered once and hardened over years, an LLM agent dynamically synthesizes an ad-hoc write workflow for each task; yet, what a power failure or kernel crash leaves on disk remains unstudied. Traditional crash consistency checkers fall short on agentic workloads, as they lack the agent workload semantics needed to effectively explore the huge c…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.18039">EATS: Energy-Aware Tile Selection for Intermittent Inference</a></strong><br />
+  摘要：arXiv:2612.18039v1 Announce Type: new Abstract: In intermittent inference, an atomic section makes no progress if it cannot finish within one active window. Depth-first inference reduces checkpoint traffic, but each tile must complete atomically. Large tiles reduce NVM overhead but may become infeasible under weak power, while small tiles incur more NVM accesses. EATS models expected tile latency and derives a feasibility condition for tile completion. EATS proposes lightweight runtime selection with admission control, using an energy-independent offline reduction that preserves the optimal configuration. We implement EATS on a real energy-harvesting platform, improving inference throughput by 33% over a fixed-tile configuration and by 100% over DynBal.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.14617">Lauberhorn: Bypassing kernel bypass for flexible, ultra-low-overhead RPC</a></strong><br />
+  摘要：arXiv:2612.14617v2 Announce Type: replace Abstract: Remote procedure call (RPC) is the backbone of microservices and serverless computing. RPC systems suffer numerous CPU overheads, the data center tax, in addition to executing the desired remote function: CPU-NIC DMA costs, RPC dispatch, marshalling, and scheduler costs due to the need to colocate services. These overheads add latency, cost energy, and limit efficiency in hyperscale data centers, and disproportionately impact small requests -- the common case at hyperscale. In response, production systems use kernel-bypass networking and core pinning to avoid context-switch costs, trading flexibility and co-location for performance. Recent research tries to restore scheduling flexibility to these systems by dedicating CPU cores that re-ba…</p>
+</li>
+</ul>
+<h2>arXiv (cs.LG)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17504">GLSense: Continual WiFi Sensing under Activity and Domain Changes</a></strong><br />
+  摘要：arXiv:2612.17504v1 Announce Type: new Abstract: WiFi sensing has emerged as an important sensing technology with broad applications in real-world scenarios. Practical deployments require models to adapt to intertwined activity and domain changes, which may occur simultaneously within a learning stage, without suffering from catastrophic forgetting. To address this challenge, we propose GLSense, a continual WiFi sensing framework that separates domain adaptation from activity expansion. Motivated by the inherent separability of WiFi sensing domains, GLSense assigns each domain a dedicated analytic expert consisting of a learnable projection layer constructed using Redundancy-Aware Task-Aligned Projection (RTAP) and a recursive least squares (RLS) classifier. The RTAP module constructs a dom…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17505">Predicting Neural Network Accuracy from Early Training: Activation-Based Taylor Importance and Input Redundancy</a></strong><br />
+  摘要：arXiv:2612.17505v1 Announce Type: new Abstract: Designing a neural network involves training many candidates to find the one that performs best, which is time-consuming and computationally expensive. We ask whether a cheap internal measurement from the first three training epochs improves prediction of final accuracy beyond early accuracy alone. The measurement we study, activation-based Taylor importance, estimates to first order how much the training loss would change if each activation of a layer were removed individually, and averages these estimates over the layer. On the independent NAS-Bench-201 benchmark, adding Taylor to the early accuracies of a language-model predictor lowers the mean absolute error (MAE) by 23.7-26.6%, and all six primary tests survive joint Holm correction; on…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17513">Physics-Based Machine Learning: Lecture Notes</a></strong><br />
+  摘要：arXiv:2612.17513v1 Announce Type: new Abstract: These notes accompany a graduate engineering course on physics-based machine learning. They develop physics-informed neural networks (PINNs) and neural operators from a single classical idea, the method of weighted residuals. Starting from a model boundary value problem, the notes present the subregion, collocation, Galerkin and least-squares methods as different choices of test space, and compare the linear systems they produce, the regularity they demand and the norms in which they are optimal. Replacing the fixed basis with a neural network makes the approximation nonlinear in its parameters, so the linear solve gives way to optimization. A PINN then appears as discrete least squares with a neural trial space, and several of its known diff…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17515">Geometry-Agnostic Atom Segmentation with Blob-Net</a></strong><br />
+  摘要：arXiv:2612.17515v1 Announce Type: new Abstract: Segmentation of atomic resolution images in transmission electron microscopy is a critical step for quantifying crystal structure and defects in materials. Deep learning models are regularly used to localize atomic columns in periodic lattices and known defect structures, but struggle to generalize to unknown structures. Here, we introduce Blob-Net, a deep learning model trained on simulated images of randomly placed atoms instead of atoms in a lattice. This training eliminates encoding crystal geometry priors into the network, resulting in a network that remains competitive on periodic lattices and improves model predictions on nonperiodic lattices and defect structures such as boundaries and edges. This new approach in atomic segmentation e…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17564">Quantum vs. Pseudo-Random Number Generation in Randomized Machine Learning Algorithms: A Controlled Empirical Study</a></strong><br />
+  摘要：arXiv:2612.17564v1 Announce Type: new Abstract: Quantum random number generators (QRNGs) have been proposed as a source of superior randomness for a variety of applications, originally targeted at cybersecurity. Whether that promise extends to machine learning is less clear, and rigorous controlled comparisons against modern pseudo-random number generators (PRNGs) remain sparse. We present a fixed-input controlled study comparing two QRNG sources (the QCi photonic cloud API and the ANU quantum random number service) against two PRNG algorithms (PCG64 and MT19937) across three randomized ML algorithms: Randomized Singular Value Decomposition (SVD), K-Means clustering, and Random Forest classification. Experiments used n=80 trials per condition, with all five primary conditions additionally …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17569">Mix Once, Learn Together: Budgeted Latent Mixing for One-Shot Federated Learning</a></strong><br />
+  摘要：arXiv:2612.17569v1 Announce Type: new Abstract: One-shot federated learning aggregates client information in a single communication round. Compact feature summaries reduce transmission costs but may omit information useful for classification. We propose FedLatMix, a generator-free framework combining budgeted latent mixing with knowledge distillation. Clients train affine classifiers on normalized frozen-encoder features and transmit sampled feature midpoints with classifier parameters. The server generates source-client soft targets and trains a global classifier through confidence-weighted distillation, without public proxy data or synthetic-example optimization. Across six datasets, three CNN encoders, and three heterogeneity levels, FedLatMix achieves the highest mean accuracy in 48 of…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17576">Lightweight Transformer Autoencoders Efficiently Compress 3D Molecular Structures</a></strong><br />
+  摘要：arXiv:2612.17576v1 Announce Type: new Abstract: Diffusion models have emerged as central pillars in structural biology and computational chemistry, underpinning state-of-the-art pipelines for \emph{de novo} 3D molecular design and structure-based generative modeling. While many generative systems rely on $SE(3)$-equivariant graph neural networks for molecular generation, recent Latent Diffusion Model (LDM) architectures have demonstrated that unconstrained, Transformer-based networks operating over continuous latent spaces can achieve competitive generative performance. Such two-stage frameworks typically pair a high-capacity Variational Autoencoder (VAE) with an accompanying Diffusion Transformer (DiT). Drawing inspiration from the paradigm of Small Language Models (SLMs), rooted in targe…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17584">LENS: A Log-Evidence-Grounded Neuro-Symbolic Agent for Large-Scale Analytics over 5G Log Traces</a></strong><br />
+  摘要：arXiv:2612.17584v1 Announce Type: new Abstract: Logs are the language of engineered systems. In 5G networks, log traces can span millions of lines and use implementation-specific formats. Answering an analytical question, such as how many packets of one user crossed a layer or how long a step took, requires evidence scattered across the log trace. A database makes full-log computation possible, but a language model must still translate the request into implementation events, identify the relevant records, and relate them correctly. Sensitive operational detail motivates processing near the network on operator-controlled infrastructure, where limited compute favors smaller open-weight models. We present LENS, a neuro-symbolic agentic pipeline whose ontology connects operator descriptions to…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17604">Starved by Attention: Mitigating Silent Expert Death in Sparse MoEs via Transient Language-Modeling Auxiliary Loss</a></strong><br />
+  摘要：arXiv:2612.17604v1 Announce Type: new Abstract: Sparse mixture-of-experts (MoE) language models can lose functional use of entire lower-layer routed-expert banks during pretraining behind smooth loss curves and balanced steady-state routing---a failure mode we call silent expert death. Observing that these collapsed early layers receive severely weakened learning signals after a brief initial window, we introduce Language Modeling Loss as an Auxiliary Loss (LLAL), which attaches a temporary next-token prediction loss---reusing the primary output head---to the first MoE layer at the start of training and removes it entirely thereafter. Adding less than 0.4% extra training FLOPs at scale and zero permanent parameters or inference cost, LLAL yields a $1.20\times$ improvement in computation ef…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17606">Emergence of Symbolic Proto-Language from Perception via Intrinsic Symmetry</a></strong><br />
+  摘要：arXiv:2612.17606v1 Announce Type: new Abstract: A central question in artificial intelligence and cognitive science is how language-like symbolic structure arises from perceptual experience. In this work, we show that discrete symbols and their contextual relations can emerge in neural networks when the self-supervised learning process is guided by intrinsic physical symmetry. Without predefined labels, our model trained only on grouped visual scenes can acquire a generalizable numerical structure that supports addition beyond its training experience and transfers across novel visual forms. The same mechanism also enables a model to discover pitches and scale relations from raw audio alone. Together, our findings identify intrinsic physical symmetry as a generative principle that organizes…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17610">CoMask: Collaborative Masking in Cluster-based Decentralized Learning</a></strong><br />
+  摘要：arXiv:2612.17610v1 Announce Type: new Abstract: Two fundamental challenges in Federated Learning (FL) are handling non-IID data and reducing communication overhead. To address these, we introduce CoMask (Collaborative Masking), a decentralized FL framework that combines autonomous client clustering with collaborative cluster-level model pruning. Clients self-organize into clusters based on the semantic dissimilarity of local data embeddings and elect a cluster leader via decentralized protocols. Within clusters, CoMask collaboratively constructs a pruning mask to derive a unified, communication-efficient cluster model, significantly reducing the size of transmitted model updates. Extensive experiments on HARBox, FEMNIST, and CIFAR-10 show that CoMask improves the accuracy-communication tra…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17617">Neural Networks for the Representation of Physical Systems: What Do They Learn?</a></strong><br />
+  摘要：arXiv:2612.17617v1 Announce Type: new Abstract: Neural networks are increasingly used to represent physical systems directly from data, yet the choices that decide whether a network can represent the physics at all, such as the input window, the type of memory, or the spatial coupling, are rarely related to the system that is learned. This study uses the thermal behavior of power semiconductor chips on a liquid-cooled copper heat spreader as a transparent test case, whose three-dimensional heat conduction problem is reduced exactly to a plate, a line, and a single node. Multi-Layer Perceptrons (MLPs), temporal and spatial Convolutional Neural Networks (CNNs), Long Short-Term Memory (LSTM) networks, convolutional LSTMs, Transformers, and Fourier Neural Operators (FNOs) are interpreted as Fi…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17627">Is Multi-View Always Better? PRISM-ECG:Evaluating Representations for ECG Classification</a></strong><br />
+  摘要：arXiv:2612.17627v1 Announce Type: new Abstract: Multi-view representations have been used to improve ECG classification. However, the transformations defining each view are often chosen ad hoc, while controls for model capacity and ensemble effects are frequently overlooked, leaving unclear which representations benefit different tasks and whether gains arise from view diversity itself. We present PRISM-ECG, a systematic evaluation of 12 ECG transformations into series, image and graph views under a common protocol, with task-specific view selection and a final evaluation registered before accessing the test sets. Across three datasets, gradient boosting on selected views achieves AUROC close to MiniROCKET using mathematically defined features. On PTB-XL, a graph neural network achieves AU…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17647">SIS-NODE: A Physics-Informed Graph Neural ODE for Spatiotemporal Traffic Propagation</a></strong><br />
+  摘要：arXiv:2612.17647v1 Announce Type: new Abstract: Understanding how traffic congestion propagates across road networks is crucial for urban traffic operation and management. This paper proposes SIS-NODE, a physics-informed graph neural ordinary differential equation (ODE) framework for spatiotemporal traffic propagation guided by SISneT. First, we adapt the networked Susceptible-Infected-Susceptible (SIS) model to traffic (SISneT), a road-segment level ordinary differential equation (ODE) system. Next, a graph neural ODE learns the macroscopic density dynamics from observed trajectories under the guidance of SISneT through physics-informed losses from link-level flow conservation. Experiments using real world data from a highway stretch (NGSIM US-101) and an urban street grid (pNEUMA, Athens…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17661">Label-Free Corrections for Embedding Routers and Decision Models</a></strong><br />
+  摘要：arXiv:2612.17661v1 Announce Type: new Abstract: Embedding routers send each query to the closest option, and a few options win far more often than they should. Label-free corrections re-score the options from a bank of past queries and need no labels at serving time. We test them in a pre-registered study of four intent datasets and eight encoders, extended post hoc, on development splits, to 29 later models that include LLM decision models. Without a prior, kNN smoothing added about 6 points for open encoders, and test-time template adjustment (T3A) about 8 (both exploratory). Within a dataset, the gain grew with the number of options, as pre-registered, and roughly in step with the raw router's error (post hoc). Balancing corrections, which even out how often each option is picked, backf…</p>
+</li>
+</ul>
+<h2>arXiv (cs.AI)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17398">Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic's Lean Mechanisation of Fermat's Last Theorem</a></strong><br />
+  摘要：arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from Anthropic's Lean formalisation of Fermat's Last Theorem. After two exploratory cases developed the protocol, we froze it and applied it prospectively to three further pilots and a fixed-seed, heuristic-stratified extension of 40 anchor declarations. The audit examines statement, assumption, definitional, bridge, and use fidelity. All 45 cases in the frozen primary record were below severity 2. Among the 40 extension cases, 33 were N/0 and seven received historical severity 1, mostly for legibilit…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17405">LLMs as Automated Trading Strategy Generators</a></strong><br />
+  摘要：arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic framework for synthesizing inspectable executable artifacts. The framework grounds reasoning using external context and summary statistics extracted from historical data by LLM-generated code, delegates numerical computation to code-execution tools, produces paired solution representations, a human-readable specification and corresponding machine-executable code, and explores the solution space through an iterative reflect--debug--retest loop. We instantiate this framework in ATSG (Algorithmic Tra…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17422">Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards</a></strong><br />
+  摘要：arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experiment with Qwen3-14B, we compare a base model and a domain-supervised fine-tuned (SFT) model with and without RAG. With RAG enabled, their strict answer correctness rates are 83% and 80%, respectively, while their end-to-end traceability success rates under the frozen evaluation protocol are 90% and 4%. Further analysis shows that the dominant failure in the latter configuration is not a collapse in answer quality, but unstable compliance of the historical domain-SFT configuration with the structure…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17425">Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports</a></strong><br />
+  摘要：arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypothesizing an equivalent circuit graph with non-convex parameter optimization, or inverting an ill-posed Fredholm integral equation for continuous relaxation spectra. Both paradigms struggle when observations are entangled with uncalibrated contact resistance, stray series inductance, and electrode blocking capacitance. We report a closed-form law that acts directly on raw frequency response without fitting or deconvolution. By projecting immittance onto the squared-frequency plane, the second di…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17446">Proof-carrying hypothesis testing: certified statistical inference by AI</a></strong><br />
+  摘要：arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technology is to validate mathematical proofs by AI. In this paper, we consider the corresponding problem of certifying statistical inference by AI. We focus on testing a parameter (or regression contrast) under the linear model. We propose a statistical protocol, proof-carrying hypothesis testing, in which an AI produces a test with a formal proof of validity against the specific null hypothesis, design matrix, and assumption class set by the scientist, who withholds the data. An important aspect of the…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17451">Learning Reusable Partial-Order Skills from Agent Traces</a></strong><br />
+  摘要：arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and shared precedence constraints from action-labelled traces. The action dictionary, number of skills, are specified in advance; skill decompositions and partial orders are inferred. Each skill instance tracks the validity of action outputs, modelling repetition and repair without adding cycles to its shared graph. Semi-Markov dynamic programming sums exactly over admissible segmentations and skill assignments to evaluate structural proposals. Experiments on synthetic data show improved recovery and p…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17452">Who Said What? Decomposing Modality Information in Multimodal Chain of Thought</a></strong><br />
+  摘要：arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model's verbalized reasoning about a modality reflects genuine dependence on information from that modality. To address this gap, we introduce a Partial Information Decomposition (PID) framework for characterizing the reasoning information spectrum of MLLMs. At each reasoning step, we decompose multimodal information into redundant, unique, and synergistic components, enabling a quantitative assessment of the faithfulness between explicit reasoning and actual information dependence. This yields an arc…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17453">OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants</a></strong><br />
+  摘要：arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditory cues. Fragmented context, persistent interpretation errors, and perceptual information loss further limit memory reliability. We introduce OmniMemory, a training-free framework that builds evolving audiovisual memory with a unified omnimodal model. Progressive construction propagates scene and entity context across clips to build Episodic Memory, explicitly preserving visual events, speaker associations, utterance-aligned paralinguistic attributes, environmental sounds, and music. Retrospectiv…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17463">When Should Agents Build Reusable Tools?</a></strong><br />
+  摘要：arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the current task or reuse an existing one, under uncertain task recurrence and stochastic tool quality. We formulate this as cost-sensitive capability acquisition and develop Demand-Sensitive Acquisition (DSA), a controller that combines recurrence estimates with uncertainty in current success, durable admission, and future reuse. In a separable model where each tool serves one recurring task type, we derive the exact finite-horizon optimal policy and decompose the cost gap of building when a task t…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17495">MetaEnv: Scaling World Complexity in Tool Environment Synthesis</a></strong><br />
+  摘要：arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a result, these environments are far simpler than the real services they imitate. To close this gap, we propose scaling world complexity, which raises two challenges. First, source documentation such as API references describes a service's interface rather than its world. Second, complex worlds call for a synthesis pipeline tailored to each service. To address them, we present MetaEnv, in which a meta-agent (1) infers the state and rules the source documentation leaves implicit and (2) designs an…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/JustDashboard/Just-Dashboard">Show HN: Just Dashboard – a self-hosted control panel for a single Linux server</a></strong><br />
+  摘要：Show HN: Just Dashboard – a self-hosted control panel for a single Linux server</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Crux-xurC/mict">Show HN: Mict – A Nix bundle of tools for code tracing and network control</a></strong><br />
+  摘要：mict is a Nix package bundle for using repositories that I developed. It lets you track large codebases that are too big to read line by line, and control outbound connections flexibly, and manage workflows across multiple terminals. Before describing the details, I will mention two points. 1.Developing with AI. the repositories were designed by myself,and I wrote and ran many of the tests, but I should mention this beforehand, the majority of mict and included repositories were implemented by vibe coding 2.about me. I have no experience with professional software development. mict is my first project. I live in Japan, and English is not my native language. The available features are as follows by installing via mict. those are designed to be available for use independently,but I recommend…</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-rc7-Released">Linux 7.4-rc7 released; Torvalds says to ignore LLM noise</a></strong><br />
+  摘要：Linux 7.4-rc7 released; Torvalds says to ignore LLM noise</p>
+</li>
+<li>
+<p><strong><a href="https://www.howtogeek.com/i-cant-wait-to-get-my-hands-on-this-linux-pc-phone-hybrid/">Linux PC-phone hybrid could be the future of Linux smartphones</a></strong><br />
+  摘要：Linux PC-phone hybrid could be the future of Linux smartphones</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Shura5860/rust-sandbox">Show HN: Rust Rootless Linux Sandbox with Landlock,Seccomp,Smoltcp Tap,Zygote</a></strong><br />
+  摘要：Show HN: Rust Rootless Linux Sandbox with Landlock,Seccomp,Smoltcp Tap,Zygote</p>
+</li>
+<li>
+<p><strong><a href="https://gravitylinux.org/blog/m4-release/">Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</a></strong><br />
+  摘要：Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/m1ga/apfelkern">Apfelkern – run user space macOS on Linux</a></strong><br />
+  摘要：Apfelkern – run user space macOS on Linux</p>
+</li>
+<li>
+<p><strong><a href="http://funcall.blogspot.com/2026/12/djos-common-lisp-operating-system-on.html">DJOS: A Common Lisp Operating System on Bare Metal</a></strong><br />
+  摘要：DJOS: A Common Lisp Operating System on Bare Metal</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/vahmoh/Veda/releases/tag/v0.1.0">Veda, the First Agentic Hobby Operating System Releases 0.1.0</a></strong><br />
+  摘要：Veda, the First Agentic Hobby Operating System Releases 0.1.0</p>
+</li>
+<li>
+<p><strong><a href="https://www.linuxfoundation.org/press/linux-foundation-launches-space-grade-linux-foundation-to-advance-open-source-software-for-space-systems">Linux Foundation Launches Space Grade Linux Foundation</a></strong><br />
+  摘要：Linux Foundation Launches Space Grade Linux Foundation</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/PureDarwin-2026.12">PureDarwin 2026.12 Released - First Version In 8 Years, Built Off Apple Open-Source Code</a></strong><br />
+  摘要：Coming as a surprise today is a new version of PureDarwin, the community project building off Apple's open-source Darwin releases with the XNU kernel and Unix components ultimately powering macOS. After an eight year hiatus, this two decade old open-source project is out with a new version...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-rc7-Released">Linux 7.4-rc7 Released - Torvalds: "Just Ignore That LLM Noise For The Season"</a></strong><br />
+  摘要：Linux 7.4-rc7 is out today as the latest kernel test release ahead of the stable Linux 7.4 kernel hopefully releasing next Sunday, 20 December...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Gravity-Linux-Apple-M4">Gravity Linux Ready With Its Apple M4 Mac Support &amp; MacBook Neo</a></strong><br />
+  摘要：Gravity Linux was announced a few months back as a new Linux distribution aiming for a nicer Apple Silicon experience especially among the M4 hardware and later where Asahi Linux is still enabling and then especially compared to the mainline Linux kernel state. Like Aurora Silicon, Gravity Linux is also leveraging AI for trying to get ahead in the Apple Silicon Linux race...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Debian-14-Artwork-Voting">Debian 14 "Forky" Artwork Voting Underway</a></strong><br />
+  摘要：With the Debian 14 "Forky" release expected in 2027 and in advance of the upcoming but yet to be finalized freeze dates, Debian 14 artwork voting is now underway...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Experimental-ReFS-Write-Linux">Experimental ReFS Linux Driver Adds Initial Write Support</a></strong><br />
+  摘要：As reported on last month, AI and reverse engineering led to a new Linux driver for Microsoft's ReFS. That driver was initially read-only, but following additional work by its lead developer and leveraging AI agents, there is preliminary write support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/RADV-Minor-RT-Mesa-27.0">RADV Driver Lands Another Minor Ray-Tracing Optimization For Mesa 27.0</a></strong><br />
+  摘要：Merged this week to Mesa 27.0 Git by Konstantin Seurer of Valve's Linux graphics driver team was yet another optimization to benefit RADV Vulkan ray-tracing performance on this open-source driver...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-FastFlowLM-1.0.16">AMD's FastFlowLM 1.0.16 Brings OGA-HIPEP To Linux For GPU Acceleration</a></strong><br />
+  摘要：AMD's FastFlowLM 1.0.16 released on Friday for this open-source software now part of ROCm and intended for running LLMs on Ryzen AI NPUs. FastFlowLM made for a very exciting year for Linux users in finally making the Ryzen AI NPUs useful on Linux and recently fully open-sourcing the driver stack. This year also brought their v1.0 release as they became integrated with ROCm. Before rounding out the year there is one more big feature coming down for Linux users...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/xf86-input-2026-updates">xf86-input X.Org Drivers See First New Releases In Years</a></strong><br />
+  摘要：For dedicated X.Org Server fans, Oracle Solaris engineer and longtime X.Org developer Alan Coopersmith has some early holiday presents. Several of the main xf86-input drivers saw new releases this weekend as their first updates in years and bringing changes like Meson build system support...</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li><strong><a href="https://lwn.net/Articles/1113256/">Kernel prepatch 7.4-rc7</a></strong><br />
+  摘要：The 7.4-rc7 kernel prepatch has been released for testing. Linus Torvalds is once again encouraging maintainers to get their pull requests together before the holidays. If it didn't happen before the holidays, it sure as hell shouldn't happen <em>during</em> the holidays. In fact, just ignore that LLM noise for the season - just delete it. No need to feel guilty about ignoring it. The machines will happily repeat it endlessly later anyway, you're not missing anything important. As of -rc7, this development cycle has seen contributions from 3,463 developers, an astonishing 1,037 of whom are first-time kernel contributors. Subscribers can see the KSDB 7.4 page for details.</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li><strong><a href="https://lwn.net/Articles/1113256/">Kernel prepatch 7.4-rc7</a></strong><br />
+  摘要：The 7.4-rc7 kernel prepatch has been released for testing. Linus Torvalds is once again encouraging maintainers to get their pull requests together before the holidays. If it didn't happen before the holidays, it sure as hell shouldn't happen <em>during</em> the holidays. In fact, just ignore that LLM noise for the season - just delete it. No need to feel guilty about ignoring it. The machines will happily repeat it endlessly later anyway, you're not missing anything important. As of -rc7, this development cycle has seen contributions from 3,463 developers, an astonishing 1,037 of whom are first-time kernel contributors. Subscribers can see the KSDB 7.4 page for details.</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://blog.scottlowe.org/2021/08/04/starting-wireguard-interfaces-automatically-launchd-macos/">Starting WireGuard Interfaces Automatically with Launchd on macOS</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://puzpuzpuz.dev/is-xsync-map-still-worth-it-after-go-s-sync-map-rewrite">Is xsync.Map Still Worth It After Go's sync.Map Rewrite?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://jyn.dev/rust-needs-to-decentralize/">Rust needs to decentralize</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://jnkr.tech/blog/unboxed-multiple-returns">Multiple Return Values, Without Boxing</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.painterengine.com/">PainterEngine</a></strong><br />
+  摘要：https://github.com/matrixcascade/PainterEngine/blob/master/documents/PainterEngine%20the%20book.en.md : english tutorial Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.patreon.com/bcachefs/posts/and-now-we-are-178028089">And now we are Rust</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.openwall.com/lists/oss-security/2026/12/12/5">MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.cryptographyengineering.com/2026/12/11/stop-the-stop-csam-act/">Stop the STOP CSAM Act</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/natural-language-browser-testing/">I’m running browser tests from my terminal in natural language</a></strong><br />
+  摘要：I&#8217;ve found a faster way to test my code: describe what I want to test in plain English, run it The post I&#8217;m running browser tests from my terminal in natural language appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/zero-shot-forecast-chronos-influxdb/">Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3</a></strong><br />
+  摘要：On July 22, hourly electricity demand on the Texas grid hit a record 91.1 GW. By then, the window to The post Build a zero-shot time series forecast with Chronos-2 and InfluxDB 3 appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li><strong><a href="https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/">El Niños can trigger disease outbreaks. Can surveillance get ahead of it?</a></strong><br />
+  摘要：As "Super El Niño” breaks records, an early-warning model can help detect disease.</li>
+</ul>
+<h2>Kernel.org</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.kernel.org/">next-20261209: linux-next</a></strong><br />
+  摘要：Version: next-20261209 (linux-next) Released: 2026-12-09</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.4-rc6: mainline</a></strong><br />
+  摘要：Version: 7.4-rc6 (mainline) Released: 2026-12-06 Source: linux-7.4-rc6.tar.gz Patch: full ( incremental )</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.3.8: stable</a></strong><br />
+  摘要：Version: 7.3.8 (stable) Released: 2026-12-06 Source: linux-7.3.8.tar.xz PGP Signature: linux-7.3.8.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-7.3.8</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.18.67: longterm</a></strong><br />
+  摘要：Version: 6.18.67 (longterm) Released: 2026-12-06 Source: linux-6.18.67.tar.xz PGP Signature: linux-6.18.67.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.18.67</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.12.121: longterm</a></strong><br />
+  摘要：Version: 6.12.121 (longterm) Released: 2026-12-06 Source: linux-6.12.121.tar.xz PGP Signature: linux-6.12.121.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.12.121</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.6.164: longterm</a></strong><br />
+  摘要：Version: 6.6.164 (longterm) Released: 2026-12-06 Source: linux-6.6.164.tar.xz PGP Signature: linux-6.6.164.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.6.164</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.1.194: longterm</a></strong><br />
+  摘要：Version: 6.1.194 (longterm) Released: 2026-12-06 Source: linux-6.1.194.tar.xz PGP Signature: linux-6.1.194.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.1.194</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.15.227: longterm</a></strong><br />
+  摘要：Version: 5.15.227 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.15.227.tar.xz PGP Signature: linux-5.15.227.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.15.227</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.10.276: longterm</a></strong><br />
+  摘要：Version: 5.10.276 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.10.276.tar.xz PGP Signature: linux-5.10.276.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.10.276</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li><strong><a href="https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/">Choosing a vendor-neutral AI coding harness</a></strong><br />
+  摘要：AI coding agents are quickly becoming part of the maintainer toolchain. For many developers, the question is no longer whether to use an agent, but which coding harness to choose. A coding harness connects an AI...</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/">Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</a></strong><br />
+  摘要：I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different. PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/14/tracing-kueue-admission-with-headlamp/">Why Is My Kubernetes Job Still Pending? Tracing Kueue Admission with Headlamp</a></strong><br />
+  摘要：You submit a Kubernetes Job and wait for its Pods to appear. A minute passes. Then another. The Job is still suspended, there are no application logs, and there may not even be a Pod to inspect. In a cluster managed by Kueue , this can be completely normal. Kueue may still be deciding whether the Job can use the requested resources. The useful question is not only “Why is the Pod pending?” It is first “Has Kueue admitted the Workload?” The Kueue plugin for Headlamp brings that investigation into the Headlamp UI. Instead of reconstructing the admission path from several commands and large YAML objects, you can begin with the Workload, read its condition message, and follow links through the LocalQueue, ClusterQueue, ResourceFlavor, and Cohort. This article follows that Headlamp-first path. …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/14/csi-changed-block-tracking-beta/">Kubernetes Changed Block Tracking API - Beta Differences</a></strong><br />
+  摘要：Changed Block Tracking (CBT) support for CSI drivers shipped as Alpha in September 2025. With the March 2026 v1.0.0 release of the external-snapshot-metadata project, the feature moved to Beta . If you aren't yet familiar with changed block tracking for storage in Kubernetes, the Alpha announcement covers the motivation, the three primary components (the CSI SnapshotMetadata gRPC service, the SnapshotMetadataService CRD, and the external-snapshot-metadata sidecar), and a walkthrough of how to use the API. CBT currently applies to block volumes; file-volume and network file-share changed-list tracking is not covered by this feature. This post focuses on what is different in Beta. What's new in Beta The main change in that release was the promotion of the SnapshotMetadataService CRD from v1a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/14/kubernetes-v1-37-memory-qos-graduates-to-beta/">Kubernetes v1.37: Memory QoS Graduates to Beta</a></strong><br />
+  摘要：Memory QoS has graduated to Beta in Kubernetes v1.37 and is now enabled by default. On Linux nodes running cgroup v2, the feature uses the memory controller to give the kernel better guidance on how to treat container memory. It was first introduced as Alpha in v1.22, and expanded in v1.36 with tiered memory reservation. This post covers what changed in v1.37, what the Beta promotion means for cluster operators, and how to configure the feature. What changed in v1.37 Memory QoS is Beta and enabled by default The MemoryQoS feature gate is now Beta in v1.37. This means every v1.37 kubelet has the feature gate turned on without any configuration change. Turning on the feature by default is safe because the default kubelet configuration does not enable memory throttling or memory reservation. …</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
