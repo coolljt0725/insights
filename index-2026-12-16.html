@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-16</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-16</h1>
+      <span class="meta">2026-12-16 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-16</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Fedora-46-DRM-Log">Fedora 46 Looks To Default To DRM_Log In Place Of FBDEV Emulation For Boot Messages</a></strong><br />
+  摘要：Following Fedora 45 switching to KMSCON as a replacement to the frame-buffer console (FBCON) for the normal virtual terminal (VT), Fedora 46 is looking to make use of the DRM Log code in place of having to enable FBDEV emulation...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/FreeBSD-450k-AI-Bug-Hunting">FreeBSD Receiving $450k+ USD For Work On AI-Assisted Vulnerability Discovery</a></strong><br />
+  摘要：The FreeBSD Foundation announced today (well, last week originally but a mistake led them to retract the announcement and re-announce today; in case you are experiencing deja vu) they are receiving more than $450k USD in additional funding to expand its use of AI to discover and prevent security vulnerabilities in FreeBSD...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/chipStar-1.4">chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs</a></strong><br />
+  摘要：The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interfacing with the Mesa KosmicKrisp driver, and from there interfacing with the Apple Metal drivers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/linux-510-linux-74">Linux 5.10 LTS To Linux 7.4 Kernel Benchmarks: 24% Geo Mean Improvement At 83% The CPU Power</a></strong><br />
+  摘要：Following last week's article looking at Linux 2025 vs. 2026 kernel performance, I powered up an older AMD Ryzen Threadripper server for conducting a multi-year Linux LTS kernel comparison. Today's article is looking at how the Linux kernel performance has evolved since Linux 5.10 LTS that released in December 2020. Linux 5.10, 5.15, 6.1, 6.6, 6.12, 6.18, 7.3 (likely this year's LTS), and Linux 7.4 Git were all benchmarked on the same hardware.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Nouveau-Reduce-Multi-GPU-Wake">Nouveau Patches Aim To Avoid Unnecessarily Waking NVIDIA Laptop GPUs So Often</a></strong><br />
+  摘要：While the Nova driver is being worked on by NVIDIA, Red Hat, and others as the future baseline NVIDIA Linux kernel graphics driver upstream, Nouveau continues seeing some occasional enhancements for this existing open-source kernel graphics driver. Red Hat's David Airlie has worked out a new patch series to reduce waking up NVIDIA GPUs so often, primarily in the case of multi-GPU laptops where the NVIDIA graphics processor is the secondary GPU...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/RADV-VirtIO-More-2026-Perf">RADV Sees A Nice Performance Boost For VirtIO Usage With Few Lines Of Code</a></strong><br />
+  摘要：For those making use of the Radeon RADV Vulkan driver in VMs with VirtIO, there is a nice performance optimization merged today for Mesa 27.0...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ryzen-AI-Dev-Platform-Linux-7.3">AMD Moves Their In-House Open-Source OS To Running On Linux 7.3, Other Improvements</a></strong><br />
+  摘要：One of the pleasant surprises this year out of AMD was when launching their Ryzen AI Halo systems they ended up crafting their own in-house Linux distribution rather than just shipping Ubuntu or similar. This AMD Linux distro is called the Ryzen AI Developer Platform as a customized Debian Linux based OS with great out-of-the-box support for leveraging AMD hardware for AI and compute...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Debian-14-Freeze-Dates">Debian 14 Aims To Release Sooner, Sets Initial Freeze Dates</a></strong><br />
+  摘要：In addition to the ongoing Debian 14 artwork voting, the Debian release team today shared their initial freeze dates for this next major release of Debian GNU/Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs">Go Lays Out New Guidelines For AI/LLM-Based Contributions</a></strong><br />
+  摘要：Google's Go programming language project has published new guidelines for contributing to this open-source project in the era of AI/LLMs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/libinput-1.33">Libinput 1.33 Released With Click Lock Feature, Left-Right-None Tap</a></strong><br />
+  摘要：Libinput 1.33 debuted today as the newest feature release for this input handling library used on both X.Org and Wayland based Linux desktop environments. With libinput 1.33 there are primarily three new features...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/hex-duckdb-agentic-analytics/">Why AWS and Hex are betting on DuckDB as AI agents drive up query costs</a></strong><br />
+  摘要：Hex CEO and co-founder Barry McCardel explains how an agent-native architecture, DuckDB, and AWS infrastructure are making AI-powered data analytics faster, less expensive and more accessible. The post Why AWS and Hex are betting on DuckDB as AI agents drive up query costs appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-agents-rust-migration/">AI rewrote legacy code and passed 4,339 tests — but the job wasn’t done</a></strong><br />
+  摘要：When autonomous software development company Blitzy rewrote the Linux Bluetooth stack, BlueZ, from C to Rust, 4,339 tests passed without The post AI rewrote legacy code and passed 4,339 tests — but the job wasn&#8217;t done appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/open-model-inference-economics/">Nebius says model selection should be treated as a measurement problem</a></strong><br />
+  摘要：Public benchmarks have become the default shorthand for judging open-weight models, but for engineers building production systems, they answer only The post Nebius says model selection should be treated as a measurement problem appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/github-noodles-coding-agents/">GitHub cooks up Noodles, a shared workspace for developers and their coding agents</a></strong><br />
+  摘要：GitHub has announced a new collaboration tool that promises to help software development teams and their AI coding agents plan The post GitHub cooks up Noodles, a shared workspace for developers and their coding agents appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/groundcover-ai-agents-observability/">Groundcover wants to make debugging production issues a multiplayer experience</a></strong><br />
+  摘要：Groundcover co-founder and CEO Shahar Azulay explains how the company's new Investigations product brings engineers and AI agents together using observability to troubleshoot production issues and lay the groundwork for autonomous software operations. The post Groundcover wants to make debugging production issues a multiplayer experience appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/factory-workstreams-coding-agents/">Factory’s mobile app has no human owner — a fleet of AI agents runs it instead</a></strong><br />
+  摘要：Factory is rolling out Workstreams, the successor to the one-shot Missions model it shipped in January. The persistent, model-agnostic harness The post Factory&#8217;s mobile app has no human owner — a fleet of AI agents runs it instead appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/why-open-ai-matters/">Why open AI matters</a></strong><br />
+  摘要：Read the technology press, and you&#8217;d be forgiven for thinking that there were but a few AI companies in the The post Why open AI matters appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/elasticsearch-hybrid-vector-search/">The stitched-together AI search pilot is dead. Here’s what comes next.</a></strong><br />
+  摘要：Enterprises can spend too much time and money assembling the infrastructure behind AI search. Preparing business data for retrieval is The post The stitched-together AI search pilot is dead. Here’s what comes next. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/checkmarx-ai-vulnerability-prioritization/">Why Checkmarx says the most severe vulnerability may not be the first to fix</a></strong><br />
+  摘要：Checkmarx VP of Product Management Frank Emery explains how AI-powered vulnerability detection, intelligent prioritization and automated remediation are reshaping application security for developers. The post Why Checkmarx says the most severe vulnerability may not be the first to fix appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/nvidia-nemotron-decision-model/">Nvidia’s new Nemotron decision model gives AI agents two modes to choose from</a></strong><br />
+  摘要：Nvidia on Tuesday launched Nemotron 3.5 Decision, a new open decision model based on Mistral that aims to be small The post Nvidia&#8217;s new Nemotron decision model gives AI agents two modes to choose from appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/multicloud-ai-ops-agents/">Ops agents have arrived. The operating model hasn’t.</a></strong><br />
+  摘要：During my 14 years building developer platforms and eCommerce services at eBay and Amazon, the most costly outages were rarely The post Ops agents have arrived. The operating model hasn&#8217;t. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/cognition-devin-outcomes-budgets/">“The age of outcome engineering”: Cognition gives Devin Bots KPIs and budgets</a></strong><br />
+  摘要：How do you let an AI agent work autonomously for weeks without it losing sight of its goal or running The post &#8220;The age of outcome engineering&#8221;: Cognition gives Devin Bots KPIs and budgets appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/agent-log-template-mining/">How much are you paying your agents to relearn your logs?</a></strong><br />
+  摘要：Better skills and runbooks won&#8217;t stop an agent from spending the opening turns of an investigation relearning what&#8217;s in your The post How much are you paying your agents to relearn your logs? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/agentic-development-incident-math/">Fewer bugs per change, more incidents: the math of agentic development</a></strong><br />
+  摘要：Incident.io shared a number this fall that every engineering leader running coding agents should look at closely. In September, the The post Fewer bugs per change, more incidents: the math of agentic development appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/tiket-postgres-scylladb-migration/">200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB</a></strong><br />
+  摘要：Behind all the hotels and flights that you book online, there&#8217;s a data layer processing billions of rows of dynamic The post 200X lower write delays: Why tiket.com replaced Postgres with ScyllaDB appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/">FDA approves unproven blood test for multiple cancers; experts wary</a></strong><br />
+  摘要：The $800 test raises concerns about scary false positives and dangerous false negatives.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/">Texas lawmakers beg Trump for "Operation Warp Speed approach" to screwworm surge</a></strong><br />
+  摘要：Cases of the parasitic flies have tripled since the start of November.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/">Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers</a></strong><br />
+  摘要：The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/google/2026/12/google-announces-lyria-4-music-ai-with-more-creative-control/">Google announces Lyria 4 music AI with more "creative control"</a></strong><br />
+  摘要：The DeepMind team believes Lyria 4 can be an element of your creative expression.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/24-states-sue-trump-admin-to-stop-sports-gambling-on-prediction-markets/">24 states challenge Trump admin's "unlawful power grab" over sports gambling</a></strong><br />
+  摘要：AG: Prediction market regulator "cannot rewrite law to take control of sports betting."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/">Neanderthals used ocher to work reindeer hides during the last Ice Age</a></strong><br />
+  摘要：Neanderthal hunters wanted reindeer not just for meat, but for warm hides.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/arctic-saw-record-greening-worsening-ocean-acidification-in-2026/">Arctic saw record greening, worsening ocean acidification in 2026</a></strong><br />
+  摘要：Arctic’s Pacific Basin is now the first ocean basin with extensive corrosive conditions.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis/">The satellite launch market is broken—how might we fix it?</a></strong><br />
+  摘要：Despite a glut of satellites, no one is ready to step in for SpaceX.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/a-majestic-aslan-is-front-and-center-in-new-magicians-nephew-trailer/">A majestic Aslan is front and center in new Magician's Nephew trailer</a></strong><br />
+  摘要："Once upon a time, long before the wardrobe, there was a lion who sang a world to life."</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://maevyn.codes/open-source-inc">Open Source, Inc: The World's Largest Company Doesn't Even Exist</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="http://www.p01.org/T%2B973/">T+973 by p01</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://luke8086.dev/neonterm/">NeonTerm - A new terminal emulator for DOS, with support for Unicode</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://bal-e.org/speed/krabby/2026/building-a-query-system/">building a query system</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://pointersgonewild.com/2026-12-15-fast-software-rendered-3d-graphics-in-an-interpreted-language/">Fast Software Rendered 3D Graphics in an Interpreted Language</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://bettersoftwareconference.com">Better Software Conference 2026</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.qt.io/blog/psa-upcoming-changes-to-default-text-format-in-qt">PSA: Upcoming changes to default text format in Qt</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.freebsd.org/releases/15.2R/relnotes/">FreeBSD 15.2</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mntre.com/media/reform_md/2026-12-12-mnt-ai-policy.html">MNT Research: AI Policy</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.youtube.com/watch?v=1Lka-hNXP74">Has TV firmware been optimised to illegitimately pass reviewer tests?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://it-notes.dragas.net/2026/12/14/i-already-had-openssh/">I Already Had OpenSSH</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://terno.app/">Show HN: Terno – a local email client for Mac, Windows and Linux</a></strong><br />
+  摘要：I have 15 email accounts 14 Gmail and 1 IMAP, I&#x27;ve been just using whatever, lately apple mail because it was just simple, I usually get around 90 emails each day, and each day I have to go thru them to find out that only one actually requires my attention at all, so in October I started building my own, and I&#x27;ve used it for all my mail since about 1 month ago. Terno is a (free)desktop email client for macOS, Windows and Linux. It works with Gmail and Google Workspace, it has the CASA security assesment required by Google, Outlook and Microsoft 365, icloud and any IMAP server. There&#x27;s no Terno server in between holding your mail or your logins, all mail and the search index live in SQLite on your machine. The free version has no AI in it, and is a full email client you can r…</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/linux-510-linux-74">Linux 5.10 LTS to Linux 7.4 Kernel Benchmarks Mean Improvement at 83% CPU Power</a></strong><br />
+  摘要：Linux 5.10 LTS to Linux 7.4 Kernel Benchmarks Mean Improvement at 83% CPU Power</p>
+</li>
+<li>
+<p><strong><a href="https://www.zdnet.com/business/torvalds-linux-7-4-rc7-kernel-update-christmas/">Linus Torvalds' advice for US devs: 'Ignore that LLM noise' until at least 2027</a></strong><br />
+  摘要：Linus Torvalds' advice for US devs: 'Ignore that LLM noise' until at least 2027</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50905886">Show HN: Dedalus Machines – Putting the E back in EC2</a></strong><br />
+  摘要：When I was young and naïve, I was in love with AWS Lambda. Only billed when it&#x27;s used. Super cheap when billed. Then I got older, lost the rosy glasses, and started asking it for things. No root access? Fine, I&#x27;ll live. No Docker? Really?? Nothing can run longer than 15 minutes? Seriously!? I can&#x27;t even write a file outside &#x2F;tmp? Come on! And keeping that file around until tomorrow takes a VPC, a security group and a mount target? There&#x27;s gotta be an easier way... So I went back to EC2. A real computer, finally. But it&#x27;s a fixed size, and scaling up requires a PhD in distributed systems. I was told to use an Auto Scaling Group (which, it turns out, scales by adding more machines, not by growing the one I have). So I learned ECS, where I got less control for mo…</p>
+</li>
+<li>
+<p><strong><a href="https://pfw.sh/">A Programmable Firewall for Linux</a></strong><br />
+  摘要：A Programmable Firewall for Linux</p>
+</li>
+<li>
+<p><strong><a href="https://www.firefox.com/en-US/blog/install-firefox-on-linux/">One script to install Firefox on any Linux distro</a></strong><br />
+  摘要：One script to install Firefox on any Linux distro</p>
+</li>
+<li>
+<p><strong><a href="https://oaza.one/">Show HN: Oaza – Hyper-Text Kernel; Miller-Column Shell</a></strong><br />
+  摘要：I stuck to pen and paper for all my important writing, my log, and my task list for more than a decade. Existing products offered too much or too little. I built Oaza a few months ago, almost by accident, and I&#x27;ve been using it every day since. I knew its versatile feature-set was important when I quickly found it could cater to all my needs in ways I did not expect. * NOT a cloud product; A native utility for Mac, Linux, and Windows * NOT a subscription; Try it out and purchase a licence for a one time fee * NOT an outline of nested text; A line-up of simple documents How about a product where you can use every feature? Every single one. It&#x27;s about time I shared it. Curious to learn about your experiences and experiments with it. I&#x27;ll be available in the comments. Joseph.</p>
+</li>
+<li>
+<p><strong><a href="https://www.lukew.com/ff/2176/concepts-in-an-agentic-operating-system">Concepts in an Agentic Operating System</a></strong><br />
+  摘要：Concepts in an Agentic Operating System</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/ishad0w/poulsback">Experimental Open Linux Driver for Intel GMA 500(Poulsbo)/600(Oak-Trail)</a></strong><br />
+  摘要：Experimental Open Linux Driver for Intel GMA 500(Poulsbo)/600(Oak-Trail)</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114207/">Kdenlive 26.12 released</a></strong><br />
+  摘要：Version 26.12 of the Kdenlive video editor has been released. Continuing the focus on stability, which has become a tradition in 2026, the team fixed 32 crashes and many bugs. This release comes with a lot of under-the-hood work, including code refactoring covering action management, project and file handling, audio processing, and monitor overlays as well as improvements to performance and resource usage optimizations. Special attention has been given to timeline reliability addressing many edge case scenarios in clip grouping, mixes, ripple editing, clip insertion, clip resizing, subtitles, and undo/redo. These all prevent incorrect clip positioning, broken group relationships, inconsistent mixes, and other issues when combining many timeline operations. Many new contributors joined in t…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114185/">Local privilege escalation via AccountsService and shadow-utils</a></strong><br />
+  摘要：Alejandro Colomar has announced a local-privilege escalation (LPE) vulnerability in shadow-utils when used with the AccountsService D-Bus service. I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1, 4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1. Upgrade immediately if you're using AccountsService (quite likely, these days), and consider upgrading soon if you're not. The bug that enables this LPE is decades old, so you can assume your version of shadow-utils is vulnerable.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112695/">[$] Cancellation support in BPF</a></strong><br />
+  摘要：BPF programs can exit abnormally for many reasons: a loop that runs too long, a recursive function that uses too much stack, or an explicit call to bpf_throw() . Until now, those eventualities have all been implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared a patch set that implements a uniform way for BPF programs to be canceled mid-execution. This mechanism includes a way for the kernel to automatically release resources held by BPF programs, opening the possibility of such programs being canceled in more circumstances than is currently possible, but also introduces a security restriction on how such programs can be loaded.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114183/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (dbus, grafana, and python-dns), Debian (gst-plugins-bad1.0 and network-manager-sstp), Fedora (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclone, rust-app-store-connect, rust-apple-flat-package, rust-apple-xar, rust-cpio-archive, rust-cryptographic-message-syntax, rust-x509-certificate, samba, and xen), Mageia (fltk, fontconfig, freeradius, kernel-linus, mtools, nodejs, perl-Crypt-PasswdMD5, python-certifi, python-urllib3, qtox, rpcbind, tomcat, and wireshark), Oracle (aspell, dbus, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, k…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114207/">Kdenlive 26.12 released</a></strong><br />
+  摘要：Version 26.12 of the Kdenlive video editor has been released. Continuing the focus on stability, which has become a tradition in 2026, the team fixed 32 crashes and many bugs. This release comes with a lot of under-the-hood work, including code refactoring covering action management, project and file handling, audio processing, and monitor overlays as well as improvements to performance and resource usage optimizations. Special attention has been given to timeline reliability addressing many edge case scenarios in clip grouping, mixes, ripple editing, clip insertion, clip resizing, subtitles, and undo/redo. These all prevent incorrect clip positioning, broken group relationships, inconsistent mixes, and other issues when combining many timeline operations. Many new contributors joined in t…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114185/">Local privilege escalation via AccountsService and shadow-utils</a></strong><br />
+  摘要：Alejandro Colomar has announced a local-privilege escalation (LPE) vulnerability in shadow-utils when used with the AccountsService D-Bus service. I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1, 4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1. Upgrade immediately if you're using AccountsService (quite likely, these days), and consider upgrading soon if you're not. The bug that enables this LPE is decades old, so you can assume your version of shadow-utils is vulnerable.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112695/">[$] Cancellation support in BPF</a></strong><br />
+  摘要：BPF programs can exit abnormally for many reasons: a loop that runs too long, a recursive function that uses too much stack, or an explicit call to bpf_throw() . Until now, those eventualities have all been implemented in different ways. Now, Kumar Kartikeya Dwivedi has shared a patch set that implements a uniform way for BPF programs to be canceled mid-execution. This mechanism includes a way for the kernel to automatically release resources held by BPF programs, opening the possibility of such programs being canceled in more circumstances than is currently possible, but also introduces a security restriction on how such programs can be loaded.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114183/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (dbus, grafana, and python-dns), Debian (gst-plugins-bad1.0 and network-manager-sstp), Fedora (abrt, baresip, freeipa, libre, libtevent, mariadb-connector-odbc, mediawiki, mingw-expat, mingw-glib2, mingw-LibRaw, mingw-python3, postgresql16-postgis, postgresql17-postgis, postgresql18-postgis, python-lxml-html-clean, python-pycryptodomex, rclone, rust-app-store-connect, rust-apple-flat-package, rust-apple-xar, rust-cpio-archive, rust-cryptographic-message-syntax, rust-x509-certificate, samba, and xen), Mageia (fltk, fontconfig, freeradius, kernel-linus, mtools, nodejs, perl-Crypt-PasswdMD5, python-certifi, python-urllib3, qtox, rpcbind, tomcat, and wireshark), Oracle (aspell, dbus, grafana, gstreamer1-plugins-bad-free, gstreamer1-plugins-good, k…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/">What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live</a></strong><br />
+  摘要：What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/">The platform must account for what its agents do</a></strong><br />
+  摘要：Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/">Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines</a></strong><br />
+  摘要：At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, we explored an often-overlooked aspect of cloud native security: the integrity of our observability pipelines. Photo 1: Chad M. Crowell and Diana Todea presenting at...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/announcements/2026/12/09/cncf-announces-kubecon-cloudnativecon-europe-2027-schedule/">CNCF Announces KubeCon + CloudNativeCon Europe 2027 Schedule</a></strong><br />
+  摘要：Flagship event returns 15–18 March in Barcelona with over a dozen tracks on autonomous agent operations, AI inference economics, sovereign cloud infrastructure, and security resilience Key Highlights KubeCon + CloudNativeCon Europe 2027 takes place 15–18 March...</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/">Joint Statement on sorona.xyz and Vulnerability Disclosures</a></strong><br />
+  摘要：What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne . The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects. The Problem The fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whateve…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/">Spotlight on SIG Apps</a></strong><br />
+  摘要：As Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. At the same time, they must remain reliable during upgrades, scaling events, and infrastructure failures. Every Kubernetes user relies on SIG Apps, whether they realize it or not. Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs form the foundation of how applications are deployed, updated, scaled, and operated across the Kubernetes ecosystem. SIG Apps is focused on improving workload resilience, refining application lifecycle management, and addressing the operational challenges that emerge when applications encoun…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/16/kubernetes-v1-37-hardening-container-storage/">Kubernetes v1.37: Hardening Container Storage with Bind Mount Options and EmptyDir Permissions</a></strong><br />
+  摘要：Kubernetes v1.37 brings important storage security features: emptyDir permission modes and bind mount options. They help application programmers and security professionals implement rigorous security policies, for example, prohibiting deletion of files across containers or execution of arbitrary binaries from writable volumes, directly in Kubernetes without any complicated circumvention. Linux storage and permission fundamentals Before diving into the new Kubernetes features, let us briefly review the low-level Linux security mechanisms that make them possible. Bind mount flags When Linux mounts or remounts a directory, Virtual File System (VFS) flags control what actions are permitted on that filesystem: noexec : Do not permit direct execution of any binaries on the mounted filesystem. no…</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/neocloud-playbook-turning-gpu-capacity-software-revenue">The neocloud playbook: Turning GPU capacity into software revenue</a></strong><br />
+  摘要：You rent hardware by the hour, compete on price, and watch hyperscalers bring capacity online. If GPU rental rates are your only way to win a customer, there is little room to stand apart.The conversation has long centered on hardware supply. Now, as operators rent hardware by the hour and compete on price, the real opportunity lies in building services on top of that infrastructure. Managed inference, safety controls, cost reporting, and tenant isolation give enterprise clients more reasons to choose your platform than a GPU's hourly price. Enterprise decision-makers are worried about unexpec</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/breaking-performance-barrier-openshift-virtualization-delivers-enterprise-grade-sql-server-performance">Breaking the performance barrier: OpenShift Virtualization delivers enterprise-grade SQL server performance</a></strong><br />
+  摘要：For mission-critical applications like Microsoft SQL Server, database performance directly affects the customer experience. During a retail sales event, a database must process orders and update inventory as demand spikes. In financial services, it needs to handle concurrent transactions without slowing customer payments or account access. Virtualization overhead can reduce the capacity available to these workloads, which could mean that organizations will need to provision more infrastructure to maintain acceptable service levels.Organizations want to modernize their platforms while preservin</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
