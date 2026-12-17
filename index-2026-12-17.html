@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-17</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-17</h1>
+      <span class="meta">2026-12-17 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-17</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50930350">NBC's "Peacock" Streaming Service Still Doesn't Support Linux (6 Years Later)</a></strong><br />
+  摘要：Does anyone know how the people at Peacock might be diplomatically coordinated with to bring the same kind of Linux support that seemingly all the other streaming platforms have? (I imagine *BSD OSes also can&#x27;t stream Peacock) (Any other major services exist that don&#x27;t support some kind of setup that you have that you&#x27;d like to discuss?)</p>
+</li>
+<li>
+<p><strong><a href="https://www.reddit.com/r/technology/s/y7aHKbJAvQ">Linux "Dirty Wrap" 0-day privilege escalation every kernel v4.20 (2018)-v7.4-rc6</a></strong><br />
+  摘要：Linux "Dirty Wrap" 0-day privilege escalation every kernel v4.20 (2018)-v7.4-rc6</p>
+</li>
+<li>
+<p><strong><a href="https://seclists.org/oss-sec/2026/q4/1214">Linux privilege escalation on every kernel from v4.20</a></strong><br />
+  摘要：https:&#x2F;&#x2F;agus.red&#x2F;DirtyWrap</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.23814">Faster Program Loading on Linux</a></strong><br />
+  摘要：Faster Program Loading on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://www.cve.org/CVERecord?id=CVE-2026-145930">CVE-2026-145930: Linux kernel 'Dirty Wrap' Exploit</a></strong><br />
+  摘要：CVE-2026-145930: Linux kernel 'Dirty Wrap' Exploit</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/lipchanskiy/Winakase">Show HN: Winakase – Omarchy's Linux desktop running unmodified on Windows</a></strong><br />
+  摘要：I run Omarchy on my Surface Pro 11, but work means Windows. Omarchy&#x27;s shell is written in QML against Quickshell, a Wayland toolkit. Instead of porting it, I wrote a C++&#x2F;Qt host that implements the Quickshell API (and enough of Hyprland&#x27;s) on top of Win32, so Omarchy&#x27;s QML runs as-is. Underneath: - a tiling window manager for ordinary Win32 windows: workspaces via cloaking, dwindle and scrolling layouts, groups; - Windows toasts captured and shown in Omarchy&#x27;s notification deck; - Start-menu apps in the launcher and dock, winget behind Install; - every change to the system (taskbar, window state) is journaled and undone on exit, even after a crash. The interesting part was finding where Linux-desktop assumptions map onto Windows and where they don&#x27;t: no layer-…</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/alesha-pro/llm.asm">Beyond Linux. Beyond CUDA. Beyond the Operating System</a></strong><br />
+  摘要：Beyond Linux. Beyond CUDA. Beyond the Operating System</p>
+</li>
+<li>
+<p><strong><a href="https://sigma-star.at/blog/2026/12/xenomai-intro/">Realtime Linux Beyond Preempt_rt: A Gentle Introduction to Xenomai</a></strong><br />
+  摘要：Realtime Linux Beyond Preempt_rt: A Gentle Introduction to Xenomai</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://annas-archive.gl/">The end of Anna's Archive</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://seclists.org/oss-sec/2026/q4/1214">CVE-2026-145930 "Dirty Wrap": Linux privilege escalation on every kernel from v4.20 (2018) to v7.4-rc6</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/X.Org-Server-26.1">X.Org Server 26.1 Released (First Major In Five Years)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.23814">Faster Program Loading on Linux</a></strong><br />
+  摘要：Abstract: Loading a program on Linux is slow if the program depends on many or large shared libraries. Some programs take 100 milliseconds or more to reach main even when all the files are in the page cache. The main reason for this slowness is that the loader does too much work at startup. It builds the complete memory image of the process, serially, before the program runs, although the process often uses only a fraction of that image. We speed up loading by changing how the linker, the loader and the kernel share the work. First, the linker records which library defines each imported symbol, so that the loader does not have to search for it. Second, the linker stores relocations in a form that the kernel can apply, and the kernel applies them when a page is first accessed. Third, the lo…</p>
+</li>
+<li>
+<p><strong><a href="https://dynomight.net/feed-readers/">Feed readers have design issues</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lyra-website.avrame.workers.dev/blog/termina/">Termina: a lightweight Warp-style terminal</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xkcd.com/3338/">Internet Friends</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.ownyourphone.org/">Own Your Phone initiative</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/">Some final thoughts for the students in my grad PL class</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://00f.net/2026/12/09/post-quantum-jwt/">Post-quantum JWT and HTTP headers</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.23815">Decoupling the Unix Dynamic Linker from the C Library</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.robur.coop/articles/2026-12-14-mnet-offload.html">When OCaml can be "faster" than C in another virtual memory space</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://quin.fyi/posts/paperback-rust.html">Rewriting Paperback in Rust, mostly by hand</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xpil.eu/even-old-cpus-are-fast-stop-assuming-cryptography-is-expensive/">Even old CPUs are fast. Stop assuming cryptography is expensive</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Feature-Preview">Linux 7.5 To See Many Exciting Features: AMD RDNA5, Intel GPU D Series Default, AI Agent Skills</a></strong><br />
+  摘要：While Linux 7.4 has many exciting features/changes and should be released as stable this coming weekend if no last minute concerns, Linux 7.5 is set to be even more exciting in typical kernel development fashion. Here is a preview of some material that is expected to be submitted for the Linux 7.5 merge window...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Faster-Program-Loading">Linux Program Loading 2.7x To 11x Faster With Experimental Research</a></strong><br />
+  摘要：Rui Ueyama, the lead developer of the high speed Mold linker and before that known for his work on LLVM's LLD, along with University of Tokyo researcher Takahiro Shinagawa have been exploring faster program loading on Linux. The results of this work are mighty impressive with 2.7x to 11x faster program loading on Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-GFX6-RADV-Sparse">RADV Vulkan Driver Sees Fixes For Sparse Support On GCN 1.0 GPUs</a></strong><br />
+  摘要：Last Christmas was the exciting change for Linux 6.19 that moved GCN 1.0/1.1 GPUs from the legacy Radeon driver to AMDGPU driver by default and in turn delivering better performance and also allowing RADV Vulkan support to work. This Christmas, Timur Kristóf of Valve's Linux graphics team has another special present for those still relying on the GFX6 / GCN 1.0 era graphics cards on Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/X.Org-Server-26.1">X.Org Server 26.1 Released As First Major Version In Five Years</a></strong><br />
+  摘要：For devoted X11 fans, following today's XWayland 26.1 release, there is now X.Org Server 26.1 as the first major release of the xorg-server in five years...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-AVX2-AVX512-Crypto">Linux 7.5's Crypto Library To See Better AES-GCM Performance With AES-NI, AVX2, AVX-512</a></strong><br />
+  摘要：Google engineer Eric Biggers continues relentlessly optimizing the Linux kernel's cryptographic code for better performance on modern Intel and AMD processors. On top of other optimizations queued for the upcoming Linux 7.5 kernel, he also has some AES-GCM performance improvements on the way for the libcrypto library code for CPUs with AES-NI, AVX2, and/or AVX-512 support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/bcachefs-140">Bcachefs 1.40 Benchmarks Show Faster Random Reads But Slower Elsewhere</a></strong><br />
+  摘要：This week marked the release of Bcachefs 1.40 and is significant for now being 100% converted to Rust. There are "no C remains in the codebase." With the significant Bcachefs out-of-tree file-system update, I was curious to see how the new version is performing relative to the prior Bcachefs 1.39 series.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/XWayland-26.1-Released">XWayland 26.1 Released With Two Years Worth Of Improvements</a></strong><br />
+  摘要：Just in time for the holidays and sticking to the "26.x" versioning, XWayland 26.1 is out today as the first feature release since XWayland 24.1 debuted two years ago...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-Feature-Reminder">Linux 7.4 Is A Wonderful Christmas Gift For AMD Users With HDMI 2.1, PerfOpt &amp; More</a></strong><br />
+  摘要：The Linux 7.4 kernel is expected to be released this weekend as a wonderful end-of-year holiday gift to Linux users. Here is a look at the most exciting aspects of this new kernel, which is especially beneficial for AMD Linux users...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-GPU-Type-Proposal">Generic "gpu_type" Proposed For Linux DRM Drivers For Differentiating iGPU vs. dGPU</a></strong><br />
+  摘要：As an evolution from the earlier proposal for the AMDGPU Linux driver indicating whether a GPU is an iGPU/APU rather than discrete GPU, there is now a multi-driver patch series for introducing a "gpu_type" sysfs attribute for more readily indicating whether a given graphics device on Linux is integrated or discrete graphics...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Zswap-Batch-Entry-Freeing">Batch Entry Freeing Shows Very Nice Improvement For Linuz Zswap Performance</a></strong><br />
+  摘要：For those making use of Linux's Zswap as a compressed RAM cache in front of a disk's swap, a set of patches posted to the Linux kernel mailing list introduce batch entry freeing. This batching work is showing some promising results for helping further enhance Zswap performance...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Intel-LASS-KVM-Virtualization">Intel Contributes Linear Address Space Separation "LASS" Support To KVM</a></strong><br />
+  摘要：The past few years Intel has been working on Linear Address Space Separation (LASS) support for the Linux kernel. LASS finally made it to the mainline kernel in Linux 7.1 while for Linux 7.5, they are extending LASS coverage to KVM virtualization for this security feature...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Razer-PWM-Fan-Linux-Driver">Linux 7.5 Introducing Razer PWM Fan Controller Driver</a></strong><br />
+  摘要：The upcoming Linux 7.5 kernel is set to introduce a Razer PWM PC Fan Controller driver to allow this desktop PC fan controller to be managed under Linux with the typical hardware monitoring (HWMON) Interfaces...</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112856/">[$] LWN.net Weekly Edition for December 17, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems. Briefs : shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112333/">[$] Late-bound argument defaults for Python</a></strong><br />
+  摘要：Argument defaults for Python functions are calculated when the function is defined, which can lead to some unexpected behavior at times. Five years ago, Chris Angelico proposed a way to generate those default values at run time, when the function is called, in PEP&#160;671 ("Syntax for late-bound function argument defaults"). There was a lot of discussion at the time, along with efforts to turn it into a more general deferred-computation scheme, which seemed to derail the PEP. Now, Angelico is back with an updated PEP that he posted for discussion at the end of November.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114418/">A Gentle Introduction to Xenomai (Sigma Star)</a></strong><br />
+  摘要：The Sigma Star blog is carrying an article by Richard Weinberger about the Xenomai realtime system. Xenomai doesn't try to make Linux a realtime kernel. It tames Linux instead. From an application's point of view, it still feels like programming for Linux. Xenomai places its own realtime kernel, called Cobalt, inside the Linux kernel and lets it run side by side with Linux. Both kernels share the same hardware, so somebody has to decide who gets to handle an interrupt first. That's the job of the interrupt pipeline. It's what makes realtime happen on a Xenomai system.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114412/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), Debian (bluez, linux-6.12, shadow, and wpa), Fedora (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), Oracle (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), Red Hat (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), Slackware (shadow), SUSE (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, f…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112856/">[$] LWN.net Weekly Edition for December 17, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : openSUSE governance; Removing high memory; Python late-bound arguments; BPF cancellation; Correct scheduling for heterogenous systems. Briefs : shadow-utils security; Home Assistant security; OpenWrt security policy; Xenomai explanation; Fedora elections; Kdenlive 26.12; Quote; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1112333/">[$] Late-bound argument defaults for Python</a></strong><br />
+  摘要：Argument defaults for Python functions are calculated when the function is defined, which can lead to some unexpected behavior at times. Five years ago, Chris Angelico proposed a way to generate those default values at run time, when the function is called, in PEP&#160;671 ("Syntax for late-bound function argument defaults"). There was a lot of discussion at the time, along with efforts to turn it into a more general deferred-computation scheme, which seemed to derail the PEP. Now, Angelico is back with an updated PEP that he posted for discussion at the end of November.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114418/">A Gentle Introduction to Xenomai (Sigma Star)</a></strong><br />
+  摘要：The Sigma Star blog is carrying an article by Richard Weinberger about the Xenomai realtime system. Xenomai doesn't try to make Linux a realtime kernel. It tames Linux instead. From an application's point of view, it still feels like programming for Linux. Xenomai places its own realtime kernel, called Cobalt, inside the Linux kernel and lets it run side by side with Linux. Both kernels share the same hardware, so somebody has to decide who gets to handle an interrupt first. That's the job of the interrupt pipeline. It's what makes realtime happen on a Xenomai system.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114412/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (emacs, expat, fontforge, gstreamer1-plugins-good, kernel, mod_md, rsyslog, and webkit2gtk3), Debian (bluez, linux-6.12, shadow, and wpa), Fedora (awatcher, cups, dnf5, gnome-remote-desktop, headscale, hugo, kernel, perl-JSON-PP, pypy, python-bottle, python-curtsies, python-httpx2, sgx-pccs, and sudo-rs), Oracle (bluez, dbus, expat, git-lfs, gnupg2, grafana, gstreamer1-plugins-good, kernel, podman, python-dns, rpm, thunderbird, and unbound), Red Hat (git-lfs, go-fdo-client, go-fdo-server, host-metering, ignition, nodejs:22, nodejs:24, nodejs:26, osbuild-composer, and sqlite), Slackware (shadow), SUSE (apache2, apache2-mod_auth_mellon, AppStream, binutils, c-ares, ccache, clamav, cockpit, containerd, cups, curl, efivar, expat, ffmpeg-7, fltk, f…</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/gemini-live-duplex-voice/">Google’s Gemini Live Duplex 1 can listen, watch, and talk at the same time</a></strong><br />
+  摘要：Google on Wednesday launched Gemini Live 1 and Gemini Live Duplex 1, two new AI models for powering real-time voice The post Google&#8217;s Gemini Live Duplex 1 can listen, watch, and talk at the same time appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/anthropic-arm-hardware-standard/">Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected</a></strong><br />
+  摘要：Anthropic announced Wednesday that Arm is a leading co-developer of the Model Hardware Standard (MHS), extending the specification to let The post Anthropic wants AI agents to control physical hardware — interest was 46 times higher than expected appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/opensearchcon-2027-europe-speaker-proposals/">Developers are putting AI agents to work. Can they see the full picture?</a></strong><br />
+  摘要：OpenSearchCon Europe is back for another two-day event on April 7-8, 2027, in Berlin, bringing together the growing OpenSearch community The post Developers are putting AI agents to work. Can they see the full picture? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/gemini-titanium-cybersecurity-model/">Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days</a></strong><br />
+  摘要：Five security researchers and research groups discovered and reported more than 100 zero-day vulnerabilities during 48 hours of early access The post Google gave researchers 48 hours with Gemini Titanium — they found more than 100 zero-days appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/frederic-lardinois-editor-in-chief/">Frederic Lardinois is The New Stack’s new editor-in-chief</a></strong><br />
+  摘要：Frederic has covered developer tools, cloud platforms and AI for 17 years at TechCrunch, ReadWriteWeb and TNS. Now he runs The New Stack. The post Frederic Lardinois is The New Stack’s new editor-in-chief appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/kubernetes-conditional-authorization-cedar/">Kubernetes 1.38 conditional authorization, explained with Cedar</a></strong><br />
+  摘要：A Kubernetes role can let a deployment bot update an application. That&#8217;s useful right up until someone asks a more The post Kubernetes 1.38 conditional authorization, explained with Cedar appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/developer-advice-ai-agents/">11 tech leaders share their best advice for developers in the age of AI agents</a></strong><br />
+  摘要：Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post 11 tech leaders share their best advice for developers in the age of AI agents appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/gemini-decision-2-model-leaderboard/">Google’s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia’s open rival lands mid-table.</a></strong><br />
+  摘要：Decision models are all the rage. While traditional large language models (LLMs) are designed to generate content and reason through The post Google&#8217;s Gemini Decision 2 model glides to joint first on AI leaderboard. Nvidia&#8217;s open rival lands mid-table. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/microsoft-ignite-2026-agentic-observability/">Microsoft takes on the challenge of governing AI agents at scale</a></strong><br />
+  摘要：The most in-demand tech jobs have consistently been security and site reliability engineers. It&#8217;s not just about headcount, but a The post Microsoft takes on the challenge of governing AI agents at scale appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/fedramp-authorization-boundary-compliance/">FedRAMP compliance: The boundaries that most often get missed</a></strong><br />
+  摘要：On December 7, FedRAMP&#8217;s vulnerability detection and response (VDR) and vulnerability evaluation and reporting (VER) rules became mandatory for every The post FedRAMP compliance: The boundaries that most often get missed appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/gpt-astra-upgrade-comparison/">GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code</a></strong><br />
+  摘要：GPT-6.3 Astra came out on December 11 as the follow-up to GPT-6.2 Astra, OpenAI’s previous flagship model for coding work. The post GPT-6.3 vs. GPT-6.2 Astra: The difference is your bill, not your code appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/bottlerocket-minimal-container-os/">What does a container host actually need? The Bottlerocket approach</a></strong><br />
+  摘要：Containers were supposed to make the machine underneath fade into the background. You package your application once, ship it anywhere, The post What does a container host actually need? The Bottlerocket approach appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/">LG TV firmware suggests performance tuned for reviews site, not real-life content</a></strong><br />
+  摘要：LG explains why its TV firmware mentions reviews-site "RTINGS."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/">Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools</a></strong><br />
+  摘要：US tech firms found Russian recruiters using their AI and social media tools.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/">Google’s hard stance on AI search in schools just cost it $1 billion</a></strong><br />
+  摘要：FTC gets Google to cave to parents’ demands on AI search in schools.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/">China says Donald Trump and Xi Jinping agreed to "cooperate" on chips</a></strong><br />
+  摘要：US president offered to export more semiconductors despite scrutiny over Nvidia scandal.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/">Everyone's pivoting to military space—except this deep space startup</a></strong><br />
+  摘要：Can one build a profitable space company whose primary purpose is space exploration?</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/">ChatGPT helped a man fight Airbnb. But his use of AI could cost him.</a></strong><br />
+  摘要：Kansas man fighting Airbnb faces sanctions over his AI use.</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/16/the-neuroinclusive-social-contract-one-year-of-neurodiversity-in-the-cloud-native-ecosystem/">The neuroinclusive social contract: One year of neurodiversity in the cloud native ecosystem</a></strong><br />
+  摘要：KubeCon + CloudNativeCon North America 2026 in Salt Lake City marked an important milestone for the CNCF Neurodiversity community: one year of building connections, raising awareness, sharing experiences, and working towards a more inclusive cloud native...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/">More than fake nodes: Who uses KWOK and how</a></strong><br />
+  摘要：It started with a poster At KubeCon + CloudNativeCon North America 2026 in Salt Lake City, Dibyo Mukherjee, Lead Software Engineer at Adobe, presented a poster on November 11: Snapshot, Replay, Verify: A KWOK CI Pattern...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/">Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation</a></strong><br />
+  摘要：Trust is the beating heart of Linkerd. OK, fine, we can be a little less dramatic about that. But one of the most important things that Linkerd does is set things up to allow microservices to...</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/">Kubernetes v1.38: The Lotus of the Heart</a></strong><br />
+  摘要：Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community. This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha. Release theme and logo 2026 dawned under the clear spring skies of ハル (Haru) (v1.36) and wound its way up the Himalayan trails of Garhwal (v1.37). Now, as the year comes to a close, we come down from the peaks to still water, where the Hridaya Kamalam, the Lotus of the Heart, blooms. Inspired by t…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/">Scheduling the removal of the kube-proxy IPVS backend</a></strong><br />
+  摘要：The ipvs backend for kube-proxy was an experiment in providing a service proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS API has turned out to be a bad match for the Kubernetes Services API, and the ipvs backend was never able to implement all of the edge cases of Kubernetes Service functionality correctly. In Kubernetes 1.29, the project introduced the nftables backend for kube-proxy, which became GA in 1.33. Part of the plan behind adding the nftables backend was the idea that it would eventually replace both the iptables and ipvs backends. Because the ipvs backend in particular is complex, not 100% feature complete, and architecturally quite different from the other two backends (and thus more work to maintain), Ku…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/">From Working Group to SIG Architecture: spotlight on AI Conformance</a></strong><br />
+  摘要：In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. Introductions Frederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo : I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer since 2015, joining the community just as we were racing toward the 1.0 launch. I started my journey writing the core workload controllers that standardized how applications are orchestrated on Kubernetes. Today, I lead SIG Apps as a Co-chair &amp;a…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/05/scaling-kubernetes-workloads-with-node-swap/">Scaling Kubernetes Workloads with Node Swap</a></strong><br />
+  摘要：Memory is often the first hard limit a Kubernetes cluster hits. Nodes run out of RAM long before they run out of CPU, and the new wave of agentic AI workloads makes this worse. These workloads demand large memory footprints to start up and run untrusted code, then sit idle waiting for the next prompt. That idle but resident memory is expensive, and it caps how many pods a node can hold. This is where swap helps. Kubernetes support for running nodes with swap enabled reached General Availability in v1.34, and by backing that swap with fast NVMe solid state drives (SSDs), a node can page out dormant memory and pack in far more pods. This post explains how we benchmarked that approach across three workloads, including CI/CD kernel builds, sandboxed headless browsers, and isolated Python runti…</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/why-sustainable-speed-not-machine-speed-should-be-it-securitys-goal">Why sustainable speed, not machine speed, should be IT security’s goal</a></strong><br />
+  摘要：Enterprise IT loves a good slogan. For years, enterprise IT wore “move fast and break things” as a badge of honor. It stood for disruptive innovation and the capacity to take risks to enhance operations. Today, as generative and agentic AI reshape both software development and cyberattacks, this phrase has evolved to “move at machine speed and break things.”The logic is easy to follow. AI models are discovering open source vulnerabilities at a pace human teams simply cannot match. In a single October run, OpenAI’s autonomous security pipeline produced 948 working Linux privilege esca</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/introducing-model-customization-studio-agent-guided-experience-purpose-built-models">Introducing Model Customization Studio: An agent-guided experience for purpose-built models</a></strong><br />
+  摘要：Model Customization Studio, available as a Developer Preview in Red Hat OpenShift AI 3.6, brings data ingestion, synthetic data generation, model training, and evaluation into a single workflow. You can create purpose-built, domain-specific models through a visual interface or a guided conversation with an agent.Our first focus is task-specific small language models (SLMs) that replace selected frontier model calls in agentic workflows. As an example, a support agent could use a specialized model to classify and route requests, reserving a larger model for broader reasoning.NVIDIA research sup</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/how-open-hybrid-infrastructure-powers-agentic-era">How open hybrid infrastructure powers the agentic era</a></strong><br />
+  摘要：When it comes to scaling AI, a lot of the conversation centers on budget—how to secure the investment and GPU allocations needed to scale. But for many enterprises, the real challenge is getting from racked hardware to production AI agents that deliver real business value safely, predictably, and on your timeline.Over the last couple of years, I’ve helped many enterprises move from experimenting with standalone models to building compound, autonomous agentic systems. Unlike a traditional application that follows deterministic code paths written and reviewed ahead of time, an AI agent is a</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/data-connect-hub-unified-foundation-security-focused-enterprise-connectivity">Data Connect Hub: A unified foundation for security-focused enterprise connectivity</a></strong><br />
+  摘要：In Red Hat AI 3.6 we’re introducing data connect hub in Developer Preview as a shared connectivity layer for Red Hat AI. Data connect hub enables developers to connect enterprise data sources once and reuse those connections across AI applications, reducing custom integration effort and maintenance. For customers, this makes it easier to ground AI applications and agents in trusted enterprise data while maintaining control over data access.With Red Hat AI 3.6, organizations can configure data connections once and make them available across the platform. Agentic and traditional AI workloads c</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-11-2026-red-hat">Friday Five — December 11, 2026 | Red Hat</a></strong><br />
+  摘要：What remediating 1,000+ novel vulnerabilities taught us about the era of AI-driven threatsLightwell has identified, remediated, and packaged more than 1,000 novel vulnerabilities in production Java environments, with more than 100,000 validated Java and Python packages delivered. Mike McGrath argues AI-driven attackers make undocumented flaws newly urgent, and that binary-compatible backporting—not just scanning—is the operational response. Learn more Techaisle - Red Hat AI 3.6: Control comes first, agents followRed Hat AI 3.6 positions the platform as an enterprise control point for mod</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
