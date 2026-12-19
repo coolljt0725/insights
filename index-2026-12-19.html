@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-19</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-19</h1>
+      <span class="meta">2026-12-19 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-19</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Expanding our safeguards on AI research</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://forum.openwrt.org/t/openwrt-changes-to-the-security-support-policy/256452">OpenWrt: Changes to the Security Support Policy</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again">I think City Wikis could make the internet kinda fun again</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://modulovalue.com/blog/bugs-in-a-verified-parser/">Three bugs in Anthropic's verified Rattle parser</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://quin.fyi/posts/what-code-looks-like.html">What code looks like when you're blind</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.xlwings.org/blog/it-took-me-13-years-to-build-a-vba-successor">It took me 13 years to build a successor to Excel VBA</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/SubscriberLink/1113183/274435b7696666a2/">Git prepares for its 3.0 release</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://carette.xyz/posts/money_vs_justice/">The irony behind Anna's Archive shutdown</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/rdx7ps/what_are_you_doing_this_weekend">What are you doing this weekend?</a></strong><br />
+  摘要：Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!</p>
+</li>
+<li>
+<p><strong><a href="https://www.straitstimes.com/multimedia/graphics/2026/12/how-adhd-feels/index.html">The ADHD simulator</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="http://www.call-with-current-continuation.org/articles/resurrection-of-stalin.txt">The resurrection of StaLIN</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://crowdhailer.me/2026-12-17/8-years-with-gleam/">8 years with Gleam</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://changelog.complete.org/archives/45354-using-a-terminal-built-in-1983-showed-me-systemd-is-hooking-into-bash-to-silently-reveal-machine-information">Using a Terminal Built in 1983 Showed Me systemd Is Hooking Into bash To Silently Reveal Machine Information</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://linux.slashdot.org/story/26/12/18/2045233/1password-to-ditch-corporate-linux-devices-after-fake-bogus-job-interview-led-to-breach">1Password Ditches Corporate Linux Devices After Fake Job Interview Led to Breach</a></strong><br />
+  摘要：1Password Ditches Corporate Linux Devices After Fake Job Interview Led to Breach</p>
+</li>
+<li>
+<p><strong><a href="https://weirdware.io/aurora/cyberpunk-performance.html">Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</a></strong><br />
+  摘要：Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook</p>
+</li>
+<li>
+<p><strong><a href="https://blog.linuxmint.com/?p=5131">Linux Mint 27 "Adrien" released</a></strong><br />
+  摘要：Linux Mint 27 "Adrien" released</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/linuxmint/mintsystem/pull/154">Linux Mint: apt filter to prevent installing GNOME by accident</a></strong><br />
+  摘要：Linux Mint: apt filter to prevent installing GNOME by accident</p>
+</li>
+<li>
+<p><strong><a href="https://portwatch-vi.xyz/">GTA VI Now Playable at 30 FPS on Linux</a></strong><br />
+  摘要：GTA VI Now Playable at 30 FPS on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/serjective/hlcc">Humanity's Last Compiler: faster than Clang and mold, compiles Linux kernel</a></strong><br />
+  摘要：Humanity's Last Compiler: faster than Clang and mold, compiles Linux kernel</p>
+</li>
+<li>
+<p><strong><a href="https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662">1Password ditches Linux devices after bogus job interview led to breach</a></strong><br />
+  摘要：1Password ditches Linux devices after bogus job interview led to breach</p>
+</li>
+<li>
+<p><strong><a href="https://frostline.sh">Show HN: Frostline – Run iOS Simulator Apps on ARM64 Linux</a></strong><br />
+  摘要：Hi HN, I’m Samrid from CrowdVolt. We fully embrace agentic development, which primarily gets done through headless agents running on linux boxes essentially non-stop. The issue we found is they could write changes to our RN&#x2F;expo app, but without a Mac in the loop there was no way for the agent to validate changes. We gave our agents access to cloud Mac runners but this quickly became infeasible due to exorbitant cost. We targeted arm64 Linux specifically so we could run simulator binaries built for Apple Silicon without CPU emulation. The hard part was everything around the CPU. We use Darling for Darwin syscall compatibility and Mach IPC. For graphics, Indium translates Metal to Vulkan, and Mesa’s lavapipe renders everything on the CPU. In addition to our sped-up development flow, ou…</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Plasma-6.9-More-Multi-GPU">KDE Plasma 6.9's KWin Ends 2026 With Nice Multi-GPU Improvement</a></strong><br />
+  摘要：Among other nice year-end improvements now merged for KDE Plasma 6.9 is a nice multi-GPU improvement for the KWin compositor...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Wine-12.0-rc3-Released">Wine 12.0-rc3 Brings 50 Bug Fixes, Including For A 19 Year Old Bug</a></strong><br />
+  摘要：Wine 12.0 is one step closer to releasing with today's Wine 12.0-rc3 test candidate...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ubuntu-27.04-Default-GCC-16">GCC 16 To Serve As The Default Compiler In Ubuntu 27.04</a></strong><br />
+  摘要：While for many years it was customary that the Ubuntu xx.10 release would incorporate that year's annual GNU Compiler Collection (GCC) release from earlier in the year, that didn't happen this year. Ubuntu 26.10 stuck to using GCC 15 by default even though GCC 16.1 was out on time this year, etc. But for the Ubuntu 27.04 release in the spring, GCC 16 will now be the default...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/snapdragon-x2-linux-next">Snapdragon X2 Linux Seeing Significant Performance Gains With Upcoming Kernel Patches</a></strong><br />
+  摘要：With now having Qualcomm Snapdragon X2 hardware in the lab, recently I provided a fresh look at the Snapdragon X2 Elite Extreme Linux performance with the ASUS Zenbook A16. That performance on Ubuntu 26.10 was in good standing compared to the AMD Ryzen AI and Intel Core Ultra competition atop the Linux 7.3 kernel. But with pending patches set to go mainline in 2027, the Snapdragon X2 Elite Extreme performance is going to be much more competitive. Here is a look at the Linux-Next performance on the Snapdragon X2 Elite Extreme compared to Linux 7.3 and other recent Linux laptop performance data.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Rust-SR-IOV-VFIO">Rust SR-IOV &amp; VFIO Infrastructure Coming For Linux 7.5</a></strong><br />
+  摘要：For Linux 7.4 there were more than 17k lines of new Rust kernel code while for Linux 7.5 it looks like it will be another big cycle for bringing up more Linux kernel infrastructure in the Rust programming language...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-ARM64">ARM64 BTI Being Re-Enabled For Linux 7.5, Cleanups From "Ongoing AI Onslaught"</a></strong><br />
+  摘要：In advance of the Linux 7.5 merge window expected to open next week, all of the ARM64 architectural changes have already been mailed out to Linus Torvalds to prepare for this next kernel version...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Mint-27-Released">Linux Mint 27 Released, Based On Ubuntu 26.04 LTS + Good Wayland Support</a></strong><br />
+  摘要：Linux Mint 27 is officially out today as the newest major release of this popular desktop Linux distribution. Notable with Linux Mint 27 is shifting to Ubuntu 26.04 LTS for its package base and with plans of maintaining Linux Mint 27 to the year 2031...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Slim-Bootloader-26.12">Intel's Slim Bootloader 26.12 Released With Panther Lake &amp; Wildcat Lake Support</a></strong><br />
+  摘要：Intel's open-source Slim Bootloader project looks like it's getting its new release infrastructure established. Yesterday brought the release of Slim Bootloader 26.06 and as part of that moving to a semi-annual release schedule compared to their prior approach of not using tagged releases. Hours after that, Slim Bootloader 26.12 was released...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Sandcastle-OS-December-2026">Clear Linux Dev's Sandcastle OS Ships Updated Installer, Better GNOME Experience</a></strong><br />
+  摘要：Sandcastle, the new rolling release Linux distribution from The Ur Project as an effort from a former architect of Intel's Clear Linux, is out with a new release ahead of the holidays...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/OpenCL-3.1.3-Released">OpenCL 3.1.3 Released With Cooperative Matrix Extension</a></strong><br />
+  摘要：The Khronos Group released OpenCL 3.1.3 on Thursday as the newest spec update for this parallel programming standard...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/DragonFlyBSD-6.6-RC1">DragonflyBSD 6.6-rc1 Tagged For Long Overdue Update</a></strong><br />
+  摘要：It's been quite a while since the last update to DragonFlyBSD but it looks like that will change in 2027...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/">Chemists turn carbon dioxide from the air into recyclable plastic</a></strong><br />
+  摘要：During recycling, the carbon dioxide gets captured into a mineral.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/">PBS station learned “important lessons” after losing access to 50TB of data</a></strong><br />
+  摘要：Nine PBS couldn't access the data after its cloud service provider ghosted it.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/">Mom sues Google, says Gemini urged teen daughter to run away</a></strong><br />
+  摘要：Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/heres-the-roadmap-for-starships-first-flight-from-floridas-space-coast/">Here's the roadmap for Starship's first flight from Florida's Space Coast</a></strong><br />
+  摘要：Fueling tests, engine integration, static fires, and another transoceanic shipment await.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/">State Department takes systems offline amid cybersecurity investigation</a></strong><br />
+  摘要：The shutdown comes amid active exploitation of a critical Windows flaw.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/">Foxfire is the key to this wooden necklace's green glow</a></strong><br />
+  摘要：Fungi feed on decaying wood and generate chemical reactions that emit a green glow.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/dozens-of-ice-critics-may-be-unmasked-as-judge-declines-to-block-data-demands/">Dozens of ICE critics may be unmasked as judge declines to block data demands</a></strong><br />
+  摘要：DHS will get names of anonymous ICE critics but can’t look until a judge okays it.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/">Drone swarm talks like dolphins to hide military comms while hunting subs</a></strong><br />
+  摘要：Europe buys Greyshark drones to guard subsea Internet cables, map naval mines.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-20/">Reminder: Donate to win swag in our annual Charity Drive sweepstakes</a></strong><br />
+  摘要：Help raise a charity haul that's already near $9,000 in just a few days.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/security/2026/12/credit-card-skimmer-attacks-on-e-commerce-sites-are-back-in-a-big-way/">A new era of meaner, stealthier payment card skimming attacks is dawning</a></strong><br />
+  摘要：A raft of reports document that more than 100 sites have been infected in recent weeks.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/">Anthropic wants to solve biology. It needs scientists’ help.</a></strong><br />
+  摘要：A new program offers up to $100 million to pursue biology conjectures generated by Claude.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/edible-battery-noodles-used-to-power-implants/">Edible "battery noodles" used to power implants</a></strong><br />
+  摘要：A biodegradable battery noodle can link up with devices in the digestive tract.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/">Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen</a></strong><br />
+  摘要：Gemini Helium outclasses Hydrogen while using fewer tokens.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/smartphones-have-been-two-handed-devices-for-years-wide-foldables-make-it-official/">Smartphones have been two-handed devices for years—wide foldables make it official</a></strong><br />
+  摘要：Is one-handed use obsolete?</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/rocket-report-europe-reuse-plans-keep-flailing-can-we-fix-the-launch-crisis/">Rocket Report: Europe reuse plans keep flailing, Can we fix the launch crisis?</a></strong><br />
+  摘要："Could there be a spot that could do that without putting the population at risk?"</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/meta-muse-glimmer-1-5-local/">Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac</a></strong><br />
+  摘要：On Friday, Meta launched Muse Glimmer 1.5, a new dense 30B open-weight model that easily outperforms recent Chinese models in The post Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/jetbrains-ai-technical-debt/">Why JetBrains is betting on a future beyond the IDE</a></strong><br />
+  摘要：JetBrains VP of Strategy Anastasia Zemskova explains why scaling AI across engineering organizations requires more than coding agents, faster code generation and generous token budgets. The post Why JetBrains is betting on a future beyond the IDE appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/openai-gpt-live-video/">OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway</a></strong><br />
+  摘要：By the time you finish correcting an AI voice agent, it may have already written the wrong information to your The post OpenAI’s new voice agent can hear you say ‘stop’ and keep working anyway appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/choose-best-coding-llm/">How to choose the best coding LLM for your team</a></strong><br />
+  摘要：The tests passed. Would you merge the code? When METR asked four open source maintainers to review 296 AI-generated pull The post How to choose the best coding LLM for your team appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/chatgpt-intelligent-ui-compiler/">ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI</a></strong><br />
+  摘要：&#8220;Seeing is believing,&#8221; &#8220;a picture is worth a thousand words,&#8221; &#8220;actions speak louder than words,&#8221; and a million other sayings The post ChatGPT outgrew Markdown, and HTML was too slow. So OpenAI built a compiler for a more intelligent UI appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/tokens-trust-roi-ai/">Tokens, trust and ROI: Business lessons from 11 tech leaders on AI</a></strong><br />
+  摘要：Over the past month, The New Stack recorded podcast interviews at two conferences: AGNTCon + MCPCon in San Jose, California, The post Tokens, trust and ROI: Business lessons from 11 tech leaders on AI appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/google-gemini-helium-model/">Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens</a></strong><br />
+  摘要：Google on Friday launched Gemini Helium, a new mid-tier model built for coding agents and other high-volume work. For most The post Google’s Gemini Helium arrives 5 weeks after Hydrogen: same price, better benchmarks, fewer tokens appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/deepseek-v4-1-flash-1214-vs-claude-haiku-5-5/">DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost</a></strong><br />
+  摘要：When DeepSeek released DeepSeek-V4.1-Flash-1214 on December 14, it also stopped hosting its predecessor, DeepSeek-V4.1-Flash-1017. Because Flash is an open-weight model, The post DeepSeek-V4.1-Flash-1214 vs. Claude Haiku 5.5: One wins again at a third of the cost appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/aiven-ai-token-costs-open-weight-models/">How Aiven’s heaviest AI users cut their spending by 80%</a></strong><br />
+  摘要：You might be perfectly happy to pay for a frontier model to figure out why a test failed. How much The post How Aiven&#8217;s heaviest AI users cut their spending by 80% appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/perplexity-engineering-coding-agent/">Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark</a></strong><br />
+  摘要：Perplexity is the latest company to throw its hat in the AI coding agent ring with Thursday&#8217;s launch of Perplexity The post Perplexity&#8217;s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-cost-observability-cfo/">Cost observability is the missing link between your AI pipeline and your CFO</a></strong><br />
+  摘要：Fifty-six percent of CEOs say AI still hasn’t moved the needle on revenue or cost, according to PwC’s 29th Global The post Cost observability is the missing link between your AI pipeline and your CFO appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/gpt-6-3-astra-vs-claude-fable-5-2/">GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost</a></strong><br />
+  摘要：Last month, I tested OpenAI’s GPT-6.2 Astra against Anthropic’s Claude Fable 5.2. Fable 5.2 won by two points, but those The post GPT-6.3 Astra vs. Claude Fable 5.2: One wins the rematch at one-tenth the cost appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115151/">Nocera: BlueZ news 2026</a></strong><br />
+  摘要：Bastien Nocera has written a blog post about some of the things he's been working on for the BlueZ Linux Bluetooth stack, as well as what's next. He notes the trouble the project has had with the old .org domain for the BlueZ project, working to move to the Meson build system , documentation improvements, and looking to integrate Rust code. He also hopes to expand the " inner maintainer circle " of the project: If your company is a member of the Bluetooth SIG and you have a vested interest in bluez, make yourself known on the BlueZ Slack . We're also looking to start a separate meeting and discussion channel on that same Slack space for core contributors from the community regardless of company affiliation or employment status. The second one would be to try and modernise our development p…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113183/">[$] Git prepares for its 3.0 release</a></strong><br />
+  摘要：Junio C. Hamano announced the second release candidate for Git v2.98.0 on December&#160;15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0 , which has been planned for some time. That plan includes making SHA-256 hashes the default, a change that the ecosystem may not be ready for.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115134/">Linux Mint 27 released</a></strong><br />
+  摘要：Linux Mint 27 ("Adrien") has been released. This is a long-term-support release that will be updated through 2031. Notable changes include a new calendar application called " Clockenstein ", a number of new tools for system administration, resurrection of hibernation mode, the Cinnamon&#160;6.8 desktop, and more. See the " New features " article for more on this release.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115133/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), Debian (dropbear, libtomcrypt, php8.2, and php8.4), Fedora (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, python3.15, rust-serde_json, shadow-utils, sudo, and valkey), Slackware (php), SUSE (acl, attr, aliyun-cli, alloy, amazon-ecs-init, apache-commons-codec, apache2, AppStream, bcel, bind, binutils, busybox, c-ares, ccache, cifs-utils, clamav, container-suseconnect, containerd, cosign, curl, cyrus-sasl, dhcp, diffutils, dnsdist, dnsmasq, dpdk, efivar, emacs, expat, fetchmail, ffmpeg-7, firefox, flatpak, fltk, …</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115151/">Nocera: BlueZ news 2026</a></strong><br />
+  摘要：Bastien Nocera has written a blog post about some of the things he's been working on for the BlueZ Linux Bluetooth stack, as well as what's next. He notes the trouble the project has had with the old .org domain for the BlueZ project, working to move to the Meson build system , documentation improvements, and looking to integrate Rust code. He also hopes to expand the " inner maintainer circle " of the project: If your company is a member of the Bluetooth SIG and you have a vested interest in bluez, make yourself known on the BlueZ Slack . We're also looking to start a separate meeting and discussion channel on that same Slack space for core contributors from the community regardless of company affiliation or employment status. The second one would be to try and modernise our development p…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113183/">[$] Git prepares for its 3.0 release</a></strong><br />
+  摘要：Junio C. Hamano announced the second release candidate for Git v2.98.0 on December&#160;15. The new version adds a number of new features, and includes a good amount of preparatory work for version 3.0 , which has been planned for some time. That plan includes making SHA-256 hashes the default, a change that the ecosystem may not be ready for.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115134/">Linux Mint 27 released</a></strong><br />
+  摘要：Linux Mint 27 ("Adrien") has been released. This is a long-term-support release that will be updated through 2031. Notable changes include a new calendar application called " Clockenstein ", a number of new tools for system administration, resurrection of hibernation mode, the Cinnamon&#160;6.8 desktop, and more. See the " New features " article for more on this release.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115133/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (cockpit-appstream, freerdp, grafana, kernel, mariadb-devel:10.3, nodejs22, nodejs24, nodejs:22, perl-libwww-perl:6.34, postgresql-odbc, redis:6, and redis:7), Debian (dropbear, libtomcrypt, php8.2, and php8.4), Fedora (certbot, expat, perl-Error, php, php-getid3, proftpd, python-jwcrypto, python-multipart, python-urllib3, python-zstandard, python3.15, rust-serde_json, shadow-utils, sudo, and valkey), Slackware (php), SUSE (acl, attr, aliyun-cli, alloy, amazon-ecs-init, apache-commons-codec, apache2, AppStream, bcel, bind, binutils, busybox, c-ares, ccache, cifs-utils, clamav, container-suseconnect, containerd, cosign, curl, cyrus-sasl, dhcp, diffutils, dnsdist, dnsmasq, dpdk, efivar, emacs, expat, fetchmail, ffmpeg-7, firefox, flatpak, fltk, …</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li><strong><a href="https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/">Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files</a></strong><br />
+  摘要：With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown . However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, mus…</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li><strong><a href="https://www.cncf.io/blog/2026/12/18/istio-pqc-update/">Istio PQC Update</a></strong><br />
+  摘要：Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/why-network-automation-critical-mitigating-service-downtime">Why network automation is critical for mitigating service downtime</a></strong><br />
+  摘要：Traditional, standalone network devices lack centralized visibility and control: A single physical change or misconfiguration in a remote location can inadvertently reroute traffic and congest critical links. Even with software that measures traffic and models network topologies from the physical level to the application layer, predicting convergence is difficult.This inherent risk can create a culture of fear: By not making crucial operational changes, organizations take on security risks by leaving devices unpatched and dependent on unsupported technologies. What’s more, relying entirely o</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/q4-recap-why-network-automation-strategic-priority-modern-infrastructure">Q4 recap: Why network automation is a strategic priority for modern infrastructure</a></strong><br />
+  摘要：As 2026 draws to a close, network operations (NetOps) teams face mounting pressure to navigate increasingly complex and distributed environments. Driven by advancements in AI, hybrid cloud adoption, and shifting security needs, modern enterprise networks require more than piecemeal automation tools. Organizations must adopt consistent, scalable frameworks that unify infrastructure management while safeguarding visibility, control, and resilience.Throughout the 4th quarter, the network automation ecosystem emphasized the vital connection between reliable infrastructure data, security governance</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/energy-company-takes-control-it-operations-ansible-automation-platform">Energy company takes control of IT operations with Red Hat Ansible Automation Platform</a></strong><br />
+  摘要：Managing isolated team structures and ad hoc tools can slow down productivity, limit autonomy, and impact service reliability. That’s the challenge that engineering teams at Électricité de France (EDF), a French electric utility company, recently faced. EDF’s experiences show that organizations can take a strategic approach to IT automation with Red Hat Ansible Automation Platform in order to regain full control over IT infrastructure, enhance security response speeds, and accelerate time to market.Overcoming fragmented tooling and third-party dependenciesIn 2020, EDF chose to address th</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/red-hat-openshift-year-review-how-customers-modernized-strengthened-and-scaled-ai">2026 year in review: How customers modernized, strengthened, and scaled AI</a></strong><br />
+  摘要：In 2026, enterprise IT teams stopped treating virtualization, security, and AI as separate modernization projects. They needed one operational foundation that could help them move beyond aging infrastructure, strengthen governance, and bring AI into production without adding unnecessary complexity.This year, Red Hat OpenShift earned the TrustRadius 2026 Buyer’s Choice, Top Rated, and Tech Cares badges. TrustRadius awards are earned solely through verified, unbiased customer feedback. These badges recognize enterprise solutions with consistently strong customer satisfaction and market relevan</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
