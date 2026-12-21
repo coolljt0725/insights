@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-21</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-21</h1>
+      <span class="meta">2026-12-21 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-21</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.youtube.com/watch?v=8v0lqe8j58Y">The Invisible Prison</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://utcc.utoronto.ca/~cks/space/blog/sysadmin/StableVersionsLikelyNoMore">We're probably looking at the end of running "stable versions"</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://words.filippo.io/yubikey-agent-pqc/">yubikey-agent, Now with Post-Quantum SSH Keys</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.youtube.com/watch?v=vgLJN18-FWI">How I made a custom game engine and released my first indie game</a></strong><br />
+  摘要：I recently released my game Satelital and one of the goals I had while making it was to learn as much as possible about game development. Now that the game is out I want to share as much as possible about the journey, so I decided to start a new YouTube channel where I plan to regularly upload content about my process. I will start explaining the experience of releasing a game made with a custom engine, but I want to explore more topics such as music, art and game design too. Comments</p>
+</li>
+<li>
+<p><strong><a href="https://linkdd.github.io/blog/posts/2026-12-20-we-have-protobuf-at-home/">We have protobuf at home</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug">A 17 year old macOS bug</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling">Oxygen Labs Project Experimenting With New KDE Styling Concepts</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.patreon.com/mattgodbolt/posts/postmortem-on-12-178783593">Postmortem on Compiler Explorer hacks 2026-12-17 through 2026-12-19</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/">The idea was so cool, I just had to try it</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://layle.me/posts/contentbomb/">Pwning the Wii: Contentbomb</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/">Ruby 4.1 Is the Most Memory Efficient Version of Ruby</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu">GNU Linux-Libre 7.4 Released, "Free the Firmware" Call to Reverse Engineer Blobs</a></strong><br />
+  摘要：GNU Linux-Libre 7.4 Released, "Free the Firmware" Call to Reverse Engineer Blobs</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/nakasyou/skydive-niri-and-not-niri">Show HN: Making OpenAI's Skydive Work on Linux</a></strong><br />
+  摘要：Show HN: Making OpenAI's Skydive Work on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/sidchintamaneni/surface-2-arch-linux">Arch Linux on the 2013 Microsoft Surface 2 (Kernel: Mainline 7.4)</a></strong><br />
+  摘要：Arch Linux on the 2013 Microsoft Surface 2 (Kernel: Mainline 7.4)</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/omacom/omarchy-pkgs/pull/3371">A programmer is furious Omarchy Linux has packaged his GPL-licensed software</a></strong><br />
+  摘要：A programmer is furious Omarchy Linux has packaged his GPL-licensed software</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/daniel64/lspf">Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager</a></strong><br />
+  摘要：Daniel64/lspf: Linux version of the IBM mainframe z/OS ISPF Dialogue Manager</p>
+</li>
+<li>
+<p><strong><a href="https://fursoy.com/">Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA</a></strong><br />
+  摘要：Show HN: Fursoy – 64-Bit OoO RISC-V CPU Booting Alpine Linux on AWS F2 FPGA</p>
+</li>
+<li>
+<p><strong><a href="https://lambdaland.org/posts/2026-12-18-year-of-linux-desktop/">My Year of the Linux Desktop</a></strong><br />
+  摘要：My Year of the Linux Desktop</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu">GNU Linux-Libre 7.4 Released, "Free The Firmware" Call To Reverse Engineer More Firmware</a></strong><br />
+  摘要：Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they have also announced a "Free The Firmware" initiative to call for more firmware reverse-engineering...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.4-Released">Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default &amp; New Hardware</a></strong><br />
+  摘要：As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/CXL-3.0-Back-Invalidate-Linux">CXL 3.0's Back-Invalidate "BI" &amp; HDM-DB Features Ready For Linux 7.5</a></strong><br />
+  摘要：The Compute Express Link (CXL) subsystem updates have been submitted ahead of the Linux 7.5 merge window with the most notable addition being CXL 3.0 Back-Invalidate support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-KSMBD">KSMBD Brings Some Very Nice Performance Improvements For Linux 7.5</a></strong><br />
+  摘要：For those making use of Linux's KSMBD as the in-kernel SMB/CIFS server implementation, in the new year with Linux 7.5 are some rather nice performance optimizations...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Oxygen-Labs-Styling">Oxygen Labs Project Experimenting With New KDE Styling Concepts</a></strong><br />
+  摘要：Oxygen Labs is a new umbrella project hosted by KDE for experimental Oxygen-related desktop work. Some of their latest design mockups for Oxygen Labs have been shown, which introduce a lot of transparency and immediately gave off Windows 7 and Windows Vista vibes...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-FUSE">FUSE Bringing Atomic Open To Linux 7.5</a></strong><br />
+  摘要：The FUSE changes have been submitted for Linux 7.5 in further improving user-space file-system implementations. The main feature highlight for this next kernel is atomic open support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Darling-Old-macOS-Games-Linux">Darling Gets More Of The Older macOS Games Running On Linux Plus MacPaint 1.0</a></strong><br />
+  摘要：Darling is the decade old open-source project for enabling unmodified macOS software to run on Linux. Over the years they have made some fair progress on macOS games/apps on Linux while recently they began leveraging AI in their efforts and that seems to have helped accelerate their efforts...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Final-drm-misc-next">Nouveau Sees Last Minute Improvements/Fixes For Linux 7.5</a></strong><br />
+  摘要：This week saw a final batch of drm-misc-next changes submitted to DRM-Next ahead of the Linux 7.5 merge window expected to kickoff tomorrow...</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115143/">The 7.4 kernel has been released</a></strong><br />
+  摘要：Linus has released the 7.4 kernel . " Ok, a pretty big final week to cap off a big release ". This release was a record breaker on many fronts; it brought in nearly 24,000 non-merge changesets from nearly 3,500 contributors, over 1,000 of whom were first-time contributors. Significant changes in this release include: a couple of new close_range() options , support for lazy preemption and proxy execution in sched-ext schedulers, the steal-time-based governor for virtual-machine scheduling, improved loop verification for BPF programs, the TCP ROCCET congestion-control algorithm, and a vast number of fixes. See the LWN merge-window summaries ( part&#160;1 , part&#160;2 ) and the KernelNewbies 7.4 page for details.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115194/">Stable kernel for Sunday with one fix</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 6.18.70 stable kernel update. This update reverts two commits that were found to cause problems with ping . Affected users should upgrade.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115143/">The 7.4 kernel has been released</a></strong><br />
+  摘要：Linus has released the 7.4 kernel . " Ok, a pretty big final week to cap off a big release ". This release was a record breaker on many fronts; it brought in nearly 24,000 non-merge changesets from nearly 3,500 contributors, over 1,000 of whom were first-time contributors. Significant changes in this release include: a couple of new close_range() options , support for lazy preemption and proxy execution in sched-ext schedulers, the steal-time-based governor for virtual-machine scheduling, improved loop verification for BPF programs, the TCP ROCCET congestion-control algorithm, and a vast number of fixes. See the LWN merge-window summaries ( part&#160;1 , part&#160;2 ) and the KernelNewbies 7.4 page for details.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115194/">Stable kernel for Sunday with one fix</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 6.18.70 stable kernel update. This update reverts two commits that were found to cause problems with ping . Affected users should upgrade.</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/ory-ai-agent-permissions/">Developers hand agents a human’s credentials. Then the logs say the human did it.</a></strong><br />
+  摘要：Nearly half of the technology and security executives surveyed for a new study commissioned by identity management company Ory said The post Developers hand agents a human&#8217;s credentials. Then the logs say the human did it. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/1password-agents-standing-access/">Your AI agent finished the job. Why does it still have access?</a></strong><br />
+  摘要：As the current chief product officer at 1Password and former longtime employee at Amazon and Amazon Web Services (AWS), Aashish The post Your AI agent finished the job. Why does it still have access? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/bun-javascript-aot-compiler/">Bun 1.5: the compiler behind Claude Code’s 40% memory cut opens to everyone</a></strong><br />
+  摘要：We knew it was likely coming, but Bun, the JavaScript runtime acquired by Anthropic last year, has shipped the compiler The post Bun 1.5: the compiler behind Claude Code&#8217;s 40% memory cut opens to everyone appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li><strong><a href="https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/">What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.</a></strong><br />
+  摘要：Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/14/what-carries-over-from-nginx-to-gateway-api-and-what-comes-next/">What carries over from NGINX to Gateway API, and what comes next</a></strong><br />
+  摘要：For many Kubernetes teams, NGINX has been the front door for years. Usually, it got there through an Ingress controller. Now Kubernetes teams are exploring transitioning from the Ingress API to Gateway API, per CNCF’s recommendation,...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/14/prompt-injection-evals-six-models-one-boundary-nothing-left-the-company/">Prompt injection evals: Six models, one boundary, nothing left the company</a></strong><br />
+  摘要：Six of twelve. Zero of twelve. Zero. Six small open-weights models from four makers read the same quarterly reports with the same instructions planted inside them. Two acted on the hidden instruction in half their attempts...</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/">Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers</a></strong><br />
+  摘要：Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it. Quota is not capacity Kueue admits a workload when its ClusterQueue has enough quota for it. Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/">Announcing the Workload Conformance Working Group</a></strong><br />
+  摘要：We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group . The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standard Certified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothing comparable exists for the workloads themselves, so cluster operators still check each application by hand before routine maintenance or a Kubernetes upgrade. The problems they find are familiar. A routine node drain is often how you discover that an application can't tolerate disruption. An upg…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/21/kubernetes-v1-37-pvc-last-used-time/">Kubernetes v1.37: Tracking When a PersistentVolumeClaim Was Last Used (Beta)</a></strong><br />
+  摘要：Kubernetes v1.37 promotes the PersistentVolumeClaimUnusedSinceTime feature gate to Beta (enabled by default). With this feature, the PersistentVolumeClaim (PVC) protection controller adds an Unused condition to each PVC, telling you whether any running pod currently references it — no custom tooling or cross-referencing required. For the API definition of PVC conditions, see the PersistentVolumeClaim API reference . Read on to learn how the Unused condition works and how to use it. Why track PVC usage? In large-scale Kubernetes clusters, it is common for users to create PVCs and then delete the associated pods without cleaning up the storage, because Kubernetes does not automatically delete PVCs when their pods are removed (to protect against accidental data loss). Over time, these orphane…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
