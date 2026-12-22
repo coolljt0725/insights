@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-22</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-22</h1>
+      <span class="meta">2026-12-22 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-22</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://ziglang.org/devlog/2026/?2026-12-21#2026-12-21">More Permissive Assignment Expression Grammar</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://alastair.is/apple-has-a-private-css-property-to-add-liquid-glass-effects-to-web-content/">Apple has a private CSS property to add Liquid Glass effects to web content</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.selfawaresoup.com/notes/2026/12/21/the-death-of-flash/">The Death of Flash</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xorvoid.com/lockfree_programming_a_mental_model.html">Lockfree Programming: A Mental Model (2023)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://openwrt.org/releases/25.12/notes-25.12.7">OpenWrt 25.12.7 - Service Release</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://it-notes.dragas.net/2026/12/21/the-netbsd-underneath/">The NetBSD Underneath Xen, NVMM and ZFS</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://theconsensus.dev/p/2026/12/13/databases-dont-simplify-where-filters.html?focus=1">How well does your favorite database simplify a WHERE filter?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://hpc.guix.info/blog/2026/12/guix-deployed-on-top-500-supercomputer-adastra/">Guix deployed on Top-500 supercomputer Adastra</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/ptiq4n/i_want_write_good_documentation_how_do_i">I want to write good documentation, how do I become a better technical writer?</a></strong><br />
+  摘要：As so many other developers, I am not good at writing documentation at all nor is it particularly good when I end up writing it. I'd like to improve however and I hope some of you know of any good tutorials, books, or courses for learning how to write better?</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/pp8kbt/what_are_you_doing_this_week">What are you doing this week?</a></strong><br />
+  摘要：What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.</p>
+</li>
+<li>
+<p><strong><a href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/">Working on Servo and improving the web platform for everyone</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.dnsimple.com/2026/12/hcp-terraform-to-opentofu-migration/">Migrating from HCP Terraform to OpenTofu: What We Learned</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/">Pattern Matching for C++29</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Attestation-Subsystem">Linux 7.5 Prepares Attestation Subsystem</a></strong><br />
+  摘要：The Linux Trusted Security Module (TSM) changes merged today for the Linux 7.5 kernel have laid out the initial Attestation Subsystem...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-KCSAN-Rust">Linux 7.5 KCSAN To Help Detect Data Races In The Rust Kernel Code</a></strong><br />
+  摘要：While safe Rust code is designed to completely prevent the possibility of data races at compile-time thanks to its design with borrowing rules, traits, and enforced sync primitives, in practice for Rust code within the Linux kernel it's not completely protected. But with Linux 7.5 it will be more safe than the status quo thanks to Kernel Concurrency Sanitizer "KCSAN" support for Rust...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Intel-Mesa-Xe35-FP8">Intel's Open-Source Mesa Graphics Driver Code Enables FP8 For Nova Lake P / Xe35</a></strong><br />
+  摘要：The latest open-source Intel Mesa graphics driver improvements to land in the mainline codebase prior to closing out 2026 is getting ready the FP8 support debuting with the Intel Xe35 graphics IP version, which is found initially for Nova Lake P and Crescent Island (Intel GPU D Series) hardware...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-No-Zen-6-VMScape">Linux 7.5 Merges Change To Confirm AMD Zen 6 CPUs Not Affected By VMScape</a></strong><br />
+  摘要：Linux 7.5 landed a patch today so VMScape security mitigations are no longer unnecessarily applied to new AMD Zen 6 Ryzen and EPYC processors...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Faster-Writes-Cheap-Flash">Linux Now 2~3x Faster For Writing To Cheap USB Flash Drives With FAT32</a></strong><br />
+  摘要：For those using cheap USB 3.0 flash drives with the common FAT32 file-system default, writing to them can be much faster when moving to the Linux 7.5 kernel thanks to a now-merged optimization...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Drops-OMFS">Linux 7.5 Gets Rid Of The Long Obsolete OMFS File-System</a></strong><br />
+  摘要：Linux 7.5 has gotten rid of the Optimized MPEG File-System "OMFS" as a file-system for consumer multimedia hardware from more than twenty years ago...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Git-2.98-Released">Git 2.98 Released In Closing In On Git 3.0</a></strong><br />
+  摘要：Succeeding the current Git 2.56 stable release today is now Git 2.98 in approaching the long-anticipated Git 3.0 release...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Faster-4K-Direct-Read">Faster 4K Direct I/O Reads With Linux 7.5</a></strong><br />
+  摘要：In addition to the 8~21% faster listing of big directories under Linux 7.5, another VFS change merged for this new kernel is providing faster 4K reads when using direct I/O...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/DisplayLink-Vino-UK-IPO-Opinion">UK IPO Opinions Sought In DisplayLink Patent Dispute With Open-Source Vino Driver</a></strong><br />
+  摘要：Debuting earlier this year was the open-source Vino driver as an AI-assisted, reverse-engineered driver for modern DisplayLink hardware. DisplayLink owner Synapyics then used legal threats to block this open-source driver on alleged patent infringement. That led the Vino driver developer to take a stand against the allegations by re-publishing the open-source driver code with the alleged infringing code removed while also threatening to seek opinions from the UK Intellectual Property Office (IPO) on the validity of those patents. That has now taken place...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/nvdriver-benchmarks">Benchmarking The AI+Rust Created NVDRIVER Against Nouveau vs. NVIDIA R620 Linux GPU Drivers</a></strong><br />
+  摘要：Appearing last month was NVDRIVER as an AI generated, reverse-engineered open-source driver for NVIDIA GPUs on Linux. While there is already the upstream Nouveau open-source kernel driver reverse engineered for about the past two decades, the in-development Nova open-source upstream kernel driver being worked on by NVIDIA, and then NVIDIA's open-source out-of-tree driver the past few years, NVDRIVER aims to be yet-another-NVIDIA Linux kernel driver. It's been brought up largely via AI while in this article is an independent look at how NVDRIVER is working in relation to the Nouveau upstream driver stack and the official NVIDIA R620 Linux driver.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Create-Open-Directory">Linux 7.5 Introducing The Ability To Create + Open Directory In One Go</a></strong><br />
+  摘要：While the Linux kernel has supported the notion of creating a file and returning its file descriptor, for directories on Linux until now it has relied on first creating a directory and then opening it. But with Linux 7.5 is now the ability to create and open a directory in one-go...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-FastFlowLM-1.0.17">AMD's Open-Source FastFlowLM 1.0.17 Now Fully MIT Licensed Throughout</a></strong><br />
+  摘要：AMD's FastFlowLM software that is part of ROCm since earlier this year for running LLMs on Ryzen AI NPUs is now fully MIT-licensed throughout the entire codebase...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Listing-Big-Directory">Linux 7.5 Makes It 8~21% Faster Listing Big Directories</a></strong><br />
+  摘要：Among the early pull requests that Linus Torvalds has already begun merging for the Linux 7.5 kernel are the many Virtual File-System (VFS) updates. This cycle the readdir changes for Linux 7.5 are particularly notable as it can make listing files in a directory much faster -- as much as 21% faster for directories with lots of files...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Darktable-5.8-Released">Darktable 5.8 Released With Wayland Wide Gamut &amp; HDR Support, MCP Server</a></strong><br />
+  摘要：Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Landlock-18x">Linux 7.5 Merges Optimization Yielding 18x Time Reduction For Landlock Operation</a></strong><br />
+  摘要：In addition to directory listings being 8~21% faster with already-merged VFS code for Linux 7.5, another one of the Virtual File-System pulls brought another heavy hitting optimization for those making use of the Landlock Linux Security Module (LSM)...</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/">CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3</a></strong><br />
+  摘要：The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/">Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes</a></strong><br />
+  摘要：Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/">Fluid-Sinapis: Intelligent cloud native cache management</a></strong><br />
+  摘要：Fluid is a cloud-native, distributed elastic cache acceleration framework. It caches data from remote storage into the local Kubernetes cluster and provides unified orchestration and management of cache resources, improving applications&#8217; data access performance. As Fluid...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/15/whats-on-the-agenda-in-barcelona-the-kubecon-cloudnativecon-europe-2027-schedule-is-live/">What’s on the agenda in Barcelona? The KubeCon + CloudNativeCon Europe 2027 schedule is live</a></strong><br />
+  摘要：What happens when AI agents become another workload that platform teams need to manage? How do we balance the growing demand for compute with the realities of infrastructure costs? And how do we maintain trust and...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/15/the-platform-must-account-for-what-its-agents-do/">The platform must account for what its agents do</a></strong><br />
+  摘要：Implementing the Safe Operating Model with cloud native technologies In our previous article, The boundary problem in agentic AI is a platform problem, we established that bounded autonomy is a property of the platform an agent...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/">EFF's new browser extension strips Google and Bing down to Just the Links</a></strong><br />
+  摘要：A clever workaround strips AI summaries while preserving useful search tools.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/vibe-coders-take-on-stravas-80-year-in-sport-paywall/">Vibe coders take on Strava's $80 "Year in Sport" paywall</a></strong><br />
+  摘要：Developers are turning free data export into shareable cards.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/avengers-doomsday-doesnt-deserve-the-hate-its-also-not-really-a-great-movie/">Avengers: Doomsday doesn't deserve the hate—it's also not really a great movie</a></strong><br />
+  摘要：There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/when-ai-can-outthink-us-what-still-makes-humans-special/">When AI can outthink us, what still makes humans special?</a></strong><br />
+  摘要：A Catholic philosopher offers an alternative to Silicon Valley's moral vision.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/robots-build-solar-farms-as-us-solar-power-growth-faces-labor-shortage/">Robots build solar farms as US solar power growth faces labor shortage</a></strong><br />
+  摘要：One robot can install 600 solar panels per day in tandem with a human coworker.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/private-companies-will-land-astronauts-on-the-moon-but-whos-calling-the-shots/">Private companies will land astronauts on the Moon. But who's calling the shots?</a></strong><br />
+  摘要：Agency chief highlights the need for NASA to maintain "command and control" of lunar operations.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/insiders-say-trump-rushed-deals-taking-us-stakes-in-untested-tech-firms/">Democrats want to expose terms of shady Trump deals buying stakes in tech firms</a></strong><br />
+  摘要：No “wasn’t really an option”: Report shows Trump sought US stakes in 40+ firms.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/we-may-have-spotted-a-cluster-of-the-universes-first-stars/">We may have spotted a cluster of the Universe's first stars</a></strong><br />
+  摘要：The earliest stars were built with little beyond hydrogen and helium.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/divisive-styling-divine-dynamics-the-mercedes-amg-gt-55-4-door-coupe/">Divisive styling, divine dynamics: The Mercedes-AMG GT 55 4-Door Coupe</a></strong><br />
+  摘要：600 kW fast-charging, axial flux motors, active aero, and F1 battery tech.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/this-off-road-aston-martin-is-fernando-alonsos-new-race-car/">This off-road Aston Martin is Fernando Alonso’s new race car</a></strong><br />
+  摘要：A grueling race of almost 5,000 miles is just the thing to forget F1 misery.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/new-heart-disease-guidelines-change-how-doctors-calculate-risk-and-how-you-can-lower-it/">New heart disease guidelines change how doctors calculate risk—and how you can lower it</a></strong><br />
+  摘要：New guidelines place greater emphasis on preventing cardiovascular disease throughout life.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/">“The answer is no”: What comes next after Americans voted against data centers?</a></strong><br />
+  摘要：Big AI questions loom for 2027 after Americans beat back data centers.</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/gpt62-cyber-binary-scanning/">OpenAI’s GPT-6.2 Cyber can now patch software without access to source code</a></strong><br />
+  摘要：&#8220;Scan what you ship&#8221; is OpenAI&#8217;s advice to software companies following the release of GPT-6.2 Cyber on Monday. The company&#8217;s The post OpenAI’s GPT-6.2 Cyber can now patch software without access to source code appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/kubernetes-cluster-maintenance-nutanix/">Deploying durable Kubernetes in the AI era</a></strong><br />
+  摘要：You&#8217;ve installed Kubernetes. Now comes everything else. On The New Stack&#8217;s podcast, we sat down with Nutanix&#8217;s Paul Zerdilas Herrera The post Deploying durable Kubernetes in the AI era appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/qwen4-hugging-face-malware/">Malicious Qwen4 model on Hugging Face targets coding agents</a></strong><br />
+  摘要：JFrog reseachers found hidden prompt injection attacks in a repackaged Qwen4 model on Hugging Face. What you need to know. The post Malicious Qwen4 model on Hugging Face targets coding agents appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/anthropic-opus-sonnet-5-6/">Anthropic’s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind</a></strong><br />
+  摘要：Anthropic launched Claude Opus 5.6 and Sonnet 5.6 on Monday, the latest versions of its mainstream models. The company describes The post Anthropic&#8217;s new Claude Opus 5.6 beats Fable 5.2, with Sonnet 5.6 close behind appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-3d-builds-cad/">Anthropic’s Claude can now design 3D objects and simulate how they work</a></strong><br />
+  摘要：Anthropic on Monday introduced Claude 3D Builds, a new type of artifact that lets users work with CAD models directly The post Anthropic&#8217;s Claude can now design 3D objects and simulate how they work appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/context-propagation-silent-failures/">Your traces look fine. Your context propagation is broken.</a></strong><br />
+  摘要：Every request that crosses a service boundary must carry its context: the trace ID that ties its spans together and The post Your traces look fine. Your context propagation is broken. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/mcp-server-security-checks/">Every major cloud now has an MCP server, and each one logs agent actions differently</a></strong><br />
+  摘要：A six-month review of a read-only MCP server shows why security teams scrutinize an AI agent’s identity, reach, approvals and audit trail. The post Every major cloud now has an MCP server, and each one logs agent actions differently appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/jetbrains-agentic-sdlc-announcement/">JetBrains says the IDE is “going away.” Here’s what it’s building instead.</a></strong><br />
+  摘要：JetBrains says that the IDE “as most people think of it, is going away.” Here's what it's building to keep up. The post JetBrains says the IDE is “going away.” Here’s what it’s building instead. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/beyond-scanning-ai-vulnerabilities/">Scanning more won’t save security teams from the AI vulnerability surge</a></strong><br />
+  摘要：Today the sheer number of vulnerabilities is exploding. Software is being developed and deployed much faster. An enormous share of The post Scanning more won&#8217;t save security teams from the AI vulnerability surge appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/python-sensor-data-influxdb/">Store and query sensor data in Python without running a database</a></strong><br />
+  摘要：Reading a sensor from Python takes a few lines of code, but figuring out where to keep the readings is The post Store and query sensor data in Python without running a database appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/agentic-analytics-business-ontology/">AI agents can write the query. They still don’t know what “revenue” means.</a></strong><br />
+  摘要：Ask an analytics agent for last quarter&#8217;s net revenue in EMEA, and watch what happens before it answers. It finds The post AI agents can write the query. They still don&#8217;t know what &#8220;revenue&#8221; means. appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115634/">OpenWrt 25.12.7 fixes critical vulnerability</a></strong><br />
+  摘要：Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a number of security problems, including a flaw in the uHTTPd web server that would allow anyone who can reach the web interface to run commands as root without authentication. OpenWrt's default firewall settings block access to uHTTPd from the WAN, but any attacker with access to the LAN or another network allowed to reach the web interface could run commands as root. There are also fixes for vulnerabilities in several other components; see the release notes for a full list. Updating is strongly recommended.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115628/">Git 2.98.0 released</a></strong><br />
+  摘要：Git maintainer Junio Hamano has announced Git&#160;2.98.0, which includes contributions from 161 people&mdash;83 of whom are first-time contributors. A few of the notable changes include the addition of a squash subcommand for git&#160;history , a new Git tutorial written by Julia Evans , more consistent command-line interfaces, and more. See the announcement for full details. Astute readers may have noticed the version bump from Git&#160;2.56.x to 2.98.0; the project is preparing for the long-awaited&#160;3.0 release in 2027.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114209/">[$] Some 7.4 kernel development statistics</a></strong><br />
+  摘要：The 7.4 kernel was released on December 20, as expected. This was by far the busiest development cycle in the kernel project's long history; by the time it concluded, 23,816 non-merge changesets has been pulled into the mainline, adding a net 755,000 lines of code to the kernel. That is a rate of nearly 16&#160;patches per hour for every hour of this 63-day development cycle. The time has come to look at where that work came from, with a side trip into the recently concluded 5.15 and 5.10 stable kernels.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115620/">Darktable 5.8.0 released</a></strong><br />
+  摘要：Version 5.8.0 of the Darktable digital light table and darkroom has been released. Notable changes in this release include a analog-film simulation tone mapper to give photos the look of real film, a long list of user-experience improvements, as well as support for Wayland's color-management protocol . See the release notes for a full list of changes.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115619/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (php, php:7.4, and php:8.3), Debian (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress), Fedora (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, nodejs-cssnano, nodejs-cssnano-preset-advanced, perl-CPAN-Meta-YAML, perl-File-Path, perl-YAML-Tiny, pie, postgresql-odbc, python-urllib3, python-zstandard, python3.14, rclone, shadow-utils, staticcheck, and valgrind), Mageia (cups, libass, nginx, packages, perl-Email-Address-XS, php8.5, php8…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115634/">OpenWrt 25.12.7 fixes critical vulnerability</a></strong><br />
+  摘要：Version 25.12.7 of the OpenWrt router distribution has been released. This release addresses a number of security problems, including a flaw in the uHTTPd web server that would allow anyone who can reach the web interface to run commands as root without authentication. OpenWrt's default firewall settings block access to uHTTPd from the WAN, but any attacker with access to the LAN or another network allowed to reach the web interface could run commands as root. There are also fixes for vulnerabilities in several other components; see the release notes for a full list. Updating is strongly recommended.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115628/">Git 2.98.0 released</a></strong><br />
+  摘要：Git maintainer Junio Hamano has announced Git&#160;2.98.0, which includes contributions from 161 people&mdash;83 of whom are first-time contributors. A few of the notable changes include the addition of a squash subcommand for git&#160;history , a new Git tutorial written by Julia Evans , more consistent command-line interfaces, and more. See the announcement for full details. Astute readers may have noticed the version bump from Git&#160;2.56.x to 2.98.0; the project is preparing for the long-awaited&#160;3.0 release in 2027.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114209/">[$] Some 7.4 kernel development statistics</a></strong><br />
+  摘要：The 7.4 kernel was released on December 20, as expected. This was by far the busiest development cycle in the kernel project's long history; by the time it concluded, 23,816 non-merge changesets has been pulled into the mainline, adding a net 755,000 lines of code to the kernel. That is a rate of nearly 16&#160;patches per hour for every hour of this 63-day development cycle. The time has come to look at where that work came from, with a side trip into the recently concluded 5.15 and 5.10 stable kernels.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115620/">Darktable 5.8.0 released</a></strong><br />
+  摘要：Version 5.8.0 of the Darktable digital light table and darkroom has been released. Notable changes in this release include a analog-film simulation tone mapper to give photos the look of real film, a long list of user-experience improvements, as well as support for Wayland's color-management protocol . See the release notes for a full list of changes.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115619/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (php, php:7.4, and php:8.3), Debian (bubblewrap, chromium, davical, expat, fastnetmon, flatpak, ruby-graphql, symfony, and wordpress), Fedora (antiword, chromium, composer, dropbear, goaccess, golang, gosec, grub2, httpd, id3lib, kernel, knot, libcdio, mingw-djvulibre, moby-engine, NetworkManager, nextcloud, nginx, nginx-mod-brotli, nginx-mod-fancyindex, nginx-mod-headers-more, nginx-mod-js-challenge, nginx-mod-modsecurity, nginx-mod-naxsi, nginx-mod-vts, nodejs-cssnano, nodejs-cssnano-preset-advanced, perl-CPAN-Meta-YAML, perl-File-Path, perl-YAML-Tiny, pie, postgresql-odbc, python-urllib3, python-zstandard, python3.14, rclone, shadow-utils, staticcheck, and valgrind), Mageia (cups, libass, nginx, packages, perl-Email-Address-XS, php8.5, php8…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/pavel-krivanek/Midas-512">Midas/512 – A self-hosting Linux desktop with a 176-byte binary seed</a></strong><br />
+  摘要：Midas/512 – A self-hosting Linux desktop with a 176-byte binary seed</p>
+</li>
+<li>
+<p><strong><a href="https://www.linuxmint.com/rel_adrien_whatsnew.php">New features in Linux Mint 27</a></strong><br />
+  摘要：New features in Linux Mint 27</p>
+</li>
+<li>
+<p><strong><a href="https://sortix.org/os-test/">OS-test: test suites for POSIX operating systems, to compare differences and to</a></strong><br />
+  摘要：OS-test: test suites for POSIX operating systems, to compare differences and to</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=50991552">Olivares AI, a Linux server for all your AI</a></strong><br />
+  摘要：I built Olivares AI, a single Go binary with an embedded web console that runs unmodified official AI coding tools (Claude Code, Codex, Antigravity, OpenCode, Grok Build, Cursor CLI, ACP Registry agents) and local models (Ollama, vLLM, llama.cpp) on one Linux server you own, accessed from any browser on port 8443. I&#x27;m Fran, a Linux sysadmin from Spain. Keeping coding CLIs scattered across laptops, with API keys in <code>.env</code> files and sessions dying when a lid closed, felt backwards, so I built a server that runs them like a normal LAN service. If you just want a quick UI on your laptop, <code>npx</code> wrappers like CloudCLI, Clay or Happy are faster to start. Three things you can check: - Provider API keys stay encrypted on the server. Each session gets a random placeholder token, and a host prox…</p>
+</li>
+<li>
+<p><strong><a href="https://rfd.medea.systems/rfd/5">Medea RFD 5: Soft-Forking Talos Linux</a></strong><br />
+  摘要：Medea RFD 5: Soft-Forking Talos Linux</p>
+</li>
+<li>
+<p><strong><a href="https://lists.gnu.org/archive/html/info-gnu/2026-12/msg00006.html">GNU launches "Free the Firmware" alongside Linux-libre 7.4</a></strong><br />
+  摘要：GNU launches "Free the Firmware" alongside Linux-libre 7.4</p>
+</li>
+<li>
+<p><strong><a href="https://ankitgupta.dev/blog/nvme-write-zeroes-linux-fix">I Was Benchmarking NVMe/TCP on AWS and Found a 5-Year-Old Linux Kernel Bug</a></strong><br />
+  摘要：I Was Benchmarking NVMe/TCP on AWS and Found a 5-Year-Old Linux Kernel Bug</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/">Kubernetes v1.38: kubectl user preferences (kuberc) are now stable</a></strong><br />
+  摘要：Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true. Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/">Joint Statement on sorona.xyz and Vulnerability Disclosures</a></strong><br />
+  摘要：What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne . The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects. The Problem The fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whateve…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/09/22/sig-apps-spotlight/">Spotlight on SIG Apps</a></strong><br />
+  摘要：As Kubernetes adoption has grown, the conversation has shifted beyond running containers to managing increasingly complex application lifecycles. Modern platforms support stateless web services, stateful databases, batch processing, AI workloads, and platform services. At the same time, they must remain reliable during upgrades, scaling events, and infrastructure failures. Every Kubernetes user relies on SIG Apps, whether they realize it or not. Deployments, StatefulSets, DaemonSets, Jobs, and CronJobs form the foundation of how applications are deployed, updated, scaled, and operated across the Kubernetes ecosystem. SIG Apps is focused on improving workload resilience, refining application lifecycle management, and addressing the operational challenges that emerge when applications encoun…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
