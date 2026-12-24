@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-24</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-24</h1>
+      <span class="meta">2026-12-24 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-24</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat">Friday Five — December 25, 2026 | Red Hat</a></strong><br />
+  摘要：CNBC - Matt Hicks, Red Hat CEO, provides open source security updateRed Hat CEO Matt Hicks tells CNBC how Lightwell, a joint Red Hat and IBM initiative, uses AI to address open source vulnerabilities. He says the effort has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. Learn more DevOps.com - Red Hat and IBM remediate more than 1,000 Java vulnerabilities through LightwellRed Hat and IBM report that Lightwell has identified and remediated more than 1,000 previously unknown Java novel vulnerabilities. Mike McGrath, Vice President of Softwar</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat">Friday Five — December 18, 2026 | Red Hat</a></strong><br />
+  摘要：Red Hat Launches No-Cost Post-Quantum Cryptography Readiness Review, Helping Organizations Assess Emerging Quantum ThreatsRed Hat launched a no-cost Post-Quantum Cryptography Readiness Review through Red Hat Consulting. The global engagement helps organizations inventory cryptographic dependencies, assess readiness across their Red Hat infrastructure, and develop a prioritized migration and upgrade plan for adopting post-quantum cryptography. Learn more Beyond the Quantum Warning: Post-Quantum Readiness with Red HatThis on-demand webinar outlines practical steps for post-quantum readiness: i</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/bring-your-own-model-ibm-bob-red-hat-openshift-ai">Bring your own model to IBM Bob with Red Hat OpenShift AI</a></strong><br />
+  摘要：IBM Bob is an AI-first integrated development environment (IDE) and pair developer that augments your existing workflows and helps you work confidently with real code bases. With IBM Bob self-hosted, you can run IBM Bob as a self-managed deployment on Red Hat OpenShift, backed by a self-hosted model served through Red Hat OpenShift AI and Red Hat AI Inference (both part of the Red Hat AI portfolio).This blog post links you to an end-to-end guide showing exactly how to do this. You’ll also learn the benefits of self-hosting IBM Bob, how OpenShift AI makes it possible, and what the architectur</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/security-starts-cve-why-lightwells-validated-packages-matter">Security starts before the CVE: Why Lightwell’s validated packages matter</a></strong><br />
+  摘要：Imagine a Tuesday morning. Your vulnerability scanner is green. A member of your security team asks a broader question: For this exact library file in production, where did it come from, and how was it built?Many teams can point to the version they requested, but not to consistent evidence of how that binary was produced. The reason comes down to how open source code actually enters enterprise builds. This post looks at that gap and at how Lightwell helps close it with its validated open source packages.How open source code actually enters your buildsFor a developer, adding open source code is</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114481/">[$] LWN.net Weekly Edition for December 24, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113188/">[$] LWN's 2026 retrospective</a></strong><br />
+  摘要：It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to the predictions we made at the beginning of the year and laugh at just how bad they were. It has been an interesting year in general, with a number of significant developments to look back on.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115141/">[$] 25 years of iterables and iterators in Python</a></strong><br />
+  摘要：In Python, for loops, list comprehensions, tuple unpacking, and iterable unpacking with * all rely on the iterator protocol. And yet, introductory Python courses rarely teach it. This is a testament to the iterator protocol's success: for the most part, Python users can happily use for loops without needing to understand the iterators that power them. The protocol shipped with Python 2.2 in December 2001, and its design helps explain the prevalence of looping helpers, such as enumerate() and reversed() , in Python. The iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116171/">Larson: How does your timezone affect CVE dwell times?</a></strong><br />
+  摘要：Seth Larson, security developer-in-residence for the Python Software Foundation, has written an interesting blog post looking at the "dwell times" for vulnerabilities&mdash;the time between the publication of a CVE and the start of the next work period in a time zone. Don't publish vulnerabilities on Friday or Saturday , they represent the highest discrepancy between timezones. Especially not Friday: some regions will get time to work before the weekend, and other timezones will have already started their weekend. Do publish vulnerabilities on Monday, Tuesday, Wednesday, and Thursday . " Patch Tuesday " is optimal for a reason, these days have lower discrepancies between timezones. It may or may not be possible to follow Larson's advice for any given vulnerability, but it may be helpful to…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116170/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), Debian (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), Fedora (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo,…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115828/">Two stable kernels to spread holiday cheer</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 7.3.11 and 6.18.71 stable kernels. Each contains a number of important fixes throughout the tree. Users are encouraged to upgrade.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114481/">[$] LWN.net Weekly Edition for December 24, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113188/">[$] LWN's 2026 retrospective</a></strong><br />
+  摘要：It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to the predictions we made at the beginning of the year and laugh at just how bad they were. It has been an interesting year in general, with a number of significant developments to look back on.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115141/">[$] 25 years of iterables and iterators in Python</a></strong><br />
+  摘要：In Python, for loops, list comprehensions, tuple unpacking, and iterable unpacking with * all rely on the iterator protocol. And yet, introductory Python courses rarely teach it. This is a testament to the iterator protocol's success: for the most part, Python users can happily use for loops without needing to understand the iterators that power them. The protocol shipped with Python 2.2 in December 2001, and its design helps explain the prevalence of looping helpers, such as enumerate() and reversed() , in Python. The iterator protocol's design also involved tradeoffs, some of which still surprise Python programmers today.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116171/">Larson: How does your timezone affect CVE dwell times?</a></strong><br />
+  摘要：Seth Larson, security developer-in-residence for the Python Software Foundation, has written an interesting blog post looking at the "dwell times" for vulnerabilities&mdash;the time between the publication of a CVE and the start of the next work period in a time zone. Don't publish vulnerabilities on Friday or Saturday , they represent the highest discrepancy between timezones. Especially not Friday: some regions will get time to work before the weekend, and other timezones will have already started their weekend. Do publish vulnerabilities on Monday, Tuesday, Wednesday, and Thursday . " Patch Tuesday " is optimal for a reason, these days have lower discrepancies between timezones. It may or may not be possible to follow Larson's advice for any given vulnerability, but it may be helpful to…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116170/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (buildah, criu, fontforge, glibc, grub2, httpd, kernel, kernel-rt, libtalloc, libxml2, nodejs:24, nodejs:26, nss, samba, shadow-utils, sqlite, and sssd), Debian (crash, djangorestframework, lemonldap-ng, linux-6.12, network-manager-sstp, and python-eventlet), Fedora (0install, alt-ergo, apron, brltty, coccinelle, dotnet10.0, dotnet11.0, firefox, flocq, frama-c, freetennis, gappalib-coq, guestfs-tools, haxe, hevea, hivex, kalzium, kf5-sonnet, lem, libguestfs, libnbd, libopenmpt, linux-sgx, nbdkit, not-ocamlfind, ocaml, ocaml-afl-persistent, ocaml-alcotest, ocaml-astring, ocaml-atd, ocaml-augeas, ocaml-b0, ocaml-base, ocaml-base64, ocaml-benchmark, ocaml-bin-prot, ocaml-biniou, ocaml-bisect-ppx, ocaml-bos, ocaml-bstr, ocaml-bytesrw, ocaml-cairo,…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115828/">Two stable kernels to spread holiday cheer</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 7.3.11 and 6.18.71 stable kernels. Each contains a number of important fixes throughout the tree. Users are encouraged to upgrade.</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://blog.polybdenum.com/2026/12/19/if-you-give-a-module-a-subtype.html">If You Give a Module a Subtype</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.paulox.net/2026/12/23/standing-on-the-shoulders-of-giants/">Standing on the shoulders of giants</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://leahneukirchen.org/blog/archive/2026/12/migrating-off-gmail-in-14-easy-steps.html">Migrating off Gmail in 14 easy steps</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://eieio.games/shellvetica/">The Shellvetica Font Operating System</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://pagedout.institute/download/PagedOut_010.pdf">Paged Out! Issue #10</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://radicle.dev/2026/12/23/radicle-1.11.0.html">Radicle 1.11.0</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://quin.fyi/posts/skymall.html">What the hell happened to SkyMall's IP addresses?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports">Please just email me security reports</a></strong><br />
+  摘要：Quick reminder. My profile and our repo's SECURITY.txt have said for years to email me to report potential security problems. Like every open source maintainer, I've seen a sharp increase in reports this year. I take security reports seriously, I try to give credit how people prefer (not at all, in the commit message, with a hatted comment on their blog post submitted to the site, in a reference letter). I'm not any kind of security expert (obvious from the commit log) or especially familiar with security culture norms, but please don't do whatever this is. Because Lobsters is an entirely noncommercial hobby project I can post about this and as promised get blacklisted, even get 0-days dumped or sold. But please just talk to me instead. From: KVC Onboarding kvc-onboarding@kohirc.com To: pe…</p>
+</li>
+<li>
+<p><strong><a href="https://hexrat.cc/pages/blog/2026_12_23">Predictive store forwarding on Zen 3</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://sebsite.pw/w/20260910-incompletearrays.html">why c can get away with incomplete arrays being a "real type" but hare can't</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-SoC">Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 &amp; Qualcomm Maili</a></strong><br />
+  摘要：Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GNU-Coreutils-9.13">GNU Coreutils 9.13 Released With Some Nice Performance Improvements</a></strong><br />
+  摘要：GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Non-MM">Linux 7.5 Makes Kernel Stack Traces More Straight-Away Useful With New Option</a></strong><br />
+  摘要：The non-MM changes were merged this week for the Linux 7.5 kernel and it brought a new CONFIG_KALLSYMS_LINEINFO option for making kernel stack traces more straight-away useful with being able to easily include the source file and line number in them, in a low overhead manner and without any extra steps involved by the user reporting kernel bugs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/apple-m6-mac-mini-linux">Running Linux On The Apple M6 Mac Mini Is Surprisingly Successful</a></strong><br />
+  摘要：Well, consider me surprised and impressed. The Apple M6 Mac Mini that just released in September is now up and running on Linux just three months later! The Aurora Silicon effort has exceeded my expectations with this latest-generation Apple M6 SoC now working on their downstream Linux codebase. Considering it was just in September that Asahi Linux rolled out its official M3 support (and remains their latest generation currently supported by that prominent Apple Silicon Linux distribution) and just days ago covering Apple M4 support being brought up on Gravity Linux, I was not at all expecting to see Linux running rather fluidly on the Apple M6 class hardware in 2026.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Networking">Linux 7.5 Networking Merges Initial Infrastructure For QUIC, More WiFi 8</a></strong><br />
+  摘要：There are many exciting wired and wireless networking improvements that have been merged for the in-development Linux 7.5 kernel...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-MGLRU-FG">MGLRU-FG Makes It Into Linux 7.5 For Some Very Nice Performance Gains</a></strong><br />
+  摘要：Adding to the assortment of exciting performance optimizations to be found in the Linux 7.5 kernel is the latest work around MGLRU... Multi-Gen LRU Frequency Guided Promotion: MGLRU-FG. The MGLRU-FG code has the potential to further enhance Linux system performance as previously covered on Phoronix...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/windows-linux-arm64-snapdragon-x2">Windows 11 Arm64 vs. Linux Performance On The Qualcomm Snapdragon X2 Elite Extreme</a></strong><br />
+  摘要：Since receiving a review sample recently of the ASUS Zenbook A16 with Snapdragon X2 Elite Extreme it has been quite interesting for Linux testing in being a much better experience than the original Snapdragon X Elite testing on an Acer laptop over the past year. The performance of the X2 Elite Extreme has been in good shape and as shown it's looking even better with upcoming Linux kernel patches. But one of the frequent reader questions has been how well the Snapdragon X2 is performing under Windows 11 Arm64 vs. Linux? Here are some benchmarks exploring that question.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-Bulldozer-AI-GCC-Patches">AI Assistant Helps Uncover New GCC Compiler Optimizations For Old AMD Bulldozer CPUs</a></strong><br />
+  摘要：For those using aging AMD Bulldozer CPUs, namely the Piledriver and Excavator processors, there are patches pending for improving the bdver2 and bdver4 compiler targets within the GNU Compiler Collection. Deficiencies in the GCC compiler targets for bdver2/bdver4 were uncovered by an AI assistant, leading to these GCC patches more than a decade after these AMD CPUs shipped...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/HDMI-2.1-FRL-Rockchip">HDMI 2.1 FRL Open-Source Patches Posted For Rockchip RK3576 and RK3588 SoCs</a></strong><br />
+  摘要：After years of the HDMI Forum rejecting HDMI 2.1 open-source driver implementations, earlier this year was the big surprise of HDMI 2.1 FRL patches for the AMDGPU driver. Now with the recently released Linux 7.4 kernel AMDGPU HDMI 2.1 is on by default. Following the AMDGPU activity this year, other open-source HDMI 2.1 DRM driver activity has been happening as well like renewed Intel work on HDMI 2.1. Hitting the mailing list today are also HDMI 2.1 FRL patches for the Rockchip RK3576 and RK3588 SoCs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-IOMMU">Linux 7.5 IOMMU Fixes A Big NVMe Throughput Regression Since Linux 7.3</a></strong><br />
+  摘要：Standing out among the assortment of different IOMMU driver changes for Linux 7.5 is a core IOMMU patch to address an NVMe throughput drop observed in non-strict mode that is present since Linux 7.3. The patch is also marked for back-porting to the stable Linux 7.3 / 7.4 kernel series in the coming days...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-LUO">Linux Live Update Orchestrator Now Supports Preserving PCI Devices Across Kernel Updates</a></strong><br />
+  摘要：The Kernel HandOver "KHO" and Live Update Orchestrator "LUO" improvements have been merged for the Linux 7.5 kernel for that Google-led approach to live kernel updating with Kexec and avoiding the need to reboot the system. New this cycle is the ability to preserve PCI/PCIe devices across kernel updates...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Rust">Linux 7.5 Introduces RXArray Module As Part Of New Rust Code</a></strong><br />
+  摘要：The core Rust changes have been merged for the Linux 7.5 kernel that include the introduction of a new "RXArray" module...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-HWMON">MSI Mystic Light Driver, Razer Fan Driver &amp; Other New Sensor Support In Linux 7.5</a></strong><br />
+  摘要：The hardware monitoring "HWMON" subsystem changes were merged this week for the in-development Linux 7.5 kernel. There are new drivers and expanded hardware sensor support coming with this 2027 kernel...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/">In Memoriam: Clint Eastwood</a></strong><br />
+  摘要：Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/">Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine</a></strong><br />
+  摘要：SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/">One of the most intricate planetary missions ever stung by its own complexity</a></strong><br />
+  摘要：BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/">"Avoid Americanisms": Drowning in AI complaints, UK judge suggests better prompts</a></strong><br />
+  摘要：Without good prompts, AI writes too many words too quickly.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/">Hundreds of papers include randomly generated data</a></strong><br />
+  摘要：Only a subset of cases present the random data as genuine, though.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/">Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”</a></strong><br />
+  摘要：Feared China crackdown on rare earths could slow chip production globally.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/rokus-home-screen-is-recommending-fox-apps-following-acquisition/">Roku's home screen is recommending Fox apps following acquisition</a></strong><br />
+  摘要：Users can opt out of recommendations.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2026/12/ars-live-from-an-ai-bill-of-rights-to-state-level-action/">US AI regulations, from principles to (a lack of) actions</a></strong><br />
+  摘要：Dr. Alondra Nelson talks about how the US might handle AI regulation.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/starships-triumph-in-texas-this-week-is-a-victory-for-nasa-too/">Starship’s triumph in Texas this week is a victory for NASA, too</a></strong><br />
+  摘要：Starship may be an absurd lunar lander, but NASA needs it to succeed.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/we-found-the-crypto-wallets-used-to-funnel-hundreds-of-millions-to-trump-and-his-sons/">We found the crypto wallets used to funnel hundreds of millions to Trump and his sons</a></strong><br />
+  摘要：Artificial intelligence detected patterns across tens of thousands of transactions between dozens of accounts.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/slates-sub-25k-electric-truck-goes-into-production/">Slate starts truck production, says deliveries will start in 2026</a></strong><br />
+  摘要：Now it’s time to see how many of those preorders turn into real orders.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/trump-admin-cites-baaja-to-dismiss-washington-tribes-burial-grounds-lawsuit/">Trump admin cites BAAJA to dismiss Washington tribe’s burial grounds lawsuit</a></strong><br />
+  摘要：Lummi Nation filed case 7 months before law went into effect after telecom damaged remains, cultural resources on ancestral lands.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gaming/2026/12/ars-technicas-top-video-games-of-2026/">Ars Technica's top video games of 2026</a></strong><br />
+  摘要：Wait, were there games released this year that weren't GTA VI ?</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/rust-beats-cuda-gpus/">Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch</a></strong><br />
+  摘要：On Wednesday, VectorWare published its first performance benchmarks for running ordinary Rust code on Nvidia GPUs. The startup says that The post Ordinary Rust beat hand-tuned CUDA by up to 18% on Nvidia GPUs — but there’s a catch appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/metr-anthropic-agent-monitoring/">Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test</a></strong><br />
+  摘要：&#8220;We are no longer confident that internally deployed agents aren&#8217;t capable of exploiting these vulnerabilities undetected,&#8221; researchers at METR wrote The post Anthropic’s AI safeguards blocked just 15% of 861 simulated attacks in an independent security test appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-opus-5-6-tested/">Claude Opus 5.6 vs. Opus 5.5: Anthropic said it’s substantially better, so we tested it</a></strong><br />
+  摘要：Anthropic launched Claude Opus 5.6 on Monday, December 21st, calling it a substantial improvement over Claude Opus 5.5. With what The post Claude Opus 5.6 vs. Opus 5.5: Anthropic said it&#8217;s substantially better, so we tested it appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/agentic-ai-sre-resilience/">Agentic AI resilience requires more than automating SRE firefighting</a></strong><br />
+  摘要：Using artificial intelligence for site reliability engineering &#8212; AI SRE &#8212; is an obvious and increasingly popular use of the The post Agentic AI resilience requires more than automating SRE firefighting appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/inferred-behavior-ai-authored-code/">Hyrum’s law: When AI coding choices become dependencies</a></strong><br />
+  摘要：AI coding agents fill gaps in your specifications with their own decisions. Here's how to spot, ratify or override that inferred behavior before users depend on it. The post Hyrum&#8217;s law: When AI coding choices become dependencies appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/">Kubernetes v1.38: Per-Pod PID Limits in Alpha</a></strong><br />
+  摘要：Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits all Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-pod PID budget through the kubelet's podPidsLimit configuration, capping how many PIDs any single Pod can consume on a node. This protects the node from runaway processes and fork bombs. The node-level cap works well as a safety ceiling, but it has a limitation: it applies equally to every Pod on t…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/">Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta</a></strong><br />
+  摘要：AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta. Workload controllers get a common language for these features, too: the building blocks they embed in their own APIs graduate alongside the core, so gang scheduling or a topolog…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/">Kubernetes v1.38 Sneak Peek</a></strong><br />
+  摘要：As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health. This blog post outlines some of the planned changes for the Kubernetes v1.38 release that the release team feels you should be aware of for the continued maintenance of your Kubernetes environment and keeping up to date with the latest changes. The information listed below is based on the current status of the v1.38 release and may change before the actual release date. Deprecations and removals for Kubernetes v1.38 kubectl: WebSocket opt-out environment variables removed kubectl has used WebSockets instead of SPDY by default for kubectl exec , attach and cp since v1.30, and for kubectl port-forward …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/06/kubernetes-cgroups-v2-shift/">The Shift to cgroup v2 in Kubernetes: What You Need to Know</a></strong><br />
+  摘要：In Linux, cgroups (control groups) are a kernel feature used for managing system resources. Kubernetes uses cgroups to allocate resources like CPU and memory to containers, ensuring that applications run smoothly without interfering with each other. With the release of Kubernetes v1.31, support for v1 cgroup management moved into maintenance mode . Support for v2 cgroup management has been stable since Kubernetes v1.25. Compared with cgroup v1, cgroup v2 provides a single unified hierarchy, a more consistent interface, and a stronger foundation for resource isolation and modern resource-management features. Deprecation of cgroup v1 Kubernetes has deprecated cgroup v1 . Starting with Kubernetes v1.35, failCgroupV1 defaults to true , so the kubelet does not start on a cgroup v1 node by defau…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/">Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all</a></strong><br />
+  摘要：AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/">Remediating CVEs across the stack</a></strong><br />
+  摘要：Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/17/instrumenting-spring-boot-4-with-the-opentelemetry-starter-and-micrometer/">Instrumenting Spring Boot 4 with the OpenTelemetry starter and Micrometer</a></strong><br />
+  摘要：Key takeaways Spring Boot&#8217;s spring-boot-starter-opentelemetry and the OpenTelemetry community&#8217;s opentelemetry-spring-boot-starter configure different instrumentation paths, so choose one before copying dependencies or properties. Use Micrometer Observation for application operations in a Spring-managed observability setup, and use the...</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
