@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-25</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-25</h1>
+      <span class="meta">2026-12-25 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-25</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.LG)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37772">Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate</a></strong><br />
+  摘要：arXiv:2612.37772v1 Announce Type: new Abstract: Animals remember where they found water and return when thirsty. Such behaviour requires integrating information about the external world and the body's internal state. Whether model-free reinforcement learning agents spontaneously develop such interacting representations remains largely unexplored. We probed and edited the recurrent state of agents trained to survive in a partially observable multi-agent environment under a homeostatic reward. The state encoded the agent's bodily condition, position, recent path and out-of-view resources. Removing the encoded path disrupted forward movement, while rotating it redirected movement. Weakening the representation of a familiar water source reduced the likelihood of drinking there next. Conversely…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37803">When Decodable Grid States Fail to Compose</a></strong><br />
+  摘要：arXiv:2612.37803v1 Announce Type: new Abstract: Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually. We investigate where these failures arise in Transformers that execute sequences of operations on synthetic grids. On previously unseen pairs of familiar operations, the model's own output head recovers the correct intermediate grid in 98.2% of trials, yet final accuracy is only 43.5%. We freeze the model and feed its intermediate prediction back through the original input encoder. This simple intervention raises final accuracy to 81.9%, close to what the model achieves when given the correct intermediate grid. In separate training experiments, we find that learning to transform continuous hid…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37828">A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion</a></strong><br />
+  摘要：arXiv:2612.37828v1 Announce Type: new Abstract: When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled. We test this account with deep reinforcement learners in a continuous-time logit duopoly. We first prove that competitive prices pass through at most one fifth of a demand shift, while joint-monopoly prices pass through at least twice as much as competitive ones, and that short-sighted competitors leave the same informational traces as signalling firms. We then train zero-patience twins, which cannot collude by construction. They show more information in the uninformed fi…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37870">Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design</a></strong><br />
+  摘要：arXiv:2612.37870v1 Announce Type: new Abstract: Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These problems combine continuous geometry with ordered catalog levels or unordered material and component choices, but the benefit of pretrained tabular surrogates in these mixed spaces remains unclear. We compare frozen TabPFN and Gaussian process (GP) surrogates across 13 configurations on 33 analytical benchmarks: 8 ordinal engineering, 4 new categorical engineering and 21 synthetic problems. The categorical engineering constructions add material, cross-section or head-type choices to established design formulations. Each configuration is evaluated with 10 seeds and 200 sequential evaluations after initialization, using pl…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37874">Neural Cellular Automata for Combinatorial Optimization</a></strong><br />
+  摘要：arXiv:2612.37874v1 Announce Type: new Abstract: Popular heuristics for solving combinatorial optimization problems on graphs, such as greedy descent, simulated annealing, and Langevin-based samplers, often rely on local search and sampling methods. These methods use hand-designed rules to explore the space of feasible solutions. In contrast, neural solvers learn a distribution over the space of feasible solutions, with the goal of assigning more mass to low-energy samples. However, they do not consistently outperform strong sampling methods and can show a significant decrease in performance on unfamiliar graph families. In this work, we investigate whether a learned neural local rule can compete with both traditional heuristics and neural solvers while also transferring to unseen graph fam…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37880">Motion Boundary Detection with Pooled Global Context: Early Exit and Continual Learning on CompMo</a></strong><br />
+  摘要：arXiv:2612.37880v1 Announce Type: new Abstract: We study TA-HRM, a fast-slow architecture with pooled global attention for detecting semantic boundaries in 3D motion. On CompMo, a fixed one-cycle exit was fastest on the same multidepth-supervised backbone and nearly matched the best deployable test F1@5 in both full-sequence and final-stage continual evaluation. Neither the learned halt-continue head nor a confidence rule showed a clear F1 gain over one cycle in paired test-sequence resampling. With frozen weights and the same decoder, overlapping attention windows improved the local Transformer from 0.8096 to 0.8162 IID F1@5 and raised recall near the original window edges, at about 31% higher forward latency. In shared-output domain-incremental evaluation, the window midpoint alone achie…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37893">Reparameterizing Hybrid Markov Logic Networks to handle Covariate-Shift in Representations</a></strong><br />
+  摘要：arXiv:2612.37893v1 Announce Type: new Abstract: We utilize Hybrid Markov Logic Networks (HMLNs) to combine embeddings learned from a Deep Neural Network (DNN) with symbolic relational knowledge. Since a DNN may not always learn optimal embeddings, we develop a mixture model to reduce variance in the HMLN parameterization. Further, we perform inference in our model that is robust to covariate shifts that may occur in the DNN embeddings by reparameterizing the HMLN. We evaluate our approach on Graph Neural Networks and show that our approach outperforms state-of-the-art methods that combine relational knowledge with DNN embeddings when we introduce covariate shifts in the embeddings. Further, we demonstrate the utility of our approach in inferring latent student knowledge in a cognitive mode…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37926">DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras</a></strong><br />
+  摘要：arXiv:2612.37926v1 Announce Type: new Abstract: Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need. Joint-embedding predictive architectures (JEPAs) are a promising approach to learning such representations. They predict the embeddings of future observations instead of reconstructing the observations, so their encoder does not need to keep detail that does not help this prediction. In this work, we investigate to what extent reconstruction-free representation learning focuses on the information relevant for world modelling when the observations change from privileged 2D map renderings to camera images of 3D driving scenes. For this c…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37934">STODA: Structured Tiling via Orthogonal Design Adapters</a></strong><br />
+  摘要：arXiv:2612.37934v1 Announce Type: new Abstract: Modern foundation models increasingly rely on functional decomposition, representing complex mappings as mixtures of simpler primitives. Sparse Mixture-of-Experts (MoE) architectures provide an efficient realization of this principle, but often suffer from expert collapse. Existing load-balancing heuristics encourage statistical uniformity, yet do not enforce functional diversity by construction. We propose STODA: Structured Tiling via Orthogonal Design Adapters, a framework that partitions the global mapping space using algebraic structures derived from Orthogonal Designs. Each expert follows a lightweight view-core-unview architecture: a fixed Hurwitz-Radon (HR) view transform, a learnable core module, and an inverse mapping. The anti-commu…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37948">SLICE: Portable Intermittent Neural Inference with Application-Controlled Persistence</a></strong><br />
+  摘要：arXiv:2612.37948v1 Announce Type: new Abstract: Energy-harvesting sensor nodes need neural inference that is efficient and survives power failures. Embedded frameworks like TensorFlow Lite Micro (TFLM) run quantized models efficiently but cannot resume an interrupted inference. Existing intermittent frameworks often couple persistence with computation, increasing NVM traffic, energy overhead, and memory wear while limiting hardware portability. We observe that stop and recovery points need not coincide. We present SLICE, a portable inference framework that separates where computation can stop, what must be preserved there, and when the application preserves it. An efficient int8 engine with static model deployment and hardware-accelerated kernels executes a model in resumable work units be…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37989">Higher-order Lie group solvers for protein backbone generative models</a></strong><br />
+  摘要：arXiv:2612.37989v1 Announce Type: new Abstract: Samples from flow matching models of protein backbones are obtained by evaluating a large network repeatedly along the solution of an ODE on a Lie group. In Euclidean diffusion and flow matching models, higher-order solvers are widely used to reduce the number of network evaluations. Motivated by this, we study higher-order Lie group solvers for pretrained backbone models, namely Runge-Kutta-Munthe-Kaas methods, two new exponential versions of them, and Lie group Adams-Bashforth methods. We measure the per-sample convergence of these solvers on five pretrained models. A higher-order solver is however only useful in practice if it also reaches the distribution of converged samples with fewer function evaluations, which we measure with FrameSig…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37991">Learning When to Stop: A Convergence-Predictor Cascade with Cold-Start Exits for Industrial Active Learning</a></strong><br />
+  摘要：arXiv:2612.37991v1 Announce Type: new Abstract: Industrial text-classification fleets are built and maintained through an active-learning loop that solicits human labels until a stopping rule declares the model converged. The deployed rule, a windowed entropy-stability rule, cannot fire until several labeling iterations have elapsed, so every session pays a fixed labeling cost even when the model is stable from the outset. We replace this rule with a learned per-iteration convergence predictor, trained offline on logged sessions with hindsight pseudo-labels, combined with a survival-style evidence accumulator and a plateau fallback. The resulting three-stage cascade can stop at any iteration, including iteration 0, and is strictly additive: in deployment it can only stop a session earlier …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.37997">Tensor Geometry of Shared Representations: Information, Realizability, and Learning</a></strong><br />
+  摘要：arXiv:2612.37997v1 Announce Type: new Abstract: How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own. Consider two lists of $d$ independent standard normal variables. One task asks for the table of all products between the lists and the other for its transpose. Either task alone needs one factor per row and one per column. Together they must agree on how to arrange the cells, but each fits its own coefficients. We allow each task to add up to $d^{\alpha+o(1)}$ weighted output patterns and $d^{\omega+o(1)}$ tables of row and column products. If $(\max{\alpha-1,0})^2+\omega^2&lt;1$, the smallest average squared error approaches half the error of predicting zero. Solvin…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.38014">Provably Safe Policy Optimisation: Formal Safety Guarantees for Greedy Policy Deployment without Test-Time Shielding</a></strong><br />
+  摘要：arXiv:2612.38014v1 Announce Type: new Abstract: In safety-critical tasks, reinforcement learning (RL) agents must achieve a trade-off between reward maximisation and safety at test time. Lagrangian and constrained policy optimisation approaches are aimed at solving this problem but do not provide a formal guarantee of safe deployment. Shielding methods override the policy's unsafe action proposals at exploration and deployment and provide a provable safety guarantee. The learned policy itself may be unsafe, so shielding is essential at test time and incurs the cost of extra latency. We introduce Provably Safe Policy Optimisation (PSPO), a framework that provides a formal guarantee that the learned policy is safe at greedy deployment without test-time shielding. The method uses a shield onl…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.38049">AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis</a></strong><br />
+  摘要：arXiv:2612.38049v1 Announce Type: new Abstract: Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\mathrm{U}<em 8="8">{3}\mathrm{O}</em>$ precipitation routes. Evaluated on nuclear materials specific benchmarks spanning near-, moderate, and far-OOD shifts, ViM outper…</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">New "Tokamak" Visual Style Shown For KDE Plasma - Phoronix</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://arjunbajaj.com/roc-is-sans-io/">Roc is sans-io</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://abhi.now/blog/an-eink-keychain-thing/">I Got an E-Ink Keychain Thing</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://calif.io/research/airdrop">AirDrop Me If You Can</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://datagubbe.se/emu1200/">TheA1200 from a power user's perspective</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.openwall.com/lists/oss-security/2026/12/24/12">backdoor in upstream anacron since Dec 2025</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks">Happy Holidays to you and all of your folks</a></strong><br />
+  摘要：Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)</p>
+</li>
+<li>
+<p><strong><a href="https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/">Announcing Rust 1.101.0</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://gram-editor.com/posts/release-3.8.0/">Gram 3.8.0 released</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mgba.io/2026/12/23/mgba-0.11.0/">mGBA 0.11.0</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://futhark-lang.org/blog/2026-12-24-futhark-1.0-released.html">Futhark 1.0 released</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mkir.ch/2026-12-23/ssh-keys-with-tpm.html">Lock SSH keys to your laptop by using its Trusted Platform Module</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/LZ4-1.12-Released">LZ4 Faces A Deluge Of AI Changes: Big Performance Gains But Big Long-Term Concerns</a></strong><br />
+  摘要：Less than two months after the big LZ4 1.11 release, LZ4 1.12 is now available for this widely-used data compression code. There are also many big performance improvements out of this new release, but many of the changes are AI generated. The release notes outline all this AI/LLM activity are leading to some exciting near-term improvements but with long-term concerns...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-x86-mm">67 Lines Of Code Deleted In Linux 7.5 Helps Performance For AMD Zen 4 &amp; Older</a></strong><br />
+  摘要：There are only a few patches from the x86/mm Git branch that were submitted for the ongoing Linux 7.5 but there is one that stands out for performance reasons...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/KDE-Tokamak-Design-Style">New "Tokamak" Visual Style Shown For KDE Plasma</a></strong><br />
+  摘要：KDE developer and visual designer Niccolò Vé has been working on a completely new visual style for KDE Plasma and the KDE applications. This new complete visual style is called Tokamak. The Italian KDE developer has put a lot of effort into this new design style, including a test ISO, and will be interesting to see how it evolves and ultimately what uptake Tokamak will see in the KDE community...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Coreboot-26.12-Released">Coreboot 26.12 Released With Updated AI Rules, New AMD EPYC Motherboards</a></strong><br />
+  摘要：As a wonderful Christmas gift for open-source firmware fans, Coreboot 26.12 shipped today with a variety of enhancements to this open-source system firmware code as well as updated rules around AI/LLM usage...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-CRC">New ARM/ARM64 CRC Optimizations Merged For Linux 7.5</a></strong><br />
+  摘要：The CRC updates merged for Linux 7.5 bring some new ARM and ARM64 performance optimizations...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/cachyos-december-2026">CachyOS Ending 2026 With Some Performance Improvements, Some Regressions</a></strong><br />
+  摘要：Arch Linux based CachyOS this week rolled out its new Linux 7.4 based kernel that in addition to re-basing against the newest upstream kernel version now has a new AutoFDO profile, added in the MGLRU-FG patches, EEVDF optimizations, and other improvements to their distribution's kernel build. Curious about the performance impact, here is a look at how the CachyOS performance has evolved over the past month.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Rust-1.101">Rust 1.101 Released With Per-Function Configurable Optimizations</a></strong><br />
+  摘要：Rust 1.01 arrived this Christmas Eve as the new stable release for this popular system programming language. Exciting with Rust 1.101 is introducing per-function configurable optimizations...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMD-HIPIFY-Upstream-LLVM-RFC">AMD Explores Upstreaming HIPIFY Into LLVM</a></strong><br />
+  摘要：HIPIFY has been around for more than a decade for translating NVIDIA CUDA C++ code into portable AMD HIP C++ code for execution on Instinct/Radeon hardware. After living all this time in downstream ROCm LLVM code, AMD engineers are looking at potentially contributing HIPIFY into upstream LLVM...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-File-Dedupe">Linux 7.5 Lands Improvement For File Deduplication Tools</a></strong><br />
+  摘要：Merged earlier this week as part of the VFS improvements for Linux 7.5 is a new flag for the FIDEDUPERANGE ioctl used by user-space file deduplication tools...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Mediated-vGPU-Driver-No">Mediated vGPU Driver For NVIDIA GSP-Based GPUs Rejected For The Linux Kernel</a></strong><br />
+  摘要：Sent to the mailing list this week was a request for comments on introducing a mediated vGPU driver for NVIDIA GPUs with the GPU System Processor (GSP), meaning any NVIDIA Turing or later graphics card. This "VGSP" driver proposes a VFIO mediated device host driver that would allow multiple Linux and Windows KVM guests to share a single NVIDIA Turing and later GPU with unmodified guest drivers. Hopes for this kernel driver going upstream were quickly shot down...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-SPI">Linux 7.5 Adds Ability To Dump Data To SPI Memory During Kernel Panic</a></strong><br />
+  摘要：In addition to making Dynamic Debug faster and an option to make kernel stack traces always more useful, the in-development Linux 7.5 kernel is adding another debugging improvement in now supporting dumping data to SPI memory during kernel panics...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Mold-3.1-Linker">Mold 3.1 High Speed Linker Now Supports macOS &amp; Windows With Very Fast Results</a></strong><br />
+  摘要：The Mold 3 high performance linker that was rewritten in the Rust programming language is now supporting linking on Apple macOS and Microsoft Windows. The Mold performance results on Windows and macOS are pretty wild...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Power-Liquid-Detection">Linux 7.5 Power Supply Code Introduces Liquid Detection</a></strong><br />
+  摘要：It turns out there are USB-C battery chargers available that have the ability to detect liquid or moisture on the USB-C port. The Linux kernel hasn't had a standardized way of dealing with liquid detection reporting for power supplies but that has now changed with Linux 7.5...</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/">How to build your own DBaaS</a></strong><br />
+  摘要：First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/18/istio-pqc-update/">Istio PQC Update</a></strong><br />
+  摘要：Discussion regarding the recent NSA advisory on post-quantum cryptography and its implications for Istio. The Istio Product Security Working Group (PSWG), Steering Committee and Technical Oversight Committee would like to acknowledge and discuss the recent NSA...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/letta-frontiermemory-kimi-benchmark/">Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it</a></strong><br />
+  摘要：Moonshot AI&#8217;s Kimi K3.1 Pro passed only three out of 45 trials on Letta&#8217;s FrontierMemory benchmark, with or without access The post Claude boosted an open-weight AI agent’s success rate from 6.7% to 77.8% — without retraining it appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/fermion-neutrino-2-local/">A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air</a></strong><br />
+  摘要：On Wednesday, Fermion Research released Neutrino-2. This compressed version of Thinking Machines Lab&#8217;s 26.4-billion-parameter reasoning model, Inkling-2-Mini, lowers the model&#8217;s The post A startup shrank a 26B reasoning model to 4.8GB — it now runs on a MacBook Air appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/">Celebrate nature's wild and wacky creatures with Animal Oddballs</a></strong><br />
+  摘要：Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/">A spacecraft looked back at Earth to see how to spot oceans on exoplanets</a></strong><br />
+  摘要：Watching Earth from spacecraft to understand what living planets look like.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/">The best tech of 2026 wasn't the stuff companies wanted me to buy</a></strong><br />
+  摘要：Cheap hardware, custom firmware, and the enduring joy of doing it yourself.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/">We made some big predictions for 2026 in spaceflight. How did we do?</a></strong><br />
+  摘要：We're still waiting on 14 of the 20 things we thought might happen in 2026.</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://alfanick.github.io/FreeRDP/">Show HN: Console RDP – Your Linux Desktop. Anywhere</a></strong><br />
+  摘要：Show HN: Console RDP – Your Linux Desktop. Anywhere</p>
+</li>
+<li>
+<p><strong><a href="https://linuxsecurity.com/news/security-trends/linux-kernel-end-of-life-5-10-5-15">Linux Kernel 5.10 and 5.10 EOL</a></strong><br />
+  摘要：Linux Kernel 5.10 and 5.10 EOL</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/robmusial/mkfreebase">Show HN: Mkfreebase. FreeBSD's userland for amd64/ARM64 Linux, macOS, BSD</a></strong><br />
+  摘要：mkfreebase builds FreeBSD -RELEASE&#x27;s userland for Linux, macOS, and BSD. It includes almost everything in FreeBSD&#x27;s own repos that doesn&#x27;t include the kernel, or things tied closely to the kernel, plus a few from their external repos, but leaves out large external&#x2F;upstream projects that are already portable like LLVM&#x2F;Clang I know there are a few projects that do similar things (chimerautils, bsdutils, etc.) but my goals differed a bit. Primarily bug for bug compatibility with FreeBSD&#x27;s latest -RELEASE, using share&#x2F;mk and bmake instead of a different build system, and targeting installing in your home directory. from the tldr; LLM use throughout (Opus 5.5 and Mythos 5.2) if that&#x27;s not your thing I understand, go ahead and ignore. Tracks FreeBSD&#x27;s…</p>
+</li>
+<li>
+<p><strong><a href="https://mxlinux.org/blog/mx-25-4-infinity-isos-now-available/">MX Linux 25.4 Released</a></strong><br />
+  摘要：MX Linux 25.4 Released</p>
+</li>
+<li>
+<p><strong><a href="https://apppel.nl/backup">Quickly back up your Linux folder to DigitalOcean Spaces with rclone and notify</a></strong><br />
+  摘要：Quickly back up your Linux folder to DigitalOcean Spaces with rclone and notify</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/jowyiwnl/redmi-13c-mainline-linux">Mainline Linux 7.4 (90 Hz, Docker, Battery Bypass) on a Xiaomi Redmi 13C</a></strong><br />
+  摘要：Mainline Linux 7.4 (90 Hz, Docker, Battery Bypass) on a Xiaomi Redmi 13C</p>
+</li>
+<li>
+<p><strong><a href="https://www.kali.org/tools/all-tools/">Sometimes I seriously worry about Kali Linux</a></strong><br />
+  摘要：Sometimes I seriously worry about Kali Linux</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116414/">Rust version 1.101.0 released</a></strong><br />
+  摘要：The Rust project has announced version 1.101.0 of the language. Notable changes include new annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the cargo build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115624/">[$] The beginning of the 7.5 merge window</a></strong><br />
+  摘要：In the 7.4 kernel release announcement , Linus Torvalds said, with regard to the next development cycle: " I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them randomly ". In this case, "randomly" appears to mean merging nearly 16,000 commits over the course of about 36&#160;hours. In other words, the 7.5 merge window is off to a running start. As to be expected, those commits include a huge number of fixes for problems large and small, but there are a lot of other changes going in as well.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116407/">GNU coreutils 9.13 released</a></strong><br />
+  摘要：Version 9.13 of GNU coreutils has been released with 450 commits by 25 people since the last release. Notable changes include performance improvements for several utilities, addition of a -q (quiet) option for timeout , the ability to save and restore speeds with stty -g , and more. See the announcement for a full list of changes.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116405/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c, nbdkit, NetworkManager-ssh, perl-Authen-WebAuthn, perl-Clone, perl-CryptX, pgadmin4, realmd, sstp-client, wasmedge, and wildmidi), Mageia (libgsasl, patool, and unshield), Oracle (container-tools:ol8, criu, glibc, grafana, grafana-pcp, grub2, gstreamer1, hplip, httpd:2.4, kernel, libtalloc, net-snmp, NetworkManager, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, nss, oci-delta, php, php8.4, php:7.4, php:8.2, php:8.3, redis, redis:6, samba, shadow-utils, speech-tools, sqlite, sssd, tuned, and valkey), SUSE (cloud-init, ffmpeg-4, gpgme, hawk-apiserver, ope…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116414/">Rust version 1.101.0 released</a></strong><br />
+  摘要：The Rust project has announced version 1.101.0 of the language. Notable changes include new annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the cargo build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115624/">[$] The beginning of the 7.5 merge window</a></strong><br />
+  摘要：In the 7.4 kernel release announcement , Linus Torvalds said, with regard to the next development cycle: " I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them randomly ". In this case, "randomly" appears to mean merging nearly 16,000 commits over the course of about 36&#160;hours. In other words, the 7.5 merge window is off to a running start. As to be expected, those commits include a huge number of fixes for problems large and small, but there are a lot of other changes going in as well.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116407/">GNU coreutils 9.13 released</a></strong><br />
+  摘要：Version 9.13 of GNU coreutils has been released with 450 commits by 25 people since the last release. Notable changes include performance improvements for several utilities, addition of a -q (quiet) option for timeout , the ability to save and restore speeds with stty -g , and more. See the announcement for a full list of changes.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116405/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (grub2, kernel, net-snmp, nodejs:22, nss, and valkey), Debian (haproxy, spip, sssd, and sudo), Fedora (apptainer, asnmap, chromium, firefox, gopls, hplip, id3lib, libgit2_1.9, msgpack-c, nbdkit, NetworkManager-ssh, perl-Authen-WebAuthn, perl-Clone, perl-CryptX, pgadmin4, realmd, sstp-client, wasmedge, and wildmidi), Mageia (libgsasl, patool, and unshield), Oracle (container-tools:ol8, criu, glibc, grafana, grafana-pcp, grub2, gstreamer1, hplip, httpd:2.4, kernel, libtalloc, net-snmp, NetworkManager, nodejs24, nodejs26, nodejs:22, nodejs:24, nodejs:26, nss, oci-delta, php, php8.4, php:7.4, php:8.2, php:8.3, redis, redis:6, samba, shadow-utils, speech-tools, sqlite, sssd, tuned, and valkey), SUSE (cloud-init, ffmpeg-4, gpgme, hawk-apiserver, ope…</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li><strong><a href="https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/">Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files</a></strong><br />
+  摘要：With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown . However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, mus…</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/why-network-automation-critical-mitigating-service-downtime">Why network automation is critical for mitigating service downtime</a></strong><br />
+  摘要：Traditional, standalone network devices lack centralized visibility and control: A single physical change or misconfiguration in a remote location can inadvertently reroute traffic and congest critical links. Even with software that measures traffic and models network topologies from the physical level to the application layer, predicting convergence is difficult.This inherent risk can create a culture of fear: By not making crucial operational changes, organizations take on security risks by leaving devices unpatched and dependent on unsupported technologies. What’s more, relying entirely o</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/red-hat-openshift-year-review-how-customers-modernized-strengthened-and-scaled-ai">Red Hat OpenShift year in review: How customers modernized, strengthened, and scaled AI</a></strong><br />
+  摘要：In 2026, enterprise IT teams stopped treating virtualization, security, and AI as separate modernization projects. They needed one operational foundation that could help them move beyond aging infrastructure, strengthen governance, and bring AI into production without adding unnecessary complexity.This year, Red Hat OpenShift earned the TrustRadius 2026 Buyer’s Choice, Top Rated, and Tech Cares badges. TrustRadius awards are earned solely through verified, unbiased customer feedback. These badges recognize enterprise solutions with consistently strong customer satisfaction and market relevan</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/q4-recap-why-network-automation-strategic-priority-modern-infrastructure">Q4 recap: Why network automation is a strategic priority for modern infrastructure</a></strong><br />
+  摘要：As 2026 draws to a close, network operations (NetOps) teams face mounting pressure to navigate increasingly complex and distributed environments. Driven by advancements in AI, hybrid cloud adoption, and shifting security needs, modern enterprise networks require more than piecemeal automation tools. Organizations must adopt consistent, scalable frameworks that unify infrastructure management while safeguarding visibility, control, and resilience.Throughout the 4th quarter, the network automation ecosystem emphasized the vital connection between reliable infrastructure data, security governance</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/energy-company-takes-control-it-operations-ansible-automation-platform">Energy company takes control of IT operations with Red Hat Ansible Automation Platform</a></strong><br />
+  摘要：Managing isolated team structures and ad hoc tools can slow down productivity, limit autonomy, and impact service reliability. That’s the challenge that engineering teams at Électricité de France (EDF), a French electric utility company, recently faced. EDF’s experiences show that organizations can take a strategic approach to IT automation with Red Hat Ansible Automation Platform in order to regain full control over IT infrastructure, enhance security response speeds, and accelerate time to market.Overcoming fragmented tooling and third-party dependenciesIn 2020, EDF chose to address th</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
