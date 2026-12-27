@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-27</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-27</h1>
+      <span class="meta">2026-12-27 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-27</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://sic.pm/about/purpose/">[sic] is by humans, for humans and about humans - statement of purpose</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://hiddenpalace.org/News/Merry_Christmas_2026!_NEVER_SEEN">News/Merry Christmas 2026! NEVER SEEN</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.cs.cmu.edu/~fp/papers/clf04.pdf">CLF: A Dependent Logical Framework for Concurrent Computations (2004)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/">Filling Arbitrary Shapes with Non-Overlapping Procedural Floral Patterns</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://stevekrouse.com/fabric">A protocol for malleable software</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.ralfj.de/blog/2026/12/22/dnssec.html">My blog does not have DNSSEC any more (or, a case study in how not to handle configuration changes)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://moonotype.jross.dev/">Moonotype, a font that runs Lua</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://nick-black.com/dankwiki/index.php/Glibc_cbrt_is_not_monotonic">Glibc cbrt is not monotonic</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://gaissmai.github.io/bart/">How BART works</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://alexwlchan.net/2026/static-git/">Publishing Git repos with a static site generator</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://10-411.com/">10-411: Compilers for Machine Learning</a></strong><br />
+  摘要：Instructor: George Hotz Comments</p>
+</li>
+<li>
+<p><strong><a href="https://overengineer.dev/blog/2026/12/26/static-site-hosting/">Static site hosting, only slightly overengineered</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.sciencedirect.com/science/article/pii/S074373152600153X">Comparing parallel functional array languages: Programming and performance</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Shotcut-27.1-Alpha">Shotcut 27.1 Alpha Introduces New Vulkan GPU Pipeline, New Optional AI Features</a></strong><br />
+  摘要：Following the recent OpenShot 4.3 video editor release with a full Vulkan video pipeline, fellow open-source video editor Shotcut is introducing a new experimental Vulkan video pipeline. Shotcut 27.1 Alpha is out today with this feature and more...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Workqueue">Microsoft Helps Optimize Linux Boot Process For Many-Core Systems</a></strong><br />
+  摘要：Thank Microsoft for the latest micro-optimization to the Linux kernel's boot process when booting many-core servers or VMs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-NTFS">NTFS Driver Lands O_TMPFILE Support &amp; Many Fixes For Linux 7.5</a></strong><br />
+  摘要：The modern NTFS file-system driver for Linux picked up O_TMPFILE support with the in-development Linux 7.5 kernel while also landing a number of bug fixes...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/omarchy-snapdragon-x2">Omarchy's Easy Install Process On Qualcomm Snapdragon X2 Hardware</a></strong><br />
+  摘要：One of the annoyances of installing Ubuntu Linux or other distributions on most of the current Qualcomm Snapdragon X laptops is the need to maintain the Microsoft Windows 11 ARM partition of the device in order to then be able to install and run the qcom-firmware-extract utility post-install in order to extract the necessary firmware for the device in order to enable functionality like WiFi, graphics, and sound. Few Snapdragon X laptop vendors have upstreamed their system-specific firmware files to linux-firmware.git. Omarchy Linux has rolled out Snapdragon X laptop support with an interesting approach of bypassing the qcom-firmware-extract process and instead downloading the Windows drivers from the vendor website automatically and then extracting them from there.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Crypto">Linux 7.5 Crypto Improvements For Modern Intel &amp; AMD CPUs</a></strong><br />
+  摘要：The cryptographic subsystem updates and libcrypto code bring some nice performance improvements in Linux 7.5 for modern Intel and AMD CPUs with the latest ISA capabilities...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/ACO-AMD-GFX13-Enablement">Mesa's ACO Compiler Begins Seeing AMD GFX13 / RDNA5 Enablement</a></strong><br />
+  摘要：ACO, the shader compiler originally started by Valve's developers as a speedier alternative to the AMDGPU LLVM back-end and now used by default for the RADV and RadeonSI drivers, is the latest component seeing GFX13 enablement for next-generation RDNA5 graphics processors...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-HID">Linux 7.5 Introduces New Drivers For Logitech &amp; HP HyperX Headsets</a></strong><br />
+  摘要：The HID subsystem changes were merged this week for Linux 7.5 and bring keyboard fixes, new drawing tablet support, and also more driver work around wireless headsets to provide for battery reporting and connection status under Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Driver-Core">Linux 7.5 Merges Driver Override Restrictions, Torvalds: "I'm Just A Monkey On Crack"</a></strong><br />
+  摘要：Merged this week for Linux 7.5 were new restrictions on using the "driver_override" functionality to make it opt-in per driver following an earlier attempt of tainting the kernel when using the driver_override functionality. This functionality allows using sysfs bind/unbind functionality to attach drivers to arbitrary devices at run-time. But in the AI-fueled world has led to a lot of bogus bug reports and other noise leading to these new restrictions...</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://github.com/swipt-automation/Swipterm">Swipterm: Boot unmodified ARM64 Linux kernels on iOS</a></strong><br />
+  摘要：Swipterm: Boot unmodified ARM64 Linux kernels on iOS</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51062643">Tell HN: Why is this running? witr turns 1</a></strong><br />
+  摘要：Exactly a year ago today, I first introduced witr to the world via Show HN. What followed in the year is beyond anything I had imagined. witr was created around a simple idea, to answer why something is running on a machine, quickly and easily, without the need to remember or pipe multiple commands. $ witr --port 5000 --short systemd (pid 1) → PM2 v5.3.1: God (pid 5034) → node (pid 14233) I shared it on HN, as I thought there might be others who could relate to it, and people did. I ended that HN post with &quot;Feedback, criticism, and edge cases are very welcome&quot;, and again, people did. I&#x27;m so glad for the open source community who suggested ideas, made contributions and helped decide the path forward. To everyone who supported in any way - thank you. The community also spread …</p>
+</li>
+<li>
+<p><strong><a href="https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/">Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</a></strong><br />
+  摘要：Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-HID">Linux 7.5 Introduces New Drivers for Logitech and HP HyperX Headsets</a></strong><br />
+  摘要：Linux 7.5 Introduces New Drivers for Logitech and HP HyperX Headsets</p>
+</li>
+<li>
+<p><strong><a href="https://os.inf.tu-dresden.de/ddekit/">DDEKit and DDE for Linux – Compile and Run Linux Drivers on Non-Linux OS's</a></strong><br />
+  摘要：DDEKit and DDE for Linux – Compile and Run Linux Drivers on Non-Linux OS's</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li><strong><a href="https://thenewstack.io/perplexity-agents-faster-sessions/">Perplexity’s AI agents audit its code every morning — session switching is now 37% faster</a></strong><br />
+  摘要：While investigating the reason why Perplexity&#8217;s web app was running slower in Safari, one of the company&#8217;s coding agents exposed The post Perplexity’s AI agents audit its code every morning — session switching is now 37% faster appeared first on The New Stack .</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/">Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers</a></strong><br />
+  摘要：Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it. Quota is not capacity Kueue admits a workload when its ClusterQueue has enough quota for it. Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/">Announcing the Workload Conformance Working Group</a></strong><br />
+  摘要：We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group . The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standard Certified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothing comparable exists for the workloads themselves, so cluster operators still check each application by hand before routine maintenance or a Kubernetes upgrade. The problems they find are familiar. A routine node drain is often how you discover that an application can't tolerate disruption. An upg…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
