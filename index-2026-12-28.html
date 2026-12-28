@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-28</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-28</h1>
+      <span class="meta">2026-12-28 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-28</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://axxzywastaken.github.io/aurora-feed/">M4 Max on Linux: up to 2.8× the battery life</a></strong><br />
+  摘要：M4 Max on Linux: up to 2.8× the battery life</p>
+</li>
+<li>
+<p><strong><a href="https://alfanick.github.io/FreeRDP/Web/">Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away</a></strong><br />
+  摘要：Show HN: Console RDP Web – Your Linux desktop in a browser. Four words away</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/arxhr007/blood-bank">Show HN: Everyday Linux commands rewritten in Blood</a></strong><br />
+  摘要：I was looking for a project to try Blood with. It&#x27;s a new pre-alpha language from the OpenCode team. Rewriting everyday Linux commands seemed like a perfect fit really (the programs are small and the originals give you the right answer). So far we have ls, less, xargs, tac and a bunch of others. 29 of the tools are from this project and 19 more are from the Blood repo (unchanged). It&#x27;s not a coreutils replacement at all. Flags are missing, some of the tools are slower and the binaries are a lot bigger (tac is 630KB versus 39KB for the GNU version). I&#x27;d like to hear what tools you&#x27;d like to see next and what breaks when you go and try them.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks">Early Linux 7.5 Benchmarks on AMD Strix Halo</a></strong><br />
+  摘要：Early Linux 7.5 Benchmarks on AMD Strix Halo</p>
+</li>
+<li>
+<p><strong><a href="https://www.arcanoae.com/arcaos/">ArcaOS Arca Noae's OS/2-based operating system</a></strong><br />
+  摘要：ArcaOS Arca Noae's OS/2-based operating system</p>
+</li>
+<li>
+<p><strong><a href="https://inkbead.app/download">Show HN: Inkbead an NotchApp which does everything</a></strong><br />
+  摘要：I want something which a lot of people could add plugins too and would still be really smooth. This is what I built Inkbead, its a notch app which is basically alcove and dynamicislandpro combined into one and it supports community made plugins which get reviewed before being posted on the store page so nothing malicious comes into place. I&#x27;m currently trying to make this work on window laptops so everyone can experience this regardless of operating system, even on linux aswell.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/OakVideoEditorCommunity/oak-editor">Show HN: A FOSS professional video editor on Linux, Windows and macOS</a></strong><br />
+  摘要：Show HN: A FOSS professional video editor on Linux, Windows and macOS</p>
+</li>
+<li>
+<p><strong><a href="https://asahilinux.org/2026/12/progress-report-7-4/">Asahi Linux Progress Linux 7.4</a></strong><br />
+  摘要：Asahi Linux Progress Linux 7.4</p>
+</li>
+<li>
+<p><strong><a href="https://yespress.io/netbsd">NetBSD: The operating system that refuses to retire</a></strong><br />
+  摘要：NetBSD: The operating system that refuses to retire</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51071256">Ask HN: Why are projects still not building for aarch64 Linux?</a></strong><br />
+  摘要：Aarch64 Linux is here, just as there&#x27;s aarch64 Darwin. Why are so many projects still not setting up build pipelines for it?</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/v2pro1990-proto/Thava-Complier">Show HN: Thava, a compiler that emits Windows and Linux executables directly</a></strong><br />
+  摘要：Show HN: Thava, a compiler that emits Windows and Linux executables directly</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://dither-lang.netlify.app/">Dither Programming Language</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://jbkempf.com/blog/2026/multimedia-patents-mpeg-1-2-4/">Multimedia patents: MPEG-1, MPEG-2 and MPEG-4 Visual</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://fractalfir.github.io/generated_html/jazelle.html">ARMing Java: digging into an obscure hardware JVM</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://orlp.net/blog/spooky-false-sharing/">Spooky False Sharing at a Distance</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://chunkofcoal.com/posts/gpu-json/">JSON Huang: an algorithm for parsing JSON on GPUs. Maps, monoids, and prefix scans</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.osnews.com/story/147188/windows-3-1-source-code-leaked/">Windows 3.1 source code leaked</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://eprint.iacr.org/2026/3595">New Collision Attacks on SHA-512</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://shkspr.mobi/blog/2026/12/goodbye-world-a-funeral-for-coding/">"Goodbye, World!" A funeral for coding</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://streaming.media.ccc.de/40c3">40C3: Model Citizens Streaming</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://conflagrate.software">conflagrate.software</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://asahilinux.org/2026/12/progress-report-7-4/">Asahi Linux Progress Report: Linux 7.4</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/intel-jay-linux">Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux</a></strong><br />
+  摘要：Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older "BRW" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/APITrace-15.0-Released">APITrace 15.0 Released For Tracing OpenGL / Direct3D API Calls</a></strong><br />
+  摘要：One of the open-source tools that has been useful for Mesa graphics driver developers and those profiling/fixing game engine issues and other 3D driver bugs on Linux over the years has been APITrace for tracing OpenGL and Direct3D API calls in an effective manner. Out today is APITrace 15.0 with more enhancements to this long-used open-source tool...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GCC-LLM-Skills">GCC LLM Skills To Help Open-Source Compiler Developers</a></strong><br />
+  摘要：While the current GCC AI policy blocks any "legally significant" code contributions having LLM-generated content to the GNU Compiler Collection, it doesn't stop GCC developers from making use of AI/LLMs in their own personal workflows for enhancing their development experience. Posted this week were some unofficial new GCC LLM skills for helping developers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Early-Benchmarks">Early Linux 7.5 Benchmarks Showing Some Nice Performance Gains On AMD Strix Halo</a></strong><br />
+  摘要：While the Linux 7.5 merge window is only half-way through, curiosity got the best of me over the holidays to begin some early Linux 7.5 kernel benchmarking for seeing how the performance is looking relative to the current Linux 7.4 stable series...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/dav1d-1.6-Released">Dav1d 1.6 Released With Much Greater Scalability For Today's High Core Count CPUs</a></strong><br />
+  摘要：As a lovely holiday treat, VideoLAN lead developer Jean-Baptiste Kempf announced the release of the Dav1d 1.6 CPU-based AV1 video decoder. The dav1d 1.6 update is delivering significantly higher performance with today's high core count processors...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Perf-Tools">Linux 7.5 Perf Tools Adds AMD Zen 6 Metrics, Gets Ready For Diamond Rapids &amp; Nova Lake</a></strong><br />
+  摘要：All of the tooling updates for Linux's perf subsystem were merged this week for Linux 7.5 from new CPU reporting capabilities to lowering the per-symbol memory overhead...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Asahi-Linux-EOY2026">Asahi Linux Ending Out 2026 With Trackpad Improvements, KVM On Apple M3</a></strong><br />
+  摘要：Asahi Linux is marking the end of 2026 with a fresh progress report on their Apple Silicon efforts and highlighting their accomplishments of the year...</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/21/cncf-celebrates-successful-mentees-from-lfx-mentorship-2026-term-3/">CNCF Celebrates Successful Mentees from LFX Mentorship 2026 Term 3</a></strong><br />
+  摘要：The Cloud Native Computing Foundation is thrilled to congratulate the 2026 Term 3 (September – November) CNCF LFX Mentorship Program mentees who have successfully completed the program! This term saw a fantastic cohort of 58 mentees...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/21/beyond-one-pod-per-agent-inside-agent-substrate-on-kubernetes/">Beyond one Pod per Agent: Inside Agent Substrate on Kubernetes</a></strong><br />
+  摘要：Platform teams know how to run stateless microservices and long-lived stateful databases on Kubernetes. Autonomous AI agents behave like neither. An AI agent, whether a coding assistant, a research workflow, or a stateful Model Context Protocol...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/21/fluid-sinapis-intelligent-cloud-native-cache-management/">Fluid-Sinapis: Intelligent cloud native cache management</a></strong><br />
+  摘要：Fluid is a cloud-native, distributed elastic cache acceleration framework. It caches data from remote storage into the local Kubernetes cluster and provides unified orchestration and management of cache resources, improving applications&#8217; data access performance. As Fluid...</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/">Kubernetes v1.38: kubectl user preferences (kuberc) are now stable</a></strong><br />
+  摘要：Kubernetes has always been rather strict when it comes to backwards compatibility. You can read about it in the version skew policy or in the deprecation policy . On the one hand, this strong guarantee ensures that our users can always rely on kubectl's behavior to be consistent across versions. At the same time, this puts a lot of pressure on the kubectl maintainers to ensure that this statement remains true. Unfortunately, sometimes this means not being able to introduce breaking changes, even when they would protect users from unintentional deletions. kuberc solves this by letting each user opt into safer behavior, without breaking anyone else's scripts. That's why, on behalf of Kubernetes SIG CLI, I'm excited to announce that kubectl user preferences ( kuberc ) are graduating to stable…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/15/sorona-statement/">Joint Statement on sorona.xyz and Vulnerability Disclosures</a></strong><br />
+  摘要：What Happened On December 10, we learned that a website called sorona.xyz was presenting itself as a channel for the disclosure of Kubernetes and etcd vulnerabilities and providing a bug bounty for those vulnerabilities. They were subsequently contacted and asked to delist both. The only authorized avenues for reporting a vulnerability in Kubernetes are via email to the Security Response Committee or through HackerOne . The only authorized avenue for reporting a vulnerability in etcd is via the Security Vulnerability Reporting form on GitHub. The Security Response Committee is the only CVE Numbering Authority (CNA) for both projects. The Problem The fundamental problem with Sorona’s program is lack of consent. To help someone, they have to want your help and participate with you in whateve…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
