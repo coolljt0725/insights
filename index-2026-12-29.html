@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-29</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-29</h1>
+      <span class="meta">2026-12-29 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-29</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.stratosphereips.org/blog/2026/12/26/hunting-for-the-worm">The recovery of the Morris Worm's original source code, after 38 years</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.magnolia-ca.eu/signer/">Using Merkle trees as a final line of defense (and a challenge!)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/">Linux man-pages are no longer maintained due to lack of funding</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.17672">ReFlex: Verifying Real-World Distributed Systems in Rust through Refinement</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://sporks.space/2026/12/28/why-you-cant-just-run-a-newer-os-on-your-phone-or-device-trees-considered-harmful/">Why you can't just run a newer OS on your phone (or: Device trees considered harmful)</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://events.ccc.de/congress/2026/hub/en/event/lobsters-meetup/">40c3 lobste.rs meetup</a></strong><br />
+  摘要：Since it seems a few community members are present on 40C3, we've created a self-organized session for a meetup on day 3 between 13:30 and 15:00 at the Milliways Dome (registration in the schedule ongoing). I will be hanging around there, probably with some self-made lobste.rs sign. See you there &amp; I hope it doesn't produce too many conflicts! Comments</p>
+</li>
+<li>
+<p><strong><a href="https://media.ccc.de/v/40c3-3595-jucheware-inside-the-everyday-software-of-north-korean-it-workers">Jucheware: Inside the Everyday Software of North Korean IT Workers [Video]</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.openssh.org/releasenotes.html">OpenSSH: 10.7</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mail-index.netbsd.org/pkgsrc-users/2026/12/26/msg043966.html">Ho-ho-ho, it's a new pkgsrc (2026Q4) branch</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://media.ccc.de/v/40c3-2813-youre-telling-me-a-qr-coded-this">youre telling me a QR coded this?</a></strong><br />
+  摘要：By @rebane2001 Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html">Insecure RSA Keys in China's Passport-issuing certificates</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.undeadly.org/cgi?action=article;sid=20261227194742">Game of Trees moves into OpenBSD base, port removed</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/ylovdt/what_are_you_doing_this_week">What are you doing this week?</a></strong><br />
+  摘要：What are you doing this week? Feel free to share! Keep in mind it’s OK to do nothing at all, too.</p>
+</li>
+<li>
+<p><strong><a href="https://epbarger.github.io/electronics/2026/08/25/game-boy-fm-radio-cartridge.html">FM Radio Cartridge for Game Boy</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://chronicles.mad-scientist.club/tales/xxx/">30 years on Linux, and where I'm going from there</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x%40devuan/">Linux man-pages are no longer maintained due to lack of funding</a></strong><br />
+  摘要：Linux man-pages are no longer maintained due to lack of funding</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/JonasKruckenberg/k23">K23: Experimental WASM Microkernel Operating System</a></strong><br />
+  摘要：K23: Experimental WASM Microkernel Operating System</p>
+</li>
+<li>
+<p><strong><a href="https://informationaldemocracy.substack.com/p/dismantling-maxos-for-democracy">Audrey Tang on the operating system beneath the public sphere</a></strong><br />
+  摘要：Audrey Tang on the operating system beneath the public sphere</p>
+</li>
+<li>
+<p><strong><a href="https://kernelvania.alt-qq.com/">Show HN: Kernelvania – A Linux Kernel 2D Platformer</a></strong><br />
+  摘要：In Kernelvania you will play as INIT, CACHE and ROOT. Today the game has 101 visible levels. That&#x27;s probably not enough, but it will surely take you a while to finish. You&#x27;ll start the game at &#x2F;proc&#x2F;1&#x2F; and continue until &#x2F;proc&#x2F;101. There&#x27;s also four secret levels that you could find, by accident, or with intent. I can enjoy it, can you? Is it just a game, or is it more? These days gamifying learning isn&#x27;t all bad, takes a bit of work still, but the tools are clearly evolving in breakneck speeds. This is my take on gamifying learnings around the Linux Kernel. I mostly used the recent gpt-6.3-astra model while creating this game. There are things I&#x27;m happy about and won&#x27;t change. And, there&#x27;s things I&#x27;m not happy about that I w…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/">Linux man-pages are no longer maintained due to lack of funding</a></strong><br />
+  摘要：Linux man-pages are no longer maintained due to lack of funding</p>
+</li>
+<li>
+<p><strong><a href="https://blog.radix63.dk/posts/router-out-of-memory/">The Linux router that ran out of memory without leaking buffers</a></strong><br />
+  摘要：The Linux router that ran out of memory without leaking buffers</p>
+</li>
+<li>
+<p><strong><a href="https://kuanyui.github.io/qkiss/">Show HN: QKiSS – Relive the digital paper dolls of the 1990s on modern systems</a></strong><br />
+  摘要：KiSS (Kisekae Set System) is a format of digital paper dolls originated from Japanese anime&#x2F;manga otaku subculture and personal computer (PC-98) enthusiasts community in the 1990s. In 2024, when I felt like revisiting those KiSS files, I found that all the native KiSS viewers on Linux stopped working. After struggling with them, at last, I decided to write one for my self with Qt 6&#x2F;C++ 20 from the scratch, as a real-world practice of C++. And I decided that this must be a handy and aesthetic one -- as a perfectionist, I basically craft this project like a work of art. The development of QKiSS is more interesting than I&#x27;ve expected, includes but not limits to: write a parser for a palette-based image format older than me, implement a interpreter of a script language, learn th…</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/vahmoh/Veda">Veda: The First AI Native Operating System Released v0.2.0</a></strong><br />
+  摘要：Veda: The First AI Native Operating System Released v0.2.0</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/orhun/ratspace/releases/tag/v0.5.0">Ratspace 0.5: Persistent Linux/Wayland Desktops over SSH and P2P</a></strong><br />
+  摘要：Ratspace 0.5: Persistent Linux/Wayland Desktops over SSH and P2P</p>
+</li>
+<li>
+<p><strong><a href="https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html">Backdoor in Debian Linux</a></strong><br />
+  摘要：Backdoor in Debian Linux</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51083728">Ask HN: Will AI make operating system moats weaker</a></strong><br />
+  摘要：Will we see Land Rovers with better UI&#x2F;UX and Android phones running iOS equivalent software for better or for worse.</p>
+</li>
+<li>
+<p><strong><a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/">Earendil releases Pi Roam, an open source agentic operating system</a></strong><br />
+  摘要：Earendil releases Pi Roam, an open source agentic operating system</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-USB">USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The "Gadget Driver Mess"</a></strong><br />
+  摘要：Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Staging">Linux Staging Area's Future Unknown With Running Out Of Low-Hanging Fruit</a></strong><br />
+  摘要：The Linux kernel's staging area with the drivers/staging/ directory has long been where drivers still being reworked and cleaned-up live until being ready to being promoted to the appropriate Linux kernel subsystem. Or in some instances, live in staging until ultimately being removed for lack of development activity. But the Linux kernel staging area has begun running out of "low-hanging fruit" that now calls into question the future of the staging area...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/apple-m6-macos-linux">Linux Performance Very Competitive To macOS On Apple M6 With Aurora Silicon</a></strong><br />
+  摘要：Released last week was the Aurora Silicon Beta with Apple M1 to M6 coverage as quite an AI engineering feat. While Asahi Linux is only supporting M3 and older and Gravity Linux rolled out M4 support earlier in December, the Aurora Silicon Linux distribution is in beta with not only M4 but also M5 and M6 Apple hardware support. Last week I provided a look at running Aurora Silicon on the Apple M6 Mac Mini while in this article are our first benchmarks of the Apple M6 on Linux.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/OpenSSH-10.7-Released">OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports</a></strong><br />
+  摘要：OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-DRM-Graphics">The Many Great Graphics Driver Additions In Linux 7.5 From RDNA5 To Crescent Island</a></strong><br />
+  摘要：The Linux 7.5 DRM changes were merged last week and as usual the Direct Rendering Manager updates for the kernel graphics drivers and AI/NPU hardware are quite heavy...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Init-SMP-Half-Microsoft">Microsoft Engineer Nearly Halves Linux's SMP Init Time With 3 Lines Of Code</a></strong><br />
+  摘要：A few days ago I wrote about a Microsoft engineer optimizing the Linux boot process for many-core systems. That yielded some nice speed-ups for the smp_init() time for the kernel function bringing up secondary CPU cores during the system boot process. Another recently merged patch is nearly halving that SMP init time, again thanks to Microsoft...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AV2-Vulkan">AV2 Decoder Being Written In Rust With Vulkan Compute Shaders</a></strong><br />
+  摘要：It will still be a while before seeing native AV2 GPU-accelerated video decoding with the AV2 v1.0 specification having just been finalized earlier this year, but there is now an open-source project working on AV2 decoding using Vulkan compute shaders...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-LoongArch">LoongArch Sees New BPF JIT Features &amp; Other Improvements For Linux 7.5</a></strong><br />
+  摘要：China's LoongArch CPU architecture support continues being improved upon within the mainline Linux kernel. One of my Linux hardware testing highlights this year was finally being able to try out LoongArch CPUs in the form of the Loongson 3B6000 and that worked out fairly well. Since then the Linux LoongArch support continues to improve and will re-visit those benchmarks soon...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-F2FS">F2FS Enables Sub-Page Block Size Support + Other Enhancements For Linux 7.5</a></strong><br />
+  摘要：The Flash-Friendly file-System (F2FS) updates have been submitted for the Linux 7.5 kernel...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-generated-ci-checks/">Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight.</a></strong><br />
+  摘要：Claude Code creator Boris Cherny prompted Claude to review a project&#8217;s entire bug history and to write CI checks that The post Claude Code’s creator asked AI to prevent 90% of past bugs. It got to 40% overnight. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/openssh-ai-vulnerability-scanner/">OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI</a></strong><br />
+  摘要：In the nearly three months since OpenSSH 10.6 came out, the project&#8217;s maintainers say they&#8217;ve committed more changes to the The post OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/human-code-review-2027/">Human code review may not survive 2027</a></strong><br />
+  摘要：AI agents now write code faster than people can read it. Engineering leaders expect automated checks to take over, leaving humans to decide what's worth building. The post Human code review may not survive 2027 appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/agentic-ai-security-data/">The biggest barrier to agentic AI will be security data, not intelligence</a></strong><br />
+  摘要：For cybersecurity teams building an agentic SOC, Hydrolix Field CISO Matteo Rebeschini says success in 2027 depends on what AI agents can access, not how sophisticated their models are. The post The biggest barrier to agentic AI will be security data, not intelligence appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/deepmind-security-oversight-agent/">Google monitored 30 million AI coding agent actions — here’s what it caught</a></strong><br />
+  摘要：Google&#8217;s security oversight agent cut successful attacks by 75% compared with an AI-only monitor in adversarial testing. While cleaning up The post Google monitored 30 million AI coding agent actions — here&#8217;s what it caught appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/">Trump's attempts to prop up coal aren't working</a></strong><br />
+  摘要：Coal is down over 6% from a year ago, with wind and solar still expanding.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/">Scientists turned fish cells into lasers</a></strong><br />
+  摘要：No word on whether the fish were ill-tempered, before or after the lasers.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/">Why zombie-ant corpses linger longer</a></strong><br />
+  摘要：Infected ant cadavers lasted months longer than other infected arthropod remains.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/">Big scientific publisher down for five days due to cybersecurity incident</a></strong><br />
+  摘要：So far, no details on what's gone wrong, or schedule for restoring access.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/pigeons-in-mo-cap-gear-show-how-attention-spreads-predator-alerts/">Pigeons in mo-cap gear show how attention spreads predator alerts</a></strong><br />
+  摘要：Awareness of predators seems to spread like a contagion through gaze networks.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/">2026 was the year that AI changed security forever</a></strong><br />
+  摘要：The good, the bad, and the hype of AI's role in today's security regimens.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/tv-technica-our-picks-for-best-2026-shows/">TV Technica: Our picks for best 2026 shows</a></strong><br />
+  摘要：Streaming television still reigns supreme, with Netflix and Prime Video dominating this year's selection.</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116771/">A pause for man-pages maintenance</a></strong><br />
+  摘要：Alejandro Colomar, the maintainer of the Linux man pages (among other things), has let it be known that support for this work has dried up. I'm sorry, but I cannot sustain this work economically any more, and will temporarily and indefinitely stop working on both the Linux man-pages project and the shadow project. Hopefully some new support will come along and that important work can continue.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114754/">[$] File descriptors with strings attached</a></strong><br />
+  摘要：A process that possesses a file descriptor can normally read from or write to it, depending on how the file was opened. But holding a file descriptor also enables a wide range of other actions, including reopening it with different access modes, ioctl() calls, rebinding sockets, and more. When file descriptors are passed from one process to another, the process that creates the descriptor may not trust the recipient with all of those capabilities. Josef Bacik has put together a proposed mechanism that allows the holder of a file descriptor to attach "seals" that restrict the actions that can be performed on that descriptor.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116736/">OpenSSH 10.7 released</a></strong><br />
+  摘要：OpenSSH 10.7 has been released with " an unprecedented number of bug fixes ". This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately practical and to accelerate deprecation of classical algorithms, starting with those with the least security margin. The list of changes is long and includes some new cryptographic algorithms, along with lots of fixes and general tightening of security.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116733/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), Slackware (bind, floppy, lz4, nethack, and stunnel), SUSE (avahi, ca-certificates-mozilla…</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116771/">A pause for man-pages maintenance</a></strong><br />
+  摘要：Alejandro Colomar, the maintainer of the Linux man pages (among other things), has let it be known that support for this work has dried up. I'm sorry, but I cannot sustain this work economically any more, and will temporarily and indefinitely stop working on both the Linux man-pages project and the shadow project. Hopefully some new support will come along and that important work can continue.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114754/">[$] File descriptors with strings attached</a></strong><br />
+  摘要：A process that possesses a file descriptor can normally read from or write to it, depending on how the file was opened. But holding a file descriptor also enables a wide range of other actions, including reopening it with different access modes, ioctl() calls, rebinding sockets, and more. When file descriptors are passed from one process to another, the process that creates the descriptor may not trust the recipient with all of those capabilities. Josef Bacik has put together a proposed mechanism that allows the holder of a file descriptor to attach "seals" that restrict the actions that can be performed on that descriptor.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116736/">OpenSSH 10.7 released</a></strong><br />
+  摘要：OpenSSH 10.7 has been released with " an unprecedented number of bug fixes ". This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately practical and to accelerate deprecation of classical algorithms, starting with those with the least security margin. The list of changes is long and includes some new cryptographic algorithms, along with lots of fixes and general tightening of security.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116733/">Security updates for Monday</a></strong><br />
+  摘要：Security updates have been issued by AlmaLinux (valkey), Debian (connman, docker.io, emacs, freeradius, ntfs-3g, and ruby-rack), Fedora (cloud-init, condor, dotnet11.0, erlang, fontforge, forgejo, geany, heimdal, helm, hplip, libspf2, nodejs26, patch, perl-CPAN, perl-Crypt-JWT, perl-CryptX, perl-Template-Toolkit, perl-Text-JSCalendar, perl-Text-JSContact, perl-Text-VCardFast, prusa-slicer, python-discovery, python-linkify-it-py, python-python-multipart, python-python-sbom-backend, python3.16, rabbitmq-server, spamassassin, sstp-client, and suricata), Mageia (eog, hostapd, wpa_supplicant, libgsf, libtomcrypt, memcached, spamassassin, spamassassin-rules, and virtualbox, virtualbox-kvm, kmod-virtualbox), Slackware (bind, floppy, lz4, nethack, and stunnel), SUSE (avahi, ca-certificates-mozilla…</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/28/policy-as-code-for-multi-tenant-ai-inference-with-kyverno-and-the-gateway-api/">Policy as code for multi-tenant AI inference with Kyverno and the Gateway API</a></strong><br />
+  摘要：Platform teams run AI models on shared Kubernetes clusters. With the Gateway API Inference Extension, a team routes traffic to a model the same way it routes traffic to any other backend: an HTTPRoute points at...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/22/kubecon-cloudnativecon-north-america-2026-observability-notes-from-a-13000-kilometer-journey-to-salt-lake-city/">KubeCon + CloudNativeCon North America 2026: Observability notes from a 13,000-Kilometer journey to Salt Lake City</a></strong><br />
+  摘要：Team tracks to Salt Lake City KubeCon + CloudNativeCon North America 2026 brought the community back to Salt Lake City. It was my first trip to North America, and after a 15-hour flight, I joined my...</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/">Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)</a></strong><br />
+  摘要：A seccomp profile restricts which system calls a container can make. Kubernetes v1.38 lets a Pod pull its seccomp profile from an OCI registry, the same way it pulls its container images. With the alpha SecurityProfileOCI feature gate enabled, you set the type of the seccompProfile to OCI and point oci.ref at a profile that you published to a registry. The container runtime merges the pulled profile with a base profile on the node, so a profile from a registry can make a workload stricter, but never looser. The feature needs support in the container runtime. CRI-O supports it starting with v1.38, and containerd support is in progress (see container runtime support ). Why pull seccomp profiles from a registry? A Localhost seccomp profile has to exist as a file on every node that might run t…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/">Kubernetes v1.38: The Lotus of the Heart</a></strong><br />
+  摘要：Editors: Aaron Braundmeier, Arsh Sharma, Kirti Goyal, Omar Nasser, Sayan Chowdhury, Urvashi Choubey Similar to previous releases, the release of Kubernetes v1.38 introduces new Stable, Beta, and Alpha features. The consistent delivery of high-quality releases underscores the strength of our development cycle and the vibrant support from our community. This release consists of 69 enhancements. Of those enhancements, 12 have graduated to Stable, 28 have graduated to Beta, and 29 are entering Alpha. Release theme and logo 2026 dawned under the clear spring skies of ハル (Haru) (v1.36) and wound its way up the Himalayan trails of Garhwal (v1.37). Now, as the year comes to a close, we come down from the peaks to still water, where the Hridaya Kamalam, the Lotus of the Heart, blooms. Inspired by t…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/16/ipvs-removal/">Scheduling the removal of the kube-proxy IPVS backend</a></strong><br />
+  摘要：The ipvs backend for kube-proxy was an experiment in providing a service proxy implementation with better performance than the iptables backend. While it succeeded in that goal, the kernel IPVS API has turned out to be a bad match for the Kubernetes Services API, and the ipvs backend was never able to implement all of the edge cases of Kubernetes Service functionality correctly. In Kubernetes 1.29, the project introduced the nftables backend for kube-proxy, which became GA in 1.33. Part of the plan behind adding the nftables backend was the idea that it would eventually replace both the iptables and ipvs backends. Because the ipvs backend in particular is complex, not 100% feature complete, and architecturally quite different from the other two backends (and thus more work to maintain), Ku…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/29/sig-arch-ai-conformance-2026/">From Working Group to SIG Architecture: spotlight on AI Conformance</a></strong><br />
+  摘要：In this SIG Architecture spotlight we talked with Janet Kuo (Google) and Yuan Tang (TensorScale AI) about the journey of AI Conformance in Kubernetes, from the initial Working Group to the integration SIG Architecture as a subproject. Introductions Frederico Muñoz and Kirti Goyal (FK): Hi Janet, Yuan, and thank you for the opportunity to learn a bit more about AI Conformance. Can you tell us a bit about yourselves and how you got involved in Kubernetes? Janet Kuo : I'm a Senior Staff Software Engineer at Google and have been a Kubernetes maintainer since 2015, joining the community just as we were racing toward the 1.0 launch. I started my journey writing the core workload controllers that standardized how applications are orchestrated on Kubernetes. Today, I lead SIG Apps as a Co-chair &amp;a…</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/serving-trillions-tokens-week-red-hat-ai">Serving trillions of tokens a week: Building, deploying, and managing a distributed inference platform with Red Hat AI</a></strong><br />
+  摘要：As enterprises look for ways to contain rising inference bills, Red Hat Global Engineering cut our effective token spend by 40% to 70% by serving open-weight models on our own Red Hat AI platform. Curvebender—a self-managed Engineering Model-as-a-Service (EnMaaS) platform managed in partnership with IBM Research—uses Praxis AI gateway to give engineers a single key to access both commercial and open-weight models, and llm-d to serve the platform’s self-hosted models at scale. Just 4 weeks after we published that article, the platform handled nearly a trillion tokens in 3 days, growing o</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/when-hardware-lead-times-stall-your-roadmap-how-red-hat-openshift-cloud-services-keep-projects-moving">How hybrid cloud helps overcome hardware procurement delays</a></strong><br />
+  摘要：Do you have projects blocked by hardware lead times or refresh delays?If the answer is yes, you are not alone. The explosive boom in AI has triggered global hardware shortages, leaving IT leaders facing volatile pricing and procurement timelines measured in months, not weeks. In many channels, server RAM lead times have stretched beyond 40 weeks. Commercial server list prices climbed roughly 15–20% in early 2026 as memory and flash claimed a larger share of the bill of materials. Analysts describe elevated pressure lasting well into the future.When server shipments slip from weeks to quarter</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
