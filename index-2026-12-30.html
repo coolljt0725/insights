@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-30</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-30</h1>
+      <span class="meta">2026-12-30 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-30</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.LG)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41475">Training Deep Networks as Teams of Reinforcement Learning Agents</a></strong><br />
+  摘要：arXiv:2612.41475v1 Announce Type: new Abstract: Backpropagation powers modern deep learning, yet it requires a separate backward pass through differentiable activations, leaving biologically motivated rules behind at scale. Prior work introduced Weight Maximization (WM), a local, backward-phase-free alternative that treats each stochastic binary neuron as a reinforcement-learning (RL) agent rewarded for increasing its outgoing weights. However, it has been shown to work only with two hidden layers on toy RL tasks, and suffers from stability issues when scaling to deeper networks. We propose Adaptive Noise Control (ANC), a local mechanism that stabilizes WM for deep networks by regulating the output variance of each neuron, preventing variance from compounding across layers. Our experiments…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41513">JETO: Joint Estimation of Treatment Assignment and Outcomes for Heterogeneous Treatment Effect Analysis</a></strong><br />
+  摘要：arXiv:2612.41513v1 Announce Type: new Abstract: Heterogeneous treatment effect estimation seeks to characterize how the effect of a treatment varies across individuals with different covariates, despite only one potential outcome being observed for each unit. Classical methods primarily target the conditional average treatment effect, providing a point estimate of treatment benefit. Generative modeling of p(Y | X,W) extends this view to treatment- specific outcome distributions, but leaves the treatment assignment mechanism outside the generative target and does not explicitly capture structure shared between propensity and outcomes. We propose JETO, which learns the joint conditional distribution p(Y,W | X) with conditional Flow Matching, providing a treatment effect estimate, treatment-s…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41519">GSAC: Guided Soft Actor Critic using Heterogeneous Demonstrations</a></strong><br />
+  摘要：arXiv:2612.41519v1 Announce Type: new Abstract: Reinforcement learning (RL) has shown considerable success in a wide range of decision-making problems, yet it often suffers from slow learning and sample inefficiency. Learning from demonstrations can alleviate these limitations by incorporating knowledge from other agents into the learning process. However, most existing approaches assume that demonstrations are collected from agents performing the same task as the learning agent, even when their level of expertise varies. Obtaining such demonstrations can be costly, time-consuming, or even infeasible for complex tasks. In contrast, humans can learn from the experiences of others even when their goals differ. Inspired by this ability, we propose Guided Soft Actor-Critic (GSAC), a reinforcem…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41525">Back to State: Explicit Physical State World Models for Continuous Control</a></strong><br />
+  摘要：arXiv:2612.41525v1 Announce Type: new Abstract: Temporal difference learning for model predictive control (TD-MPC) and its recent variants achieve strong continuous control performance by learning task-oriented latent dynamics and performing short-horizon planning entirely in latent space. For state-based control, however, this removes the physical semantics from imagined trajectories and makes physical state predictions unavailable for deployment-time objectives. Prior work has attempted to recover explicit state predictions from latent world models, but reconstruction-based approaches can suffer substantial performance degradation on challenging high-dimensional continuous control tasks. In this work, we introduce State TD-MPC (S-TD-MPC), which directly propagates the normalized physical…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41547">What Does Straight-Through SGD Converge To? Rounded Activations and Quantized Weights</a></strong><br />
+  摘要：arXiv:2612.41547v1 Announce Type: new Abstract: Networks with few-bit weights and activations are cheap to run but hard to train, because the derivative of rounding is zero almost everywhere. The standard remedy is the straight-through estimator (STE), a deliberate fiction in which the forward pass rounds and the backward pass ignores the rounding. Although the STE has trained one-bit language models, its steps do not follow the gradient of the loss, and standard theory does not say where training ends. We aim to answer this question for stochastic gradient descent, and the answer depends on whether the error can vanish. If activations and outputs are rounded and the targets lie on the output grid, wide deep networks reach exactly zero training loss from a random start at a geometric rate,…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41557">Wide Sparse Networks at the Speed of Narrow Dense Ones: N:M Activation and Weight Sparsity for Off-Policy Reinforcement Learning</a></strong><br />
+  摘要：arXiv:2612.41557v1 Announce Type: new Abstract: Off-policy agents accumulate dormant units during training. In TD3 on six MuJoCo tasks, 57% of the units of a dense 1024-unit network and about half of the second-layer units of the standard 256-unit network end training active. With N:M weights from the start, more activations stay positive, a sign of preserved plasticity, but dormant units remain about as common. We remove them instead of reviving them. Batch-shared N:M neuron masks keep the N most active of every M units, and transposable N:M weight masks sparsify the resulting compact block. Measured in wall-clock time on one CPU core, a masked network trains at the cost of a dense network of its live width. With a fixed 4:8 level, a 512-unit network trains half the parameters of dense 25…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41559">HeadPoseFormer: A Compact Motion-Token Transformer for Low-Latency Head-Pose Prediction on XR Edge Devices</a></strong><br />
+  摘要：arXiv:2612.41559v1 Announce Type: new Abstract: Extended-reality (XR) headsets must predict head orientation to hide motion-to-photon latency. We present HeadPoseFormer, a compact transformer that predicts orientation 200 ms ahead for unseen users in the 9th Activity and Behavior Computing (ABC) Challenge. The challenge gives up to 400 past quaternions at 100 Hz, and HeadPoseFormer uses only the latest 100 (1 s). We propose motion features comprising head-frame angular velocity and tilt, which do not depend on the user's facing direction (yaw). In the 200-sample variant, these features reduce error by 11.1% compared with raw quaternions. A convolution block then groups the features into 19 tokens of 50 ms each, which a transformer encodes. Rather than predicting future poses directly, the …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41589">A Reliable Reading of LLMs' Internal Representation of Code Correctness</a></strong><br />
+  摘要：arXiv:2612.41589v1 Announce Type: new Abstract: Large language models (LLMs) encode information about the correctness of code in their hidden states, and this information can be read out along a linear direction. The existing reading method extracts such a direction at every layer and keeps the single layer that performs best on a small set of labeled validation tasks. Because labeled programs are costly, this choice is made from a few dozen tasks, so the selected layer and the resulting reading change with the tasks that happen to be labeled, and the reading gives no indication of this uncertainty. We propose Bayesian Linear Artificial Tomography (BayesLAT), which fits a Bayesian model to the scores of every layer and combines the layers by Bayesian model averaging, yielding a probability…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41595">The Variance of Cross-Validation in the Proportional Regime: Exact Laws and Critical Learners</a></strong><br />
+  摘要：arXiv:2612.41595v1 Announce Type: new Abstract: The usual standard error of K-fold cross-validation treats the n held-out losses as independent. They are not: losses in different folds are coupled through shared training points. When the effective number of parameters is proportional to n, this can change the variance at leading order. We compute the change. For smooth convex losses and isotropic Gaussian designs the excess variance is a squared sensitivity times an amplification factor, as in a subcritical branching process. For unpenalised absolute and quantile losses with Gaussian data the process is critical: under squared evaluation the excess has a limit as n -&gt; infinity for each fixed K, and these limits grow like K^(1/3). Every learner obeys a sharp bound of order K. For ridge with…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41608">Should SFT Prefer the Familiar? Diversity Collapse and Recovery via Model Merging</a></strong><br />
+  摘要：arXiv:2612.41608v1 Announce Type: new Abstract: Supervised fine-tuning (SFT) is widely used for downstream adaptation and often serves as initialization for further reinforcement learning (RL). Recently, several methods have improved SFT by upweighting tokens that are already familiar to the current policy. Some approaches such as DFT prioritize high-probability tokens within external data, while some approaches train on self-generated trajectories, which naturally contain tokens that are familiar to the current model. Although these methods have good post-SFT performance, we empirically find that preferring familiar tokens in SFT can substantially reduce policy diversity and lead to worse subsequent RL performance. We further show theoretically that such methods create a self-reinforcing …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41614">Transformation Paths in Residual Networks and Neural Flows</a></strong><br />
+  摘要：arXiv:2612.41614v1 Announce Type: new Abstract: A residual layer and an Euler step in a neural flow both add a displacement to the current state. An extra step can introduce a new transformation or follow the same dynamics more closely. We study these two uses of depth by asking a single network, called repeatedly, to reproduce the maps from inputs to states at every depth of a residual network. For $L$ layers generated by bounded, compactly supported fields in dimension $d$ that are Lipschitz in time with spatial regularity $s\in{1,2}$, the optimal worst-case description length for uniform path error $\varepsilon$ on sufficiently fine dyadic grids scales as $\varepsilon^{-\beta}$ up to logarithmic factors, where $\beta=\max{d/s,(1+d/s)/2}$. Our shared ReLU network advances from the cu…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41630">Can One Contract Teach a Switch? Contract-Conditioned Preference Training, and How Evaluations Manufacture Switches</a></strong><br />
+  摘要：arXiv:2612.41630v1 Announce Type: new Abstract: A deployer who rewrites a safety contract in the system message expects a contract-conditioned model to change its behavior. We show when preference training can deliver that switch. When each contract has its own parameters, a contract-conditioned preference loss splits into one term per contract. Training on one contract then leaves the switch between two unseen contracts unsupervised: it can move only through parameters the contracts share. On Llama-3.1-8B, two contracts per request open a large switch on the trained contract pair (judge gap +0.51), while one contract at matched steps opens almost none. We then show that our own earlier evaluation itself made most of the switches it reported for one-contract models. Loading each model with…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41639">Tarot: Optimizing RL Post-Training with Predictive Filter and Group-Utility-Aware Scheduler</a></strong><br />
+  摘要：arXiv:2612.41639v1 Announce Type: new Abstract: Large Language Models (LLMs) are post-trained with Reinforcement Learning (RL) to improve their performance on specific tasks. In group-based RL methods, rollout generates multiple trajectories per prompt, forming a group; during training, the model learns from differences in the rewards among trajectories in the same group. Prior systems reduce the time to complete a trajectory or a group, but groups where all trajectories succeed or all fail teach the model nothing. Post-training systems discard such groups after rollout, yet generating them costs as much as generating any other group. We present Tarot, a set of plugins to the rollout system that reduce wasted rollout work and improve post-training goodput. Tarot uses the initial trajectori…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41648">The Convex Hull of Scalar Softmax Attention</a></strong><br />
+  摘要：arXiv:2612.41648v1 Announce Type: new Abstract: Which attention tables can be represented by mixtures of scalar softmax heads? We answer this for a fixed input, assuming full visibility, no score bias, and convex mixture weights shared across rows. The closed convex hull is a rational polytope generated by tables whose rows are uniform on all keys or on sets from two inclusion chains whose unions are disjoint. Finite-parameter mixtures fill exactly its relative interior. This finite description can fail once the heads are constrained. For two or more queries, fixing the key order makes the hull nonsemialgebraic from eight keys onward, and tying queries to keys does so from four tokens onward. We also determine when a sublinear number of heads suffices. At any fixed mean row total variation…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.41663">Robust Bayesian-Informed Predict-Update Neural Filtering for Nonlinear Systems under Imperfect Dynamics</a></strong><br />
+  摘要：arXiv:2612.41663v1 Announce Type: new Abstract: State estimation for real-world nonlinear systems is challenging when the system dynamics are imperfectly modeled and only limited reference trajectories are available. To address these challenges, we propose a robust prediction-update neural filtering framework (PUNF) grounded in Bayesian estimation theory. By explicitly decomposing the filtering process into prior prediction and posterior update, PUNF assigns each network a clear probabilistic role, thereby improving the interpretability of the filtering architecture. From a maximum a posteriori estimation perspective, we derive a hybrid loss that combines observation-likelihood and Chapman-Kolmogorov consistency terms with optional reference trajectory supervision. For imperfect dynamics, …</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.tomshardware.com/software/programming/gpu-accelerated-c-compiler-produces-a-linux-kernel-49x-faster-than-an-epyc-cpu-with-only-an-rtx-3090-experimental-effort-yields-impressive-results-but-currently-produces-in-slower-binaries">RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU</a></strong><br />
+  摘要：RTX 3090 compiles 1.46M lines of Linux kernel code 49x faster than an AMD CPU</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51112642">What's AI going to annihilate next? Your Christmas break</a></strong><br />
+  摘要：For software engineers, this might be one of the last Christmases where you can reasonably expect to take a couple of weeks off. Operating with a skeleton crew used to be feasible for a week or two. But look at all of the companies that have been hacked during this holiday period! Attackers don&#x27;t care that you want to spend time with your family. All they see is that defenses are weakened. And remember, the interconnectedness of things means that even if your systems are relatively secure, the systems of your vendors or supply chain might not be, and that means you might be dragging your keister out of bed anyway to deal with the fires. I know I will be advocating for my own engineering org to be better staffed next holiday season. The days of regularly taking time off at the end of t…</p>
+</li>
+<li>
+<p><strong><a href="https://www.gizmoweek.com/gpu-c-compiler/">Gpucc: The GPU C Compiler That Builds a Linux Kernel in Under a Second</a></strong><br />
+  摘要：Gpucc: The GPU C Compiler That Builds a Linux Kernel in Under a Second</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/doc/html/next/process/coding-assistants.html">Linux Kernel guidelines for AI-assisted contributions</a></strong><br />
+  摘要：Linux Kernel guidelines for AI-assisted contributions</p>
+</li>
+<li>
+<p><strong><a href="https://agus.red/ConfusedTCP">ConfusedTCP – Linux TCP remote kernel memory corruption bug in default config</a></strong><br />
+  摘要：ConfusedTCP – Linux TCP remote kernel memory corruption bug in default config</p>
+</li>
+<li>
+<p><strong><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">ConfusedTCP: Linux remote kernel memory corruption on default configuration</a></strong><br />
+  摘要：ConfusedTCP: Linux remote kernel memory corruption on default configuration</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/Zyme-Research/ZymeOS">Show HN: ZymeOS – an image collage operating system</a></strong><br />
+  摘要：ZymeOS is an opinionated Linux distribution, derived from Debian, whose whole purpose is reconfiguring images. The working method is reductive collage: you start from source material and erase, blur, smudge, cut, blend, threshold and recombine.</p>
+</li>
+<li>
+<p><strong><a href="https://labs.davlgd.com/posts/2026-12-29-linux-kernel-gpu-compiler/">Compile the Linux kernel with a GPU? Wait a minute</a></strong><br />
+  摘要：Compile the Linux kernel with a GPU? Wait a minute</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/michidk/browsernetes">Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab</a></strong><br />
+  摘要：Show HN: Browsernetes: k3s in WebAssembly, one Linux node per browser tab</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/hamb1y/nimblechonk">Show HN: Nimblechonk-Mistral 5 Nano, lossless 150/3k TPS d/p, 5070 Ti, 32GB RAM</a></strong><br />
+  摘要：Hi guys! I built nimblechonk, an inference engine which can hit (up to!) 200 tps and 3,400 tps on decode and prefill respectively on my poor consumer hardware consisting of a meager 5070 Ti and 32GB of DDR5. Well, an NVMe SSD and a 9900X too. Did I mention nimblechonk has a Radix-style cache (with NVMe spillover), bringing cache hit rates to 98.4% on continuing turns and 99.8%+ in some cases! This runs on the base MXFP4 weights uploaded by the Mistral team. You may be thinking that I&#x27;m lying, but nimblechonk is for real. It&#x27;s not 1:1 base, but the experts stay native MXFP4, the speculation is lossless, and I use a custom model format called .ncxmodel to store the Mistral weights which increases efficiency. I also cut down VRAM usage by quantizing the Gated DeltaNet dense layers, …</p>
+</li>
+<li>
+<p><strong><a href="https://wccftech.com/nvidias-rtx-3090-compiles-1-46-million-lines-of-linux-kernel-code-in-just-0-57-seconds-nearly-49x-faster-than-amds-epyc-cpu/">Nvidia's RTX 3090 Compiles 1.46M Lines of Linux Kernel Code in Just 0.57s</a></strong><br />
+  摘要：Nvidia's RTX 3090 Compiles 1.46M Lines of Linux Kernel Code in Just 0.57s</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://matthewsanabria.com/posts/leaving-github-personally/">I'm Leaving GitHub, Personally</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.openwall.com/lists/oss-security/2026/12/29/9">oss-security - CVE-2026-157840 "ConfusedTCP": Linux remote kernel memory corruption on default configuration from v3.6 (2012-09-30) to v7.4</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://painfuldiodes.wordpress.com/2026/01/22/beandeck-z80-cyberdeck/">BeanDeck: a Z80 SBC "cyber deck"</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://wakefield.co/research/glibc-local-privilege-escalation">glibc local privilege escalation bug</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://aartaka.me/plaintext-formats.html">Nice Plaintext Formats</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mastodon.online/@YaLTeR/117870110467920545">niri v26.12 released</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://microfox.dev/blog/12-09-btx">How Quake 3 changed my life</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers">The next wave of software innovation will come from removing layers</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/">Unauthorized exfiltration from a testing environment</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://crowdhailer.me/2026-12-29/statically-typed-shell/">Building a statically typed shell</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://foal.neocities.org/post/llm_programming">Why is everyone excited to be unemployed?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html">HTML Cheat Sheet</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/ReactOS-2026-Arbiter">ReactOS Ends 2026 With Big Improvement Toward Booting On Modern Hardware &amp; Driver Fixes</a></strong><br />
+  摘要：The ReactOS project for providing an open-source operating system with Windows software/driver binary compatibility had a pretty successful 2026. This year ReactOS saw SMP progress, initial USB 3.0 support, install and usage on its NTFS driver, a big update to its DirectX stack, and onto running more games and applications like Half-Life 2. In one of the final big merges of 2026, ReactOS saw some significant work land for enhancing its ability to boot on modern hardware and fixing various driver issues...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/linux-graphics-eoy2026">NVIDIA RTX 50 vs. AMD RX 9000 vs. Intel Arc B-Series Linux Performance For EOY2026</a></strong><br />
+  摘要：For those wondering how the latest NVIDIA GeForce RTX 50, AMD Radeon RX 9000 series, and Intel Arc Battlemage graphics cards are competing under Linux with the very latest drivers, here is a year-end look with the newest driver options with all testing atop CachyOS Linux.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-NTFS3">NTFS3 Driver Sees Fixes &amp; New Improvements With Linux 7.5</a></strong><br />
+  摘要：Following the merge request last week for improvements to the modern NTFS kernel driver for Linux 7.5, merged this week are improvements to the existing NTFS3 read/write kernel driver maintained by Paragon Software...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Ur-Project-PGO-LTO">Ur Project Achieving Up To 54% Faster Performance With -O3, PGO + LTO Optimizations</a></strong><br />
+  摘要：Taking shape this year has been a new Linux distribution initiative led by a former Intel Clear Linux architect. That is The Ur Project and its Sandcastle general purpose OS. Similar to the nice performance gains achieved with Intel's former Clear Linux project, The Ur Project is also making extensive use of compiler optimization techniques as they recently outlined in a new blog post...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Zlib-Modernization-LInux-7.5">Zlib Modernization Off To A "Good Start" In Linux 7.5, More Coming In Linux 7.6</a></strong><br />
+  摘要：As covered a few weeks ago on Phoronix, patches have been floating about for updating Zlib's DEFLATE code to advance it beyond its late 1990s state. Yes, the Zlib code in the kernel hadn't been updated in many years but thankfully there's a new maintainer stepping into the role for getting the code updated. The initial updates to Zlib have been merged for Linux 7.5 with more expected to follow in Linux 7.6...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/MuQSS-Linux-7.4-ck2">Con Kolivas Posts New MuQSS Scheduler Patches For The Linux Kernel</a></strong><br />
+  摘要：A big surprise this year was Con Kolivas returning to Linux kernel development in maintaining his various out-of-tree patches. He revived his "-ck" patchset and his work on the MuQSS scheduler that evolved from his former Brain F*** Scheduler initiative. Out for the holidays is an updated -ck patchset with the latest MuQSS scheduler improvements...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-ioremap-vmalloc-vmap">Linux 7.5 Speeding Up IOremap, vmalloc &amp; vmap With Contiguous Memory</a></strong><br />
+  摘要：In addition to the Core MM pull last week introducing MGLRU-FG for better performance, there was another interesting memory management change also benefiting performance for Linux 7.5 that I initially had overlooked...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/vercel-sdk-event-loop/">A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called</a></strong><br />
+  摘要：Vercel has patched a bug in its open source AI SDK that, under certain conditions, permitted a single chat request The post A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/diy-ai-sre-limits/">Should you still roll your own AI SRE?</a></strong><br />
+  摘要：Over the summer, Palo Alto Networks&#8217; Cortex XCOR joined The New Stack podcast to argue that companies should try building The post Should you still roll your own AI SRE? appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/opencode-code-mode-api/">OpenCode 2.7 changes what AI agents can do even when shell access is blocked</a></strong><br />
+  摘要：Anomaly is the company behind an open source AI coding agent called OpenCode, which introduced on Tuesday, a new permission The post OpenCode 2.7 changes what AI agents can do even when shell access is blocked appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/claude-opus-vs-fable/">Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it</a></strong><br />
+  摘要：Last month, I tested Anthropic’s Claude Fable 5.2 against Claude Opus 5.5. They got nearly the same scores, even though The post Claude Opus 5.6 vs. Fable 5.2: Anthropic says Opus is the better coder now, so we tested it appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/opencode-blood-web-framework/">Meet Blood, the new programming language from the company behind OpenCode</a></strong><br />
+  摘要：Blood, Anomaly’s new programming language, now has an experimental web framework that compiles to WebAssembly. The post Meet Blood, the new programming language from the company behind OpenCode appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/future-ide-coding-agents/">What comes after the IDE?</a></strong><br />
+  摘要：Two years ago, AI coding tools were still mostly relegated to autocomplete and a chat pane in an IDE like The post What comes after the IDE? appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/rfk-jr-may-have-exacerbated-partisan-polarization-on-antidepressants/">Politics overrules personal experience: partisanship and antidepressants</a></strong><br />
+  摘要：Reading people info on RFK Jr.'s statements makes an existing polarization worse.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/eggs-survive-13-meter-drop-thanks-to-sponge-soaked-in-hydrogel/">Eggs survive 13-meter drop thanks to sponge soaked in hydrogel</a></strong><br />
+  摘要：Five out of six times, the egg (including the yolk) was still intact after impact.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/health/2026/12/a-look-ahead-at-health-news-to-watch-in-2027-after-a-brutal-year-with-rfk-jr/">A look ahead at health news to watch in 2027 after a brutal year with RFK Jr.</a></strong><br />
+  摘要：There's plenty to look forward to, despite RFK Jr.'s anti-vaccine agenda.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2026/12/film-technica-our-top-picks-for-the-best-films-of-2026/">Film Technica: Our top picks for the best films of 2026</a></strong><br />
+  摘要：Comedy, drama, romcom, biopic, documentary, sci-fi, horror... 2026 gave us a little bit of everything.</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/">Kubernetes v1.38: Scaling API Server Write Throughput by Cutting Allocations</a></strong><br />
+  摘要：Whenever a large Kubernetes cluster slows down, etcd usually takes the blame. This however has not been the case for many years as Kubernetes stopped requesting multi-gigabyte unpaginated reads from etcd . Closing this gap exposed a very different bottleneck. With enough disk performance headroom, etcd is able to sustain very large clusters, while kube-apiserver hits a hard Go garbage collection wall. Updating an object in Kubernetes requires decoding, converting, merging, and encoding the whole object, allocating up to 150× more bytes than the original object size. As a result, even a small update to Pod status can require kube-apiserver to allocate megabytes of data. In large clusters, this easily pushes Go's garbage collector against a contention ceiling and overloads the control plane …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/">Kubernetes v1.38: Per-Pod PID Limits in Alpha</a></strong><br />
+  摘要：Kubernetes v1.38 introduces an Alpha feature that lets individual Pods set their own process ID (PID) limits. This builds on the node-level PID limiting that has been available since Kubernetes 1.14, filling a gap that cluster operators and application developers have felt as workloads have grown more diverse. The problem: one limit fits all Kubernetes nodes have a finite number of process IDs to share among all Pods and system daemons. Since Kubernetes 1.14, cluster administrators can set a per-pod PID budget through the kubelet's podPidsLimit configuration, capping how many PIDs any single Pod can consume on a node. This protects the node from runaway processes and fork bombs. The node-level cap works well as a safety ceiling, but it has a limitation: it applies equally to every Pod on t…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/17/kubernetes-v1-38-workload-aware-scheduling/">Kubernetes v1.38: Workload-Aware Scheduling Core Is Now Beta</a></strong><br />
+  摘要：AI/ML training, batch processing and other distributed workloads need the scheduler to treat a group of Pods as one unit: place all of it or none of it, keep it close together on the network, and preempt it as a whole rather than Pod by Pod. Since Kubernetes v1.35, the Workload-Aware Scheduling (WAS) effort has been building these capabilities into kube-scheduler , one release at a time. In Kubernetes v1.38, topology-aware scheduling and the CompositePodGroup API graduate to Beta. They join gang scheduling and workload-aware preemption, which got there in v1.37, so for the first time the entire WAS core is in Beta. Workload controllers get a common language for these features, too: the building blocks they embed in their own APIs graduate alongside the core, so gang scheduling or a topolog…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/">Kubernetes v1.38 Sneak Peek</a></strong><br />
+  摘要：As we get closer to the release date for Kubernetes v1.38, the project develops and matures, features may be deprecated, removed, or replaced with better ones for the project's overall health. This blog post outlines some of the planned changes for the Kubernetes v1.38 release that the release team feels you should be aware of for the continued maintenance of your Kubernetes environment and keeping up to date with the latest changes. The information listed below is based on the current status of the v1.38 release and may change before the actual release date. Deprecations and removals for Kubernetes v1.38 kubectl: WebSocket opt-out environment variables removed kubectl has used WebSockets instead of SPDY by default for kubectl exec , attach and cp since v1.30, and for kubectl port-forward …</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113887/">[$] In-place memory conversion for confidential VMs</a></strong><br />
+  摘要：Confidential computing&mdash;the use of hardware to keep virtual-machine (VM) memory private from the host&mdash;was a popular topic at KVM Forum 2026, accounting for about a fifth of the talks. This article covers two back-to-back presentations on in-place conversion of memory pages (between private and shared) for confidential VMs, the mechanisms for tracking this state, and the kernel and QEMU work that remains.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116900/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by Debian (condor, imagemagick, mariadb, pound, and xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and wide-dhcpv6), Mageia (libnfs and sudo), Red Hat (container-tools:rhel8 and gvisor-tap-vsock), SUSE (cockpit, cockpit-machines, cosign, distribution, freerdp, frr, google-extension-manager, google-guest-agent, json-glib, kernel, libmodulemd, librelp, libsndfile, libssh, netpbm, openssh, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-tornado6, samba, strongswan, tomcat10, Trento and …</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114481/">[$] LWN.net Weekly Edition for December 24, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113188/">[$] LWN's 2026 retrospective</a></strong><br />
+  摘要：It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to the predictions we made at the beginning of the year and laugh at just how bad they were. It has been an interesting year in general, with a number of significant developments to look back on.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113887/">[$] In-place memory conversion for confidential VMs</a></strong><br />
+  摘要：Confidential computing&mdash;the use of hardware to keep virtual-machine (VM) memory private from the host&mdash;was a popular topic at KVM Forum 2026, accounting for about a fifth of the talks. This article covers two back-to-back presentations on in-place conversion of memory pages (between private and shared) for confidential VMs, the mechanisms for tracking this state, and the kernel and QEMU work that remains.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116900/">Security updates for Tuesday</a></strong><br />
+  摘要：Security updates have been issued by Debian (condor, imagemagick, mariadb, pound, and xen), Fedora (apitrace, atari800, fgrun, FlightGear, FlightGear-Atlas, FlightGear-data, git-credential-oauth, grype, librabbitmq, mingw-glib2, mingw-LibRaw, mingw-qt5-qtbase, mingw-qt6-qtbase, prometheus-podman-exporter, SimGear, and wide-dhcpv6), Mageia (libnfs and sudo), Red Hat (container-tools:rhel8 and gvisor-tap-vsock), SUSE (cockpit, cockpit-machines, cosign, distribution, freerdp, frr, google-extension-manager, google-guest-agent, json-glib, kernel, libmodulemd, librelp, libsndfile, libssh, netpbm, openssh, perl-TimeDate, perl-XML-LibXML, perl-XML-Parser, perl-YAML-Tiny, php8, python-jwcrypto, python-Markdown, python-mistune, python-orjson, python-tornado6, samba, strongswan, tomcat10, Trento and …</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1114481/">[$] LWN.net Weekly Edition for December 24, 2026</a></strong><br />
+  摘要：Inside this week's LWN.net Weekly Edition: Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1113188/">[$] LWN's 2026 retrospective</a></strong><br />
+  摘要：It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to the predictions we made at the beginning of the year and laugh at just how bad they were. It has been an interesting year in general, with a number of significant developments to look back on.</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/29/running-shared-mcp-memory-for-coding-agents-on-kubernetes-stateless-replicas-lease-coordination-and-guardrails/">Running shared MCP memory for coding agents on Kubernetes: Stateless replicas, lease coordination, and guardrails</a></strong><br />
+  摘要：Most teams start with AI coding agents the same way: a local markdown file in the repo, or a single-container Model Context Protocol (MCP) server on a laptop. For one engineer on one repo, that&#8217;s fine....</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/23/fighting-maintainer-fatigue-in-kyverno-automation-first-ai-second-and-an-openshell-sandbox-around-it-all/">Fighting maintainer fatigue in Kyverno: Automation first, AI second, and an OpenShell sandbox around it all</a></strong><br />
+  摘要：AI made writing code cheap, and open source is feeling it: anyone can turn an issue into a pull request in minutes, and projects are seeing a flood of PRs, issues and security reports as a...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/23/remediating-cves-across-the-stack/">Remediating CVEs across the stack</a></strong><br />
+  摘要：Back-to-back CVE announcements bring a stack of work: identify affected components, test the fixes, track upstream releases, and get patches into production. When the vulnerabilities affect different layers of your Kubernetes environments, each update comes with...</p>
+</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-25-2026-red-hat">Friday Five — December 25, 2026 | Red Hat</a></strong><br />
+  摘要：CNBC - Matt Hicks, Red Hat CEO, provides open source security updateRed Hat CEO Matt Hicks tells CNBC how Lightwell, a joint Red Hat and IBM initiative, uses AI to address open source vulnerabilities. He says the effort has fixed flaws in more than 100,000 packages, including over 1,000 previously unknown vulnerabilities. Learn more DevOps.com - Red Hat and IBM remediate more than 1,000 Java vulnerabilities through LightwellRed Hat and IBM report that Lightwell has identified and remediated more than 1,000 previously unknown Java novel vulnerabilities. Mike McGrath, Vice President of Softwar</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/friday-five-december-18-2026-red-hat">Friday Five — December 18, 2026 | Red Hat</a></strong><br />
+  摘要：Red Hat Launches No-Cost Post-Quantum Cryptography Readiness Review, Helping Organizations Assess Emerging Quantum ThreatsRed Hat launched a no-cost Post-Quantum Cryptography Readiness Review through Red Hat Consulting. The global engagement helps organizations inventory cryptographic dependencies, assess readiness across their Red Hat infrastructure, and develop a prioritized migration and upgrade plan for adopting post-quantum cryptography. Learn more Beyond the Quantum Warning: Post-Quantum Readiness with Red HatThis on-demand webinar outlines practical steps for post-quantum readiness: i</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/bring-your-own-model-ibm-bob-red-hat-openshift-ai">Bring your own model to IBM Bob with Red Hat OpenShift AI</a></strong><br />
+  摘要：IBM Bob is an AI-first integrated development environment (IDE) and pair developer that augments your existing workflows and helps you work confidently with real code bases. With IBM Bob self-hosted, you can run IBM Bob as a self-managed deployment on Red Hat OpenShift, backed by a self-hosted model served through Red Hat OpenShift AI and Red Hat AI Inference (both part of the Red Hat AI portfolio).This blog post links you to an end-to-end guide showing exactly how to do this. You’ll also learn the benefits of self-hosting IBM Bob, how OpenShift AI makes it possible, and what the architectur</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/security-starts-cve-why-lightwells-validated-packages-matter">Security starts before the CVE: Why Lightwell’s validated packages matter</a></strong><br />
+  摘要：Imagine a Tuesday morning. Your vulnerability scanner is green. A member of your security team asks a broader question: For this exact library file in production, where did it come from, and how was it built?Many teams can point to the version they requested, but not to consistent evidence of how that binary was produced. The reason comes down to how open source code actually enters enterprise builds. This post looks at that gap and at how Lightwell helps close it with its validated open source packages.How open source code actually enters your buildsFor a developer, adding open source code is</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
