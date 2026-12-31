@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2026-12-31</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2026-12-31</h1>
+      <span class="meta">2026-12-31 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2026-12-31</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.AI)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45468">Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network</a></strong><br />
+  摘要：arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters. We propose to infer the method together with its parameters. A prior-data fitted network is a neural network trained once on simulated decision makers. It receives the answered questions and returns, in a single evaluation, a posterior probability for each of six methods and a distribution over the parameters of each of them. The simulated decision makers answer with noise, and may be indifferent or unable to compare. The next question can be chosen as the most informative about the method or a…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45484">How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System</a></strong><br />
+  摘要：arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited context length, attention degradation, and prohibitive latency and cost. Several work investigated finetuning retrieval models with a large collection of curated tool-use datasets or enriching embedded texts with agent pre-execution traces. However, these solutions are not deployment friendly in practical applications. The current work employs a three-staged, training-free approach that combines semantic search, cross-encoder reranker and LLM selection, all using the off-the-shelf models. The a…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45506">The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents</a></strong><br />
+  摘要：arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One judge serves many agents across business domains, so the SOP is the only business knowledge it has. A run therefore counts as a success only if it followed the SOP. Yet judges are usually validated by how often they agree with benchmark labels, and for procedure benchmarks those labels check only the end state or the final output. In order to close this gap, in this paper we make three contributions. First, we introduce a family of SOP-grounded judges that combine the full SOP with light guidance,…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45519">ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design</a></strong><br />
+  摘要：arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering loss compares the spatial organisation of atomic features in predicted and native ligands across four wavelet scales without introducing trainable parameters. We prove that this loss can distinguish configurations with identical coordinate and pairwise-distance reconstruction errors. For each model, we selected the checkpoint with the lowest diffusion validation loss from a single training run. The selected checkpoints differed in the number of optimiser updates. Each model generated 100 ligands p…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45553">An AI-Augmented Holistic Approach to Building Maintenance</a></strong><br />
+  摘要：arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance routines, assignments, occurrences and calendar. This paper formalises a maintenance-plan restructuring method developed and applied by the author across a portfolio of multi-technical commercial sites, with the assistance of large language models (LLMs). It does not claim a discovery; it provides a reproducible description of the method, states its assumptions and evaluates its verifiable components. We propose (i) a relational, temporal and traceable data model of the asset base; (ii) a defini…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45556">ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation</a></strong><br />
+  摘要：arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in order to improve the modeling reliability of ORPilot. The solution validation component involves an LLM agent that writes a Python program for validation purpose after a successful solve. The Python program recomputes the objective and constraint values purely based on the problem specification to check whether the obtained objective value and constraints hold true. The obtained optimal solution will be rejected if any discrepancies are found, and the feedback is fed into the code generation age…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45560">From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation</a></strong><br />
+  摘要：arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individual stages, and they largely leave the decision of whether to estimate to the user. In this work, we introduce CAUSA, a multi-agent system that turns a natural-language question into a credibility-scored causal report and refuses to estimate when the data cannot support identification. CAUSA uses a credibility gate that aggregates continuous assumption diagnostics with a weakest-link safeguard, while deterministic code, rather than the LLM, makes every statistical decision and an independent revie…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45601">Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources</a></strong><br />
+  摘要：arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remains challenging. Mixture-of-Experts (MoE) execution strategies distribute computation and memory differently across GPUs and CPUs, enabling flexible resource allocation and GPU sharing while expanding the deployment design space. Cetus characterizes execution strategies across ten MoE models and one dense model. Our measurements reveal that latency-optimal configurations can incur higher energy consumption and that independently optimizing tenant configurations can reduce system-wide efficiency. A…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45611">Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay</a></strong><br />
+  摘要：arXiv:2612.45611v1 Announce Type: new Abstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results. Although proof-based and recomputation-based verification approaches exist, prohibitive proof-generation costs and substantial replay overhead make broad verification coverage expensive. This lack of efficient, scalable verification limits clients' ability to audit whether inference was executed as agreed. We present Aevum, a framework for accurate and scalable verification of LLM inference integrity through deterministic replay. Aevum reduces recomputation costs by replacing token-by-token model re-execut…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.45685">The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels</a></strong><br />
+  摘要：arXiv:2612.45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agnostic classification and prevalence estimation. Each positive triggers at least a fraction $a$ of a finite bank of rules. A fraction $b$ of the bank consists of publicly identified rules that always trigger. With $r(1-b)$ extra calls per item, sequential inspection gives an effective sample size of order $na$. Committing to all inspections after seeing the entire initial screen gives order $n\min{a,b+ra^2}$. These rates hold under a hard budget, allow arbitrary pooling and bias, and persist whe…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51128631">The Depressing Loss of Feats</a></strong><br />
+  摘要：This has to be the least interesting example of what would once have been a most interesting feat. https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=UG3BvGyPEW4 It&#x27;s so depressing. Up until a couple years ago this would have been stunning. Now it&#x27;s just a big yawn. So you ordered a pizza, so what? I too have a phone with the numbers of a bunch of pizza shops, and routinely produce pizzas the same way. Secondarily &#x2F; separately, the Lisa already had a unix of it&#x27;s own time, and I&#x27;d actually find that more interesting, to get Xenix running and maybe pimp it out by porting gnu stuff. There already is a bunch of old versions of gnu stuff including bash, gcc, gzip, etc, ported to 386 xenix since decades ago, though I guess today that kind of head start doesn&#x27;t even mat…</p>
+</li>
+<li>
+<p><strong><a href="https://bootlin.com/doc/training/linux-kernel/linux-kernel-slides.pdf">Linux kernel and driver development [pdf]</a></strong><br />
+  摘要：Linux kernel and driver development [pdf]</p>
+</li>
+<li>
+<p><strong><a href="https://www.techspot.com/news/115169-experimental-gpu-compiler-builds-linux-kernel-half-second.html">Experimental GPU compiler builds the Linux kernel in half a second</a></strong><br />
+  摘要：Experimental GPU compiler builds the Linux kernel in half a second</p>
+</li>
+<li>
+<p><strong><a href="https://echoc.dev">Show HN: Echo – A Fast but Hybrid of a Language</a></strong><br />
+  摘要：To be completely honest this started in 2020 as an elaborate practical joke. Then become a hobby I worked on during weekends and holidays as a sort of recreational programming thing to calm my nerves and have fun. Then AI came along, and got better, and better.. It got me thinking differently about software and programming as probably for all of us. But it did open up making this language an actually functional and (at least to me) useful tool, without it having to be the main thing I do in life. By now this language has become my main professional work horse and its been shaped by what I needed in many cases to solve real problems rather then abstractly and theoretical designed. And I do kind think this is a reality of the future, we create the tools we need to solve our very specific pro…</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51122670">Ask HN: Which Linux distros are your favs?</a></strong><br />
+  摘要：Personally, I&#x27;ve only used cachyos and linux mint, but both of them have been very useful to me. I&#x27;m planning to try Arch too, what ones would you guys recommend?</p>
+</li>
+<li>
+<p><strong><a href="https://understandingwar.org/research/russia-ukraine/operation-vivaldi-the-template-for-operational-success-in-modern-warfare/">Operation Vivaldi: Strict OPSEC and Unmanned Systems in Modern Warfare</a></strong><br />
+  摘要：Operation Vivaldi: Strict OPSEC and Unmanned Systems in Modern Warfare</p>
+</li>
+<li>
+<p><strong><a href="https://ignorethecode.net/blog/2026/12/30/the_mac_i_want_is_linux/">The Mac I Want is Linux</a></strong><br />
+  摘要：The Mac I Want is Linux</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts">Linux 7.5 Shows Up to 4.2x Improvement from Scalability for Dentry Refcounts</a></strong><br />
+  摘要：Linux 7.5 Shows Up to 4.2x Improvement from Scalability for Dentry Refcounts</p>
+</li>
+<li>
+<p><strong><a href="https://www.cve.org/CVERecord?id=CVE-2026-157840">Critical 9.8 CVSS Linux kernel TCP/IP flaw, CVE-2026-157840</a></strong><br />
+  摘要：Critical 9.8 CVSS Linux kernel TCP/IP flaw, CVE-2026-157840</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/simonsickle/lsw">LSW: Linux Subsystem for Windows</a></strong><br />
+  摘要：LSW: Linux Subsystem for Windows</p>
+</li>
+<li>
+<p><strong><a href="https://jihoop-lang.github.io/jihoox/">Show HN: Jihoox – An OS written in my own programming language</a></strong><br />
+  摘要：I built Jihoox, an experimental x86-64 operating system written in Jihoop, a programming language I also built. It can rebuild its own kernel while you edit and run other programs, then verify that the result is byte-for-byte identical to the kernel you booted. It&#x27;s still early, but I&#x27;d love to hear what you think.</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/ghetea-patrick/ostrica">Ostrica – An Operating System for Arduino Uno R3 with 2KB of RAM</a></strong><br />
+  摘要：Ostrica – An Operating System for Arduino Uno R3 with 2KB of RAM</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://blog.cofree.coffee/2026-12-30-multistep-machines/">Multistep Machines</a></strong><br />
+  摘要：I've been working through formalizing the category of Polynomial Functors in Agda. This is a notebook that came out of the work on using the structure on Poly to run Moore machines (and lenses in general). Comments</p>
+</li>
+<li>
+<p><strong><a href="https://alexalejandre.com/programming/lisp/gistish-intro/">Introduction to Hyperdimensional Computing with Gistish</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://priyavr.at/blog/vlc-santa-hat/">What's under VLC's Santa Hat?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://csrc.nist.gov/projects/crypto-transitions">Cryptographic Algorithm Transitions</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://fedia.io/m/fediverse@lemmy.world/t/4716636">I just stole $960 from the lemmy.1095.me spambots</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://xeiaso.net/blog/2026/anubis-steam-deck/">How to install Anubis on SteamOS</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://hugodaniel.com/posts/drawing-2d-sdfs-as-if-they-were-vector-shapes/">Drawing 2D SDFs as if they were vector shapes</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://techiavellian.com/fonts-can-do-what/">Fonts can do WHAT?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://gleam.run/news/banning-zerover-and-verifying-semver/">Banning ZeroVer and verifying SemVer | Gleam v1.20.0</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://hugovk.dev/blog/2026/upgrading-ssh-keys/">Upgrading SSH keys</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mathstodon.xyz/@byorgey/117673139818437657">The story of my reward check from Don Knuth</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://blog.ofdisorder.de/blogs/006.html">Why I love Julia</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://boppreh.com/strings">String operations are evil (2025)</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GNU-Hurd-NVMe-SSD-UEFI">GNU Hurd Achieves Booting In UEFI - Early Support Too For Booting From An NVMe SSD</a></strong><br />
+  摘要：While it was only earlier today that the GNU Hurd Q3-2026 status report was published, hours later the Q4-2026 status report was publishes ahead of New Year's Eve. The major milestone this quarter is GNU Hurd finally booting on UEFI and also achieving a successful boot from an NVMe SSD although the overall hardware support remains poor...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Top-Phoronix-Articles-2026">Intel Graphics, NVIDIA Vera &amp; Ryzen 9 9950X3D2 Topped 2026 For Linux Fans</a></strong><br />
+  摘要：So far this year on Phoronix were 229 original Linux hardware reviews / multi-page featured benchmark articles (a 230th still should be out tomorrow...) with a wide range of CPU, GPU, and other hardware testing plus kernel performance benchmarks, Linux distribution performance tests, and more. Here is what attracted the most reader interest in 2026...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Box64-0.4.6-Released">Box64 0.4.6 Released With Scalability Fixes, Better Non-4K Pagesize Handling</a></strong><br />
+  摘要：Box64 is out with a year-end release for this user-space x86_64 emulator that works across ARM64, RISC-V 64-bit, and LoongArch Linux systems. Box64 is one of the leading options for those wanting to run x86_64 binaries likes games on ARM64 Linux platforms...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/EndeavourOS-Triton">EndeavourOS Triton Released With KDE Plasma Wayland Live Session, COSMIC Option</a></strong><br />
+  摘要：Before closing out the year, EndeavourOS is out with its new "Triton" release that brings a variety of improvements to this Arch Linux based distribution...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/nvidia-nouveau-eoy2026">Open-Source Nouveau + NVK Around 60% The Performance Of NVIDIA's Driver For 2026</a></strong><br />
+  摘要：As part of my year-end benchmarking rituals tend to be a fresh look at open-source Nouveau graphics driver stack compared to the official NVIDIA Linux driver stack. Here is the 2026 edition at how the latest Nouveau and Mesa NVK driver performance is looking relative to the NVIDIA R620 driver both on RTX 50 Blackwell and RTX 40 Ada graphics cards.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/GNU-Hurd-Q3-2026">GNU Hurd Begins Seeing AI Contributions, Hurd Now Runs On Three Different Init Systems</a></strong><br />
+  摘要：While Q4 is drawing to a close tomorrow, the Q3 status report was published today for the GNU Hurd open-source project...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-ASUS-TF-Tablets">Linux 7.5 Improves Support For 15 Year Old ASUS Transformer Tablets</a></strong><br />
+  摘要：For those still hanging onto ASUS Transformer tablets/hybrids from the 2011~2012 era for those Android-focused devices, the mainline Linux 7.5 kernel coming out in 2027 is finally introducing some ASUS Transformer drivers for better upstream Linux support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Input">Old Input Keypads &amp; Mid-2000s Skype/VoIP Headset Drivers Retired In Linux 7.5</a></strong><br />
+  摘要：Linux 7.5 input subsystem updates include the removals of some old device drivers...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts">Linux 7.5 Shows Up To 4.2x Improvement From Scalability Enhancements For Dentry Refcounts</a></strong><br />
+  摘要：Merged on Tuesday were some late patches for the Linux 7.5 merge window but were still honored by Linus Torvalds as they contain a nice improvement to some core kernel code. As Torvalds noted, "I really like these patches, so I'm merging it asap." I like them too as another nice performance win for Linux 7.5...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Niri-26.12-Released">Niri 26.12 Scrollable-Tiling Wayland Compositor Ships Latest Features</a></strong><br />
+  摘要：Niri 26.12 released on Tuesday as the newest feature release for this scrollable-tiling Wayland compositor with its newest features for capping off 2026...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVIDIA-VA-API-On-Vulkan">NVIDIA Develops Open-Source VA-API Driver Built Atop Vulkan Video</a></strong><br />
+  摘要：As an interesting open-source holiday present from NVIDIA, they developed a Video Acceleration API (VA-API) implementation built atop the Vulkan Video interfaces...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Ceph">Ceph Seeing As Much As 5x Read Bandwidth Improvement In Linux 7.5</a></strong><br />
+  摘要：Ceph is seeing some nice improvements in the performance department to round out 2026 with code now merged for Linux 7.5...</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/github-stars-ai-agents/">244,000 stars, just 28 commits: GitHub’s 10 hottest projects of 2026 are all about AI agents</a></strong><br />
+  摘要：2026 was a momentous year for open source software, with the rise of AI agents fundamentally changing how software is The post 244,000 stars, just 28 commits: GitHub&#8217;s 10 hottest projects of 2026 are all about AI agents appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/">ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.</a></strong><br />
+  摘要：Nearly six months after ByteDance merged a security fix on GitHub, the latest versions of two MCP servers bundled with The post ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/telegram-tinyasr-apache-license/">A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license.</a></strong><br />
+  摘要：In early December, Kamoliddin Ashurov, a developer building an AI desktop assistant called Momiq, offered Telegram&#8217;s speech recognition library maintainer The post A developer offered Telegram a cut of his revenue to use its AI. Three weeks later, Telegram changed the license. appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/no-claude-license-mitnc/">The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic</a></strong><br />
+  摘要：A new “No Claude” software license lets anyone use your code except Anthropic. A newer version could bar other AI labs, too. The post The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/ai-models-predictions-2027/">In 2027, more AI will run on your laptop</a></strong><br />
+  摘要：While proprietary AI models continue to push the frontier forward, the more interesting story of 2026 was that open-weight models The post In 2027, more AI will run on your laptop appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/dim-software-factories-2027/">Why the most successful software factories in 2027 will be dim</a></strong><br />
+  摘要：Much of the conversation around AI-assisted software development this year centered on how much work coding agents could take on. The post Why the most successful software factories in 2027 will be dim appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/google-gemini-code-theft/">Google says Gemini 4 code was stolen. It hasn’t said whether the weights were, too.</a></strong><br />
+  摘要：Twas the night before Christmas. No, really it was! When somewhere at Google, security went wildly wrong. There may not The post Google says Gemini 4 code was stolen. It hasn&#8217;t said whether the weights were, too. appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/30/pull-once-serve-every-replica-faster-vllm-model-loading-with-matrixhub/">Pull once, serve every replica: faster vLLM model loading with MatrixHub</a></strong><br />
+  摘要：When a vLLM cluster scales out, every new GPU node downloads the same model from the public Hugging Face Hub. It is one of the most common startup bottlenecks in self-hosted inference: the weights of a...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/24/how-to-build-your-own-dbaas/">How to build your own DBaaS</a></strong><br />
+  摘要：First of all, we need to understand why users decide to use fully managed databases delivered by hyperscalers or managed service providers. There are a lot of perks, including reduced operational overhead, automated backups, built-in high...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/do-drummers-face-higher-death-risk-an-analysis-of-the-spinal-tap-curse/">Do drummers face higher death risk? An analysis of the Spinal Tap curse</a></strong><br />
+  摘要："Dozens of people spontaneously combust each year; it's just not widely reported."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/the-trump-administration-doesnt-have-a-science-policy-it-has-four/">The Trump Administration doesn't have a science policy; it has four</a></strong><br />
+  摘要：The administration's approach to science is even more confused than it needs to be.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/">Customers paid the price for smart gadget companies’ growing pains in 2026</a></strong><br />
+  摘要：Op-ed: A fridge should keep food cold, even without the latest software.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/tech-policy/2026/12/prediction-markets-in-2026-we-dont-offer-gambling-judges-yes-you-do/">Prediction markets in 2026: We don't offer gambling. Judges: Yes you do.</a></strong><br />
+  摘要：One court after another rejects claim that sports event contracts aren't gambling.</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1107829/">[$] Paperless-ngx: a document-management system</a></strong><br />
+  摘要：Has the paperless office come any closer to a reality since LWN last covered the topic ten years ago? The perfect solution hasn't arrived yet, but document-management system Paperless-ngx , which evolved from its parent projects Paperless and Paperless-ng , has moved the ball forward. It offers a number of features for managing scanned documents, such as optical character recognition (OCR), tagging, full-text search, and automation based on events like document updates (workflows). Paperless-ngx lends itself well to ingesting documents in bulk with minimal user intervention.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117028/">Three stable kernels for Wednesday</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 6.12.124 , 6.6.167 , and 6.1.197 stable kernels. He has also explained why there was no -rc announcement ahead of their release: I was trying to take it a bit easy over the holiday break, but the constant "why isn't this CVE fix in this older LTS kernel release yet" emails finally wore me down. These releases all contain a few handfuls of known kernel bugfixes that have all been in newer kernel releases (i.e. 6.18.y and newer) and so users of those kernels have benefited from those fixes. But for those odd users who still rely on the older LTS releases for some reason, here's some releases for these issues that you are now free to upgrade to in order to feel better (you can just ignore the other few hundred unfixed CVEs in those trees for…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117027/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by Debian (exim4, ruby-mustache, and samba), Fedora (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval, and seamonkey), Gentoo (glibc), Mageia (aide, armagetron, graphicsmagick, imagemagick, oath-toolkit, openssl, plexus-utils, webkit2, and zoneminder), Slackware (glibc and openssh), SUSE (blosc2-devel, chromedriver, corepack24, cpp7, dcmtk, glibc, grub2, helm, kernel, kubernetes1.24, kubernetes1.27, kubernetes1.28, kyverno, minidlna, openssh, perl, perl-timedate, perl-yaml-tiny, python-opentelemetry-api, python-urllib3, python-urllib3_1, and python313-pydantic-settings), and Ubuntu (condor, cryptsetup, sqlite3, and ukui-control-center).</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116414/">Rust version 1.101.0 released</a></strong><br />
+  摘要：The Rust project has announced version 1.101.0 of the language. Notable changes include new annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the cargo build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115624/">[$] The beginning of the 7.5 merge window</a></strong><br />
+  摘要：In the 7.4 kernel release announcement , Linus Torvalds said, with regard to the next development cycle: " I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them randomly ". In this case, "randomly" appears to mean merging nearly 16,000 commits over the course of about 36&#160;hours. In other words, the 7.5 merge window is off to a running start. As to be expected, those commits include a huge number of fixes for problems large and small, but there are a lot of other changes going in as well.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116407/">GNU coreutils 9.13 released</a></strong><br />
+  摘要：Version 9.13 of GNU coreutils has been released with 450 commits by 25 people since the last release. Notable changes include performance improvements for several utilities, addition of a -q (quiet) option for timeout , the ability to save and restore speeds with stty -g , and more. See the announcement for a full list of changes.</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1107829/">[$] Paperless-ngx: a document-management system</a></strong><br />
+  摘要：Has the paperless office come any closer to a reality since LWN last covered the topic ten years ago? The perfect solution hasn't arrived yet, but document-management system Paperless-ngx , which evolved from its parent projects Paperless and Paperless-ng , has moved the ball forward. It offers a number of features for managing scanned documents, such as optical character recognition (OCR), tagging, full-text search, and automation based on events like document updates (workflows). Paperless-ngx lends itself well to ingesting documents in bulk with minimal user intervention.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117028/">Three stable kernels for Wednesday</a></strong><br />
+  摘要：Greg Kroah-Hartman has announced the release of the 6.12.124 , 6.6.167 , and 6.1.197 stable kernels. He has also explained why there was no -rc announcement ahead of their release: I was trying to take it a bit easy over the holiday break, but the constant "why isn't this CVE fix in this older LTS kernel release yet" emails finally wore me down. These releases all contain a few handfuls of known kernel bugfixes that have all been in newer kernel releases (i.e. 6.18.y and newer) and so users of those kernels have benefited from those fixes. But for those odd users who still rely on the older LTS releases for some reason, here's some releases for these issues that you are now free to upgrade to in order to feel better (you can just ignore the other few hundred unfixed CVEs in those trees for…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117027/">Security updates for Wednesday</a></strong><br />
+  摘要：Security updates have been issued by Debian (exim4, ruby-mustache, and samba), Fedora (baresip, buildstream, libdigidocpp, libre, perl-Cache-Cache, proftpd, prometheus-podman-exporter, prosody, qdigidoc, relval, and seamonkey), Gentoo (glibc), Mageia (aide, armagetron, graphicsmagick, imagemagick, oath-toolkit, openssl, plexus-utils, webkit2, and zoneminder), Slackware (glibc and openssh), SUSE (blosc2-devel, chromedriver, corepack24, cpp7, dcmtk, glibc, grub2, helm, kernel, kubernetes1.24, kubernetes1.27, kubernetes1.28, kyverno, minidlna, openssh, perl, perl-timedate, perl-yaml-tiny, python-opentelemetry-api, python-urllib3, python-urllib3_1, and python313-pydantic-settings), and Ubuntu (condor, cryptsetup, sqlite3, and ukui-control-center).</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116414/">Rust version 1.101.0 released</a></strong><br />
+  摘要：The Rust project has announced version 1.101.0 of the language. Notable changes include new annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the cargo build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1115624/">[$] The beginning of the 7.5 merge window</a></strong><br />
+  摘要：In the 7.4 kernel release announcement , Linus Torvalds said, with regard to the next development cycle: " I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them randomly ". In this case, "randomly" appears to mean merging nearly 16,000 commits over the course of about 36&#160;hours. In other words, the 7.5 merge window is off to a running start. As to be expected, those commits include a huge number of fixes for problems large and small, but there are a lot of other changes going in as well.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116407/">GNU coreutils 9.13 released</a></strong><br />
+  摘要：Version 9.13 of GNU coreutils has been released with 450 commits by 25 people since the last release. Notable changes include performance improvements for several utilities, addition of a -q (quiet) option for timeout , the ability to save and restore speeds with stty -g , and more. See the announcement for a full list of changes.</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li><strong><a href="https://kubernetes.io/blog/2026/12/18/kubernetes-v1-38-atomic-write-volume-user-fields-beta/">Kubernetes v1.38: A Better Way to Configure File Owner of Volume Files</a></strong><br />
+  摘要：With the recent release Kubernetes v1.38, file user ownership (UID) fields for configMap , secret , downwardAPI and projected volumes were promoted to beta. This feature is enabled by default via the AtomicWriteVolumeUserFields feature gate. The problem Many popular software requires strict file ownerships, such as MongoDB replica set key files and SSHD host keys . The existing implementation creates files owned by root and therefore not satisfying such ownership requirements. A known workaround involves running initContainers as root to perform chown . However, this workaround is not feasible in clusters that enforce Pods to meet the restricted Pod Security Standard. Requiring that Pods meet the restricted standard means that all of their containers, even init containers and sidecars, mus…</li>
+</ul>
+<h2>Red Hat Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/why-network-automation-critical-mitigating-service-downtime">Why network automation is critical for mitigating service downtime</a></strong><br />
+  摘要：Traditional, standalone network devices lack centralized visibility and control: A single physical change or misconfiguration in a remote location can inadvertently reroute traffic and congest critical links. Even with software that measures traffic and models network topologies from the physical level to the application layer, predicting convergence is difficult.This inherent risk can create a culture of fear: By not making crucial operational changes, organizations take on security risks by leaving devices unpatched and dependent on unsupported technologies. What’s more, relying entirely o</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/red-hat-openshift-year-review-how-customers-modernized-strengthened-and-scaled-ai">Red Hat OpenShift year in review: How customers modernized, strengthened, and scaled AI</a></strong><br />
+  摘要：In 2026, enterprise IT teams stopped treating virtualization, security, and AI as separate modernization projects. They needed one operational foundation that could help them move beyond aging infrastructure, strengthen governance, and bring AI into production without adding unnecessary complexity.This year, Red Hat OpenShift earned the TrustRadius 2026 Buyer’s Choice, Top Rated, and Tech Cares badges. TrustRadius awards are earned solely through verified, unbiased customer feedback. These badges recognize enterprise solutions with consistently strong customer satisfaction and market relevan</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/q4-recap-why-network-automation-strategic-priority-modern-infrastructure">Q4 recap: Why network automation is a strategic priority for modern infrastructure</a></strong><br />
+  摘要：As 2026 draws to a close, network operations (NetOps) teams face mounting pressure to navigate increasingly complex and distributed environments. Driven by advancements in AI, hybrid cloud adoption, and shifting security needs, modern enterprise networks require more than piecemeal automation tools. Organizations must adopt consistent, scalable frameworks that unify infrastructure management while safeguarding visibility, control, and resilience.Throughout the 4th quarter, the network automation ecosystem emphasized the vital connection between reliable infrastructure data, security governance</p>
+</li>
+<li>
+<p><strong><a href="https://www.redhat.com/en/blog/energy-company-takes-control-it-operations-ansible-automation-platform">Energy company takes control of IT operations with Red Hat Ansible Automation Platform</a></strong><br />
+  摘要：Managing isolated team structures and ad hoc tools can slow down productivity, limit autonomy, and impact service reliability. That’s the challenge that engineering teams at Électricité de France (EDF), a French electric utility company, recently faced. EDF’s experiences show that organizations can take a strategic approach to IT automation with Red Hat Ansible Automation Platform in order to regain full control over IT infrastructure, enhance security response speeds, and accelerate time to market.Overcoming fragmented tooling and third-party dependenciesIn 2020, EDF chose to address th</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
