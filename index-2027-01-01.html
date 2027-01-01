@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2027-01-01</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2027-01-01</h1>
+      <span class="meta">2027-01-01 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2027-01-01</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR">Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops</a></strong><br />
+  摘要：While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/review/intel-arc-battlemage-linux-2026">Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year</a></strong><br />
+  摘要：Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Top-Linux-News-2026">Security Vulnerabilities, Vibe Coding &amp; Arch Linux Malware Topping 2026 Open-Source News</a></strong><br />
+  摘要：With 3,505 original news articles published so far this year on Phoronix, here is a look back at the most popular open-source and Linux news for the year. This year was dominated by AI-driven security vulnerabilities, debates over AI usage and vibe coding in the open-source world, Arch Linux malware, and other Linux kernel happenings...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Debian-On-Fuchsia">Experimental Project Gets Debian User-Space Running On Google's Fuchsia</a></strong><br />
+  摘要：In addition to Debian GNU/Linux, over the years we have seen interesting Debian adaptations like Debian GNU/kFreeBSD for the FreeBSD kernel with the Debian user-space and Debian GNU/Hurd. Another new, experimental effort for swapping out the Linux kernel while keeping the Debian user-space is Debian-On-Fuchsia...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-Sun-3-LLM-Resurrection">Claude AI Brought Linux On Late 1980s Sun Microsystems Workstations Back To Life</a></strong><br />
+  摘要：While the Linux kernel has been dropping a lot of old hardware support this year due to falling into disrepair without active maintenance and being functionally obsolete while just leading to LLM noise, one area of Linux vintage hardware support that remains active is around the Motorola 68000 "m68k" hardware support. Thanks to AI/LLMs, the Sun-3 UNIX workstations from the late 1980s have now been brought back to somewhat working order at least on Linux...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/ReactOS-Layered-Windows">ReactOS Now Has Better Support For Layered Windows, Aero Glass Effect Finally Working</a></strong><br />
+  摘要：Following the recent celebrations of ReactOS improving its modern hardware support and driver fixes, they have another celebration to mark on New Year's Eve: improved support for layered windows following various fixes having been merged. In turn this fixes graphics issues affecting a number of Windows applications on ReactOS and also now allows for the likes of the Windows Aero Glass effect to work on ReactOS...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/NVIDIA-VA-API-Ultra-Direct">NVIDIA VA-API Driver "Ultra Direct Edition" Brings Zero-Copy Decoding, No CUDA</a></strong><br />
+  摘要：While NVIDIA developed an open-source VA-API driver built atop Vulkan Video, coincidentally there is a major update to the open-source/third-party NVIDIA VA-API driver that originally provided VA-API support atop the NVIDIA NVDEC CUDA interfaces. With this independent driver, there is now the "Ultra Direct Edition" where they are foregoing NVIDIA's video accelerated CUDA APIs and instead interfacing directly with the NVIDIA kernel modules...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/ASUS-Aura-RGB-LED-Linux-7.5">Linux 7.5 Introduces New Driver For RGB LEDs ON ASUS NVMe Enclosures</a></strong><br />
+  摘要：If you happen to have an ASUS ROG NVMe external enclosure like the ROG STRIX Arion, the "asus-aura-scsi" driver was merged for Linux 7.5 to allow controlling the RGB LED lighting with the device...</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/">Cookies refreshed: RFC 10025</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://sajidanwar.com/blog/2026/contributing-to-firefox/">Contributing to Firefox in 2026</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://zyghost.com/articles/expert-witness.html">The Contract Is the DRM, or, That One Time I Was an Expert Witness</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://rubyreferences.github.io/rubychanges/4.1.html">Ruby 4.1 changes</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://bernsteinbear.com/blog/tiny-proof/">Building a tiny proof checker</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass">ChatGPT Desktop uploads local code with training and analytics off</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://mstdn.ca/@jmcneill/117878391142282560">NetBSD with hardware 3d acceleration is working on the Wii U</a></strong><br />
+  摘要：Jared McNeill has been hacking on the NetBSD port of the Wii U hardware and has been making tons of progress. Here he demo's hardware 3d acceleration and the ability to play ioquake3. Comments</p>
+</li>
+<li>
+<p><strong><a href="https://just-use-rsa-4096-and-stop-caring.com/">Sysadmins: Just use RSA-4096 and stop caring</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://leejo.github.io/2026/12/31/liability/">Maybe We're All A Bit Liable?</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://roblillack.net/write-html-email">I send HTML email, and you probably should, too</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://alexalejandre.com/interviews/doug-moen/">Lobsters Interview with Doug Moen</a></strong><br />
+  摘要：@doug-moen created Curv to make and 3D print mathematical art. As a teenager, Doug learnt APL which influenced Curv along with Haskell and Scheme. In multiple 3-4 hour calls, we discussed: how computers could serve their users, like Alan Kay's STEPS sought document-oriented systems, where you can see and edit the source of anything on your screen whether abstractions must leak conviviality APL Haskell ways of seeing (engineering vs. math vs. Buddhist vs. bureaucratic perspectives...) how to reprogram your brain like a computer (jhana meditation) N.b. to avoid the length limit, I had to prune ~1/3 of the interview from here (non-programming/"off-topic" stuff) Programming since the 1970s as a kid, one of my early inspirations was Ted Nelson's "Computer Lib/Dream Machines", which just blew my…</p>
+</li>
+<li>
+<p><strong><a href="https://www.gnu.org/philosophy/tentative-no-llm-code.html">Please Do Not Install Code Generated By LLMs Into GNU Packages</a></strong><br />
+  摘要：I asked rms what the current stand of GNU project on LLM generated code is, he said he posted a message on gnu-prog mailing list last week and also into gnu.org. I didn't find anything on gnu.org other than the above link (which has a May '26 date). This is mostly a legal-only perspective on LLMs from GNU project. Comments</p>
+</li>
+<li>
+<p><strong><a href="https://100r.co/site/permacomputing_101.html">permacomputing 101 (2025)</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li>
+<p><strong><a href="https://thenewstack.io/gemini-flash-price-doubles/">Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month</a></strong><br />
+  摘要：Google will start doubling API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. Under this revised pricing, developers The post Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month appeared first on The New Stack .</p>
+</li>
+<li>
+<p><strong><a href="https://thenewstack.io/brendan-gregg-performance-prompts/">OpenAI engineer says AI helps fix dozens of bugs a week — “I’m working harder than ever”</a></strong><br />
+  摘要：OpenAI performance engineer Brendan Gregg has shared the prompts he uses for AI agents to evaluate CPU profiles, rank potential The post OpenAI engineer says AI helps fix dozens of bugs a week — &#8220;I’m working harder than ever&#8221; appeared first on The New Stack .</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://0xcc.io/posts/desktop-linux-insecurity/">Desktop Linux Is Embarrassingly Insecure</a></strong><br />
+  摘要：Desktop Linux Is Embarrassingly Insecure</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/congzhangzh/soul-desktop">Soul: A Linux desktop small enough to read, that you change while it runs</a></strong><br />
+  摘要：Soul: A Linux desktop small enough to read, that you change while it runs</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51135075">What changed since Monday? Snapshots for files, processes and ports</a></strong><br />
+  摘要：Hi, I am a professional SWE worked in Java,C&#x2F;C++, go,rust, RDMBMS, Telecom, SCADA, AI systems , Android , IoT and want to create useful utilitis to help daily operations of typical SWEs. Recently I have created unix coreutils in rust as single multicall binary (like busybox and comaptibale to most of the GNU coreutils options,etc). I also added few extra features (common-way to support crednetials(plain files, TPM&#x2F;vault backed ), SQL-expressions , extra option &#x27;--port&#x27; for reading&#x2F;writing for shell programs (like s3, mqtt&#x2F;NATS-messaging systems, RDBMS&#x2F;kafka(in future) which is some sort of Multiple-Inputs-And-Multiple-Outputs -- a enhanced &#x27;tee&#x27; command (named as &#x27;triage&#x27; command))) . Overall these features reduce number of steps&#x2F;…</p>
+</li>
+<li>
+<p><strong><a href="https://seiya.me/blog/ftl-in-2026">FTL Operating System in 2026</a></strong><br />
+  摘要：FTL Operating System in 2026</p>
+</li>
+<li>
+<p><strong><a href="https://www.adashape.com">Show HN: AdaShape 0.4 – a 3D modeler that tries to be uncomplicated</a></strong><br />
+  摘要：Hi HN, I&#x27;ve released version 0.4.0 of my 3D modeler which I discussed last time in https:&#x2F;&#x2F;news.ycombinator.com&#x2F;item?id=47638498 . There are two main desktop platforms supported - macOS and Windows, with tentative support for Ubuntu Linux (Ubuntu 26.04 LTS for x64). If you&#x27;d skip the homepage the download can be found here: https:&#x2F;&#x2F;github.com&#x2F;AdaShape&#x2F;adashape-open-testing&#x2F;releases&#x2F;t... There is a manual: https:&#x2F;&#x2F;www.adashape.com&#x2F;manual&#x2F;adashape&#x2F;en&#x2F; And Quickstart documents: https:&#x2F;&#x2F;www.adashape.com&#x2F;manual&#x2F;adashape&#x2F;en&#x2F;qst-overview&#x2F; With accompanying quickstart videos https:&#x2F;&#x2F;www.youtube.com&#x2F;watch?v=zIBOhqt4ryE&amp;list=PLWLg2jqh3M... My initial ambition was…</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/RoanBrand/espix">Espix: A small Unix-like operating system for the ESP32</a></strong><br />
+  摘要：Espix: A small Unix-like operating system for the ESP32</p>
+</li>
+<li>
+<p><strong><a href="https://hostgraph.sh/">Show HN: Undo for a Live Linux Server</a></strong><br />
+  摘要：Show HN: Undo for a Live Linux Server</p>
+</li>
+<li>
+<p><strong><a href="https://bloodykernel.useland.dev/">BloodyKernel: A new kernel made to replace slim Linux in Firecracker</a></strong><br />
+  摘要：BloodyKernel: A new kernel made to replace slim Linux in Firecracker</p>
+</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/">Kubernetes v1.38: Reporting Node Drain Progress</a></strong><br />
+  摘要：When a Kubernetes administrator runs kubectl drain on a Node, the operation is visible through the command's output. There are also signs that the Node is cordoned and that Pods are being evicted, but there is no clear signal showing when the command completes or whether a drain is in fact ongoing. Other components would benefit from knowing whether a Node is currently being drained and whether its drain criteria have been met. Kubernetes v1.38 adds an alpha capability that lets kubectl drain publish that context through two well-known Node lifecycle conditions : DrainInProgress and Drained . This is the next step in Specialized Lifecycle Management , a broader effort to give cluster administrators and ecosystem components better tools to manage the Node's lifecycle. A shared signal for No…</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/">Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention</a></strong><br />
+  摘要：I work on latency-sensitive AI inference services, where understanding why requests slow down matters. CPU utilization is one of the first things I check when investigating performance issues. But it doesn't tell me whether workloads are waiting for CPU time. That distinction made me interested in Linux Pressure Stall Information (PSI). A node can be fully utilized with two tasks running on two CPUs, or with six tasks competing for those same CPUs. CPU utilization looks similar in both cases, but the amount of waiting can be very different. PSI measures that waiting. Kubernetes exposes PSI through the kubelet, and the metrics are stable from Kubernetes v1.36 . I wanted to see the difference for myself, so I ran the same workload in two configurations on a Kubernetes node restricted to two …</p>
+</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117144/">Niri 26.12 released</a></strong><br />
+  摘要：Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for ultra-wide monitors, and many other improvements. LWN covered niri in July 2025.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117143/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), Gentoo (Portage), Mageia (inih, jxrlib, kernel, and openvpn), Slackware (libvncserver and rsync), SUSE (amazon-ecs-init, axis, diffutils, gimp, grub2, gtk-vnc, haproxy, krb5, kubernetes1.23, kubernetes1.25, kubernetes1.26, ldb, samba, sssd, talloc, tevent, libQt6Pdf6, libsdb2_6_2, perl-Net-SSLeay, psqlODBC, python-soupsieve, rsyslog, sccache, sqlite3, tekton-cli, valkey, wpa_supplicant, xmlgraphics-batik, and xmlgraphics-fop), and Ubuntu (graphviz, libbluray, libtirpc, linux-realtime, lin…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116502/">Ruby 4.1 released</a></strong><br />
+  摘要：As is customary, the Ruby project has made its annual Christmas release. Version&#160;4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum cryptography (PQC) support, better parallel execution, and performance improvements for ZJIT, the just-in-time compiler that was introduced in Ruby&#160;4.0 as the next generation of YJIT. See the NEWS file for full details.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116500/">Anacron backdoor discovered in Debian</a></strong><br />
+  摘要：Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix . His announcement contains details on the backdoor and a Python script to check if anacron is vulnerable. There is an updated package for Ubuntu , but no Debian Security Advisory (DSA) or updated package for Debian as of yet.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116495/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by Debian (c-ares), Fedora (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), Mageia (hivex), SUSE (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (expat).</p>
+</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117144/">Niri 26.12 released</a></strong><br />
+  摘要：Version 26.12 of the niri scrollable-tiling Wayland compositor has been released. Some of the notable changes in this release include new keybinding features for creating shortcuts, addition of remote access features, enhancements for ultra-wide monitors, and many other improvements. LWN covered niri in July 2025.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1117143/">Security updates for Thursday</a></strong><br />
+  摘要：Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), Gentoo (Portage), Mageia (inih, jxrlib, kernel, and openvpn), Slackware (libvncserver and rsync), SUSE (amazon-ecs-init, axis, diffutils, gimp, grub2, gtk-vnc, haproxy, krb5, kubernetes1.23, kubernetes1.25, kubernetes1.26, ldb, samba, sssd, talloc, tevent, libQt6Pdf6, libsdb2_6_2, perl-Net-SSLeay, psqlODBC, python-soupsieve, rsyslog, sccache, sqlite3, tekton-cli, valkey, wpa_supplicant, xmlgraphics-batik, and xmlgraphics-fop), and Ubuntu (graphviz, libbluray, libtirpc, linux-realtime, lin…</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116502/">Ruby 4.1 released</a></strong><br />
+  摘要：As is customary, the Ruby project has made its annual Christmas release. Version&#160;4.1.0 of Ruby is now available. Notable changes in this release include reduced memory usage, post-quantum cryptography (PQC) support, better parallel execution, and performance improvements for ZJIT, the just-in-time compiler that was introduced in Ruby&#160;4.0 as the next generation of YJIT. See the NEWS file for full details.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116500/">Anacron backdoor discovered in Debian</a></strong><br />
+  摘要：Charlie Schaezlein reported a backdoor in anacron in Debian packages, affecting versions 2.3-46 through 2.3-53, that was added in December 2025 as a bug fix . His announcement contains details on the backdoor and a Python script to check if anacron is vulnerable. There is an updated package for Ubuntu , but no Debian Security Advisory (DSA) or updated package for Debian as of yet.</p>
+</li>
+<li>
+<p><strong><a href="https://lwn.net/Articles/1116495/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by Debian (c-ares), Fedora (cri-tools1.35, cri-tools1.36, deluge, doctl, fastnetmon, helm3, kernel, opentofu, rapidyaml, syncthing, and trafficserver), Mageia (hivex), SUSE (ca-certificates-mozilla, cockpit, cosign, distribution, djvulibre, erlang, ffmpeg-4, firefox, helm, json-glib, kernel, krb5, ldb, samba, sssd, talloc, tevent, libcdio, libraw, librelp, libsndfile, open-vm-tools, perl-Error, php8, rsyslog, samba, shadow, sqlite3, strongswan, tomcat, Trento and related packages, webkit2gtk3, wpa_supplicant, and xdg-desktop-portal), and Ubuntu (expat).</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/">Amazon's “indigenous breads,” thought to be a fungus, were actually bread</a></strong><br />
+  摘要：Misidentified as fungus, humans apparently prepared them and stored them in the soil.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/">The best cars Ars Technica drove in 2026</a></strong><br />
+  摘要：Here are the vehicles that pushed our buttons this year—in a good way.</p>
+</li>
+</ul>
+<h2>Kernel.org</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.12.124: longterm</a></strong><br />
+  摘要：Version: 6.12.124 (longterm) Released: 2026-12-30 Source: linux-6.12.124.tar.xz PGP Signature: linux-6.12.124.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.12.124</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.6.167: longterm</a></strong><br />
+  摘要：Version: 6.6.167 (longterm) Released: 2026-12-30 Source: linux-6.6.167.tar.xz PGP Signature: linux-6.6.167.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.6.167</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.1.197: longterm</a></strong><br />
+  摘要：Version: 6.1.197 (longterm) Released: 2026-12-30 Source: linux-6.1.197.tar.xz PGP Signature: linux-6.1.197.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.1.197</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">next-20261229: linux-next</a></strong><br />
+  摘要：Version: next-20261229 (linux-next) Released: 2026-12-29</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.3.11: stable</a></strong><br />
+  摘要：Version: 7.3.11 (stable) Released: 2026-12-23 Source: linux-7.3.11.tar.xz PGP Signature: linux-7.3.11.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-7.3.11</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">6.18.71: longterm</a></strong><br />
+  摘要：Version: 6.18.71 (longterm) Released: 2026-12-23 Source: linux-6.18.71.tar.xz PGP Signature: linux-6.18.71.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-6.18.71</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">7.4: mainline</a></strong><br />
+  摘要：Version: 7.4 (mainline) Released: 2026-12-20 Source: linux-7.4.tar.xz PGP Signature: linux-7.4.tar.sign Patch: full</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.15.227: longterm</a></strong><br />
+  摘要：Version: 5.15.227 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.15.227.tar.xz PGP Signature: linux-5.15.227.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.15.227</p>
+</li>
+<li>
+<p><strong><a href="https://www.kernel.org/">5.10.276: longterm</a></strong><br />
+  摘要：Version: 5.10.276 (EOL) (longterm) Released: 2026-12-01 Source: linux-5.10.276.tar.xz PGP Signature: linux-5.10.276.tar.sign Patch: full ( incremental ) ChangeLog: ChangeLog-5.10.276</p>
+</li>
+</ul>
+<h2>CNCF Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/25/when-can-you-retire-a-signing-algorithm/">When can you retire a signing algorithm?</a></strong><br />
+  摘要：A path to cryptoagility with SPIRE If you maintain a software library, you probably know when you last shipped a security fix. It’s usually harder to say when the last application that depends on your library...</p>
+</li>
+<li>
+<p><strong><a href="https://www.cncf.io/blog/2026/12/25/when-opentelemetry-context-survives-a-message-broker-and-when-it-doesnt/">When OpenTelemetry context survives a message broker, and when it doesn’t</a></strong><br />
+  摘要：A request comes in over HTTP, a service publishes a message to Kafka, and another service picks it up. Both services create spans and nothing logs an error. But the consumer&#8217;s spans are in a different...</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
