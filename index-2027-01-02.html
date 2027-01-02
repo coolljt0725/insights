@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OS 领域每日洞察 - 2027-01-02</title>
+  <style>
+    :root {
+      --bg: #f6f4f0;
+      --bg-bar: #ebe8e3;
+      --bg-card: #fffefb;
+      --bg-card-hover: #f5f3ef;
+      --text: #2d2a26;
+      --text-muted: #5c5852;
+      --text-dim: #7a756e;
+      --accent: #5a7a9e;
+      --border: #ddd9d2;
+      --radius: 10px;
+      --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: var(--font);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      margin: 0;
+      padding: 0;
+      font-size: 15px;
+    }
+
+    /* 门户顶栏 */
+    .masthead {
+      background: var(--bg-bar);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 0;
+    }
+    .masthead-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .masthead h1 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      letter-spacing: -0.02em;
+      color: var(--text);
+    }
+    .masthead .meta {
+      font-size: 0.8125rem;
+      color: var(--text-muted);
+    }
+
+    /* 主内容区：多栏门户布局 */
+    .main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 3rem;
+    }
+
+    /* 板块：每个 h2 为一个频道块 */
+    .content .section {
+      margin-bottom: 2.5rem;
+    }
+    .content h2 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--text);
+      margin: 0 0 1rem;
+      padding: 0.6rem 1rem;
+      background: var(--bg-bar);
+      border-radius: var(--radius);
+      border-left: 4px solid var(--accent);
+    }
+    .content h2:first-child { margin-top: 0; }
+
+    .content h2:has(+ h3) {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      border-left-color: var(--text-dim);
+    }
+
+    /* 板块内卡片网格（每个 h2 后的 ul） */
+    .content h2 + ul {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 1rem;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .content h2 + ul li {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.15rem 1.2rem;
+      transition: background .15s, border-color .15s;
+    }
+    .content h2 + ul li:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--text-dim);
+    }
+    .content h2 + ul li strong {
+      display: block;
+      font-size: 0.9375rem;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 0.5rem;
+      line-height: 1.4;
+    }
+    .content h2 + ul li p {
+      margin: 0 0 0.5rem;
+      font-size: 0.875rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+    .content h2 + ul li p:last-of-type { margin-bottom: 0; }
+    .content h2 + ul li a[href^="http"] {
+      font-size: 0.8125rem;
+      color: var(--accent);
+    }
+    .content h2 + ul li a[href^="http"]:hover { text-decoration: underline; }
+
+    .content .ref-section {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid var(--border);
+    }
+    .content h2 + h3 { margin-top: 1.25rem; }
+    .content h3 {
+      font-size: 0.8125rem;
+      font-weight: 600;
+      color: var(--text-dim);
+      margin: 1rem 0 0.4rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+    }
+    .content h3 + ul {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 1rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 0.25rem;
+    }
+    .content h3 + ul li {
+      background: transparent;
+      border: none;
+      padding: 0.2rem 0;
+      font-size: 0.8125rem;
+    }
+    .content h3 + ul li strong { font-size: inherit; margin-bottom: 0; }
+    .content h3 + ul li a { color: var(--accent); }
+    .content h3 + ul li a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <h1>OS 领域每日洞察 - 2027-01-02</h1>
+      <span class="meta">2027-01-02 05:01 UTC</span>
+    </div>
+  </header>
+  <main class="main">
+    <div class="content"><h1>OS 领域每日洞察 - 2027-01-02</h1>
+<p>（Gemini 未可用时，以下为按来源整理的条目，含<strong>新闻摘要</strong>与链接；摘要可能为原文语言。）</p>
+<h2>arXiv (cs.LG)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49175">A Tale of Two Centers: Understanding and Improving Reward Fine-Tuning of Flow Models</a></strong><br />
+  摘要：arXiv:2612.49175v1 Announce Type: new Abstract: Reward-based fine-tuning is central to aligning flow models and few-step models, improving their performance on downstream tasks. Practical use requires support for rollouts with classifier-free guidance (CFG), off-policy rollouts, and few-step models. CFG substantially improves sample quality, off-policy training allows multiple updates on the same samples, and few-step models enable real-time generation. However, these settings complicate fine-tuning because rollouts are generated by a guided velocity, an earlier policy, or a few large jumps, not by the velocity of the current model. Updates relative to this velocity can add a reward-independent force and destabilize training. Inspired by Score Centering, we formalize two key properties, na…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49212">The Value of Feedback in Measuring Model Regressions</a></strong><br />
+  摘要：arXiv:2612.49212v1 Announce Type: new Abstract: A model can improve overall while becoming less reliable on some questions. We ask how many calls suffice to estimate the average drop in success probability, counting gains as zero. Let $\rho$ bound the frequency of an old success paired with a new failure on a bank of $N$ questions. For rare flips and error proportional to $\rho$ but below $\rho/2$, one round of feedback attains the minimax order $1/\rho$ of calls. Planning all calls in advance costs an extra factor of order $1+\log\min{N,1/\rho}$, even given exact aggregate frequencies of paired outcomes. At higher precision, preplanned cost can keep growing with bank size after sequential cost stabilizes. In simulations with newly collected choice probabilities, our two-batch estimator …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49238">Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA</a></strong><br />
+  摘要：arXiv:2612.49238v1 Announce Type: new Abstract: Can compact latent prediction, learned motor reflexes and episodic planning be decoupled without sacrificing zero-shot transfer? We study this question with OS-JEPA, a modular agent trained in MiniGrid exclusively in empty rooms, with no demonstrations, no hand-coded navigation rules and no test-time weight updates, and find that its reference controller never needs the predictor at control time. A reward-free world model pairs a patch encoder with a gated local predictor (60,680 weights on RGB images). A simplified anticipatory classifier system (ACS2-ego) learns 27 to 35 readable egocentric rules by trial and error in a small empty room, then freezes them. An episodic graph assigns adjacent subgoals to these frozen reflexes and triggers a g…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49254">Explainable Machine Learning for Non-Technical Loss Detection in Power Systems</a></strong><br />
+  摘要：arXiv:2612.49254v1 Announce Type: new Abstract: Non-Technical Losses (NTLs), such as electricity theft or metering irregularities, remain a persistent challenge for power distribution systems, leading to substantial financial losses and operational inefficiencies. In this study, we extend previous work on NTL detection by incorporating explainable machine learning (ML) techniques and evaluating emerging model architectures. Using a real-world dataset from the Hellenic Electricity Distribution Network Operator (HEDNO), we perform an in-depth analysis of consumption data collected from traditional meters. Beyond conventional models, we evaluate the potential of modern transformer-based architectures in capturing complex sequential trends in consumption. A key novelty of this work lies in its…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49263">Reliability-Aware Neuro-Fuzzy Learning for Multimodal Physiological Signals Under Sensor Failure</a></strong><br />
+  摘要：arXiv:2612.49263v1 Announce Type: new Abstract: How often can fuzzy machine learning change an affect prediction when wearable sensors fail? We analyzed 1,060 windows from 15 WESAD participants using electrocardiography, electrodermal activity, respiration and electromyography. A conditional gate combined two representations of these four signals. One branch encoded 20 physiological descriptors as 100 adaptive Gaussian memberships. The other learned 64 convolutional features from wavelet scalograms. We trained it on participant-level out-of-fold predictions using 105 inner training sets and evaluated intact, missing-sensor and noisy recordings. A margin bound identified 8,019 of 9,540 window-condition cases (84.06%) in which no permissible gate setting could change the equal-fusion decisio…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49276">Scaling Predictive Coding to Large Language Models</a></strong><br />
+  摘要：arXiv:2612.49276v1 Announce Type: new Abstract: Predictive coding (PC) is a brain-inspired learning algorithm that approximates gradients by letting the activities of a neural network settle to a minimum of an energy, using only local computations. In deep models, however, this relaxation does not converge in practical time, making predictive coding-based transformers limited to two-layer toy models. We address this by noting that (i) the prediction error of every layer can be weighted by any positive factor without changing the update at convergence, allowing us to set these factors from how much the network amplifies the signal up to each layer, computed with local information; and (ii) heavy-ball momentum allows settling to converge with a number of steps that grows at most linearly wit…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49322">Continuous Oversight, Selective Deliberation: Event-Triggered Metareasoning for Judgment Revision</a></strong><br />
+  摘要：arXiv:2612.49322v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly used as judges, but relying on a strong model for every judgment is computationally expensive. Selective review reduces this cost by escalating only some judgments from an inexpensive initial model. A central challenge is to identify which judgments will benefit from review, as an uncertain judgment may remain incorrect while an initially correct judgment may be overturned. We propose MONITOR, a lightweight metareasoning framework that allocates review according to its expected improvement in correctness. Trained on paired initial and reviewed outcomes, MONITOR predicts expected gains in correctness, accounting for both error correction and harmful revision. It scores judgments before invoking the…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49334">Every App Is a Gym? Reward Design for Real-World LLM Applications</a></strong><br />
+  摘要：arXiv:2612.49334v1 Announce Type: new Abstract: Reinforcement learning (RL) teaches a model a job only as well as its reward describes that job. We argue that deployed LLM applications are a natural starting point for building such rewards, and study the idea on one task: filling a construction equipment schedule, here for valves. For each equipment type and size, an agent must find the approved manufacturers in a specification, cite the pages that name them, and flag departures from the contractor's standard. We turn the application into a sandboxed practice environment, generate projects whose answers are written first, and build a reward with partial credit, an exact-match term, a citation rule and hard constraints, audited against scripted shortcuts. About an hour of LoRA training take…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49340">Spatial-as-Refinement: Gated Graph Operators over Strong Temporal Predictors for Scalable Spatio-Temporal Forecasting</a></strong><br />
+  摘要：arXiv:2612.49340v1 Announce Type: new Abstract: Graph-based spatio-temporal forecasters route information through a learned adjacency at every encoder layer, with graph operators as the substrate and temporal operators interleaved at every depth. We argue this convention is structurally fragile when the learned adjacency is noisy, as it often is on fragmented sensor networks. Under a perturbed-adjacency model, we show that substrate placement yields a noise bound that compounds multiplicatively through the operator norms of all other layers, so the optimizer cannot silence one bad layer without discarding the signal it carries. We propose GraFT, built on a structural reordering we call spatial-as-refinement: a per-sensor temporal predictor first produces a complete forecast, and a small st…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49342">Revisiting Universal Online Convex Optimization</a></strong><br />
+  摘要：arXiv:2612.49342v1 Announce Type: new Abstract: Universal online convex optimization aims to attain the optimal regret bounds for multiple types of convex functions simultaneously without knowing the function type. In the literature, nearly all universal algorithms follow a two-layer online ensemble framework, which maintains $O(\log T)$ experts to handle uncertainty about the functions and employs a meta-algorithm to aggregate their decisions. However, it remains unclear whether maintaining multiple experts in such a framework is an unavoidable cost of achieving universality. In this paper, we develop a universal algorithm that uses a single base learner to attain the optimal regret bounds of $O(\sqrt{T})$, $O(d\log T)$, and $O(\log T)$ for general convex, exp-concave, and strongly convex…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49356">Generalized Edit Flows Beyond Single-Token Edits</a></strong><br />
+  摘要：arXiv:2612.49356v1 Announce Type: new Abstract: Masked diffusion and Edit Flows operate on token sequences with single-token edits. Yet many natural units of generation, from matched parentheses to the children of a tree node, span multiple tokens. Splitting these units into separate edits complicates constraint preservation and discards their dependencies under independent parallel sampling. We introduce Generalized Edit Flows, a framework for discrete generative flows over arbitrary objects and operations. We derive closed-form conditional transition rates from shortest-path distances in the operation graph and establish exact conditional sampling at arbitrary step sizes whenever an alignment exists. Our framework recovers masked diffusion and Edit Flows as special cases. By operating di…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49359">When RLVR Sharpens and SFT Expands: Reliability, Coverage, and Boundaries in Small Math Models</a></strong><br />
+  摘要：arXiv:2612.49359v1 Announce Type: new Abstract: When reinforcement learning (RL) raises a language model's math accuracy, has the model learned to solve new problems, or does it only solve familiar ones more often? The answer decides what RL can be trusted to add. We separate the two by sampling up to 64 answers per problem. Reliability is the accuracy of a single answer; coverage is the chance that at least one answer is correct. We compare supervised fine-tuning (SFT), three RL algorithms, and SFT followed by RL on two small Qwen base models, always testing with the same plain prompt. This matters because the chat prompt used in training lowers the Qwen2.5-Math-1.5B base model from 61.5% to 34.8% on MATH-500 and makes RL gains look 25-28 points large. Under the plain prompt, RL on this m…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49365">GNNs: Interpolation at depth</a></strong><br />
+  摘要：arXiv:2612.49365v1 Announce Type: new Abstract: A surprising discovery of deep learning is that models can generalize better when they are overparameterized beyond the interpolation threshold, where they perfectly fit their training data. Deep graph neural networks (GNNs), by contrast, often fail to interpolate, making it difficult to study this regime through depth. This failure is commonly attributed to oversmoothing or vanishing gradients, but their respective roles remain unclear. We use \emph{interpolation} as a measure of trainability and systematically evaluate batch normalization and common oversmoothing mitigation strategies across three GNN architectures, seven datasets, and depths of up to 64 layers. We find that deep GNNs interpolate most consistently when batch normalization i…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49380">Where Semantic Cache Verifiers Break: Minimal Pairs, Uncertainty, and Calibration Drift</a></strong><br />
+  摘要：arXiv:2612.49380v1 Announce Type: new Abstract: Semantic caches verify borderline hits with a small cross-encoder and a calibrated threshold. We stress-test this on three benchmark streams and a real support stream. (1) On 306 LLM-generated minimal pairs, an off-the-shelf verifier accepts 84.0% under forced verification, and in-domain fine-tuning does not help. False accepts alone mislead: a word-level diff of the cached query cuts them to 12.4% mostly by rejecting correct rewordings. On correct edits as small as the adversarial ones, the diff hurts in all eight comparisons, and only an NLI-pretrained cross-encoder with targeted data clearly beats similarity (AUC 0.82-0.86 vs 0.68), still accepting 41-51% of adversarial pairs at 10% false rejects. (2) Margin-based deferral to an LLM judge …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49433">Weisfeiler-Leman for embedded graphs: Topological message passing on surfaces</a></strong><br />
+  摘要：arXiv:2612.49433v1 Announce Type: new Abstract: We study message passing algorithms for graphs embedded on surfaces. While existing topological deep learning methods view graphs as topological spaces, we make use of the topology of their embeddings. In applications such as drug design, our topological encoding captures crucial stereochemical information beyond connectivity without requiring the full 3D geometry. We incorporate the embedding into message passing using the cyclic order of neighbors at each node, devising three Weisfeiler-Leman (WL) algorithms. We analyze their expressivity and establish a full hierarchy among them. Within this hierarchy, we prove identification of embedded trees and of all embedded graphs, with optimal WL-dimension bounds. We evaluate graph neural networks b…</p>
+</li>
+</ul>
+<h2>arXiv (cs.AI)</h2>
+<ul>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49216">SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference</a></strong><br />
+  摘要：arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabulary-dependent language modeling head (LM-head) constituting a substantial bottleneck. Existing vocabulary-reduction methods reduce these costs but typically treat queries independently, overlooking the temporal locality inherent in multi-turn interactions and missing opportunities to reuse LM-head rows across turns. To address this limitation, we formulate the cross-turn LM-head caching problem and introduce SLMCoach, a context-adaptive framework for efficient multi-turn SLM inference. By exploiti…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49247">An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR</a></strong><br />
+  摘要：arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and report incidents on fixed clocks. This paper evaluates every core feature of ZizkaDB, an agent-native compliance database, against those obligations, with eleven experiments on the released software. Of 17 classes of change by a database writer, the server's own check caught 7, the offline verifier 9, and the offline verifier given an export the auditor kept 15; we state the two attacks no check can catch and why. An erasure removed a person from rows, indexes, vecto…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49257">Akili: Recognition of Prior Exposure Under Bounded Language Model Memory</a></strong><br />
+  摘要：arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We derive a storage comparison for idealized addresses and a break-even condition for retrieval under false denials. In preliminary experiments on synthetic English facts, linear probes distinguished supplied from absent facts after exact recall failed. With attention restricted in Qwen3.5-0.8B-Base, probe $\mathrm{AUROC}$ fell from $0.944$ at $500$ filler tokens to $0.802$ at $2{,}000$. In Mamba-370M, it reached $0.956$ at $8{,}000$ tokens, where the true answer's likelihood alone scored $0.952$. Th…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49295">Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns</a></strong><br />
+  摘要：arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four recordings and compared each pattern with the other three recordings, yielding 207 cases. For each case, agents could request the results of six precomputed tests. We evaluated ten open-weight language models under two protocols (4,140 runs). The Ordinary protocol allowed agents to select tests and decide when to stop. The Scientific protocol also required explicit hypotheses, predictions, and updates. We measured both agreement with a predefined evidence rubric and whether the evidence acquired b…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49305">On the reliability of introspective self-reports in language models</a></strong><br />
+  摘要：arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive activation addition with norm-matched orthogonal sham interventions, and by independently manipulating textual expectations. The experiments are 4,232 evaluation trials and 24 replay trials, in six factorial blocks and a longer comparison of three model checkpoints over 50 additional topics. For the original Qwen engagement experiment, the expectation cue resulted in a probability contrast of 0.620 in the absence of an activation intervention, compared to a neutral target-minus-sham contrast of 0.00…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49306">Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs</a></strong><br />
+  摘要：arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process. We present an artifact-driven, human-in-the-loop methodology that develops an operational schema through explicit, evidence-preserving semantic transformations connected by intermediate knowledge artifacts. Within this workflow, multimodal large language models (LLMs) support artifact interpretation, semantic synthesis, comparison, and standards research, while huma…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49312">Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)</a></strong><br />
+  摘要：arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC). The focus of this workshop is Rigorous Knowledge and Efficient Queries for Trustworthy AI, with invited talks by Carla Gomes, Fritz Henglein, Anil Nerode, and Moshe Vardi.</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49335">Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices</a></strong><br />
+  摘要：arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplexity, throughput and often aggregate accuracy. We present Assayer, an agent compiler whose passes span six layers and whose builds ship only after a statistical release gate on fresh held-out scenarios: a non-inferiority test on task success, a zero-tolerance guardrail on prohibited writes, device budgets and a provenance audit. Across ten preregistered held-out gate runs (8,980 episodes) on an Apple M4 Pro laptop, configuration passes alone trade quality for speed, while passes that change what …</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49351">Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss</a></strong><br />
+  摘要：arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classes that executes an environment and prices missed defects and false alarms on one expected-loss scale. On a development corpus of 33 environments with 54 planted defects it lowers expected loss from 474.0 for flagging everything to 57.0 (saving 417.0), but 25 of those environments are ours, and on the 8 third-party ones the saving is 76.0 (95% CI -4 to 121). In a registered held-out pilot on 87 inspect_evals tasks the battery made no finding and caught none of 40 labelled defects. A narrower rebu…</p>
+</li>
+<li>
+<p><strong><a href="https://arxiv.org/abs/2612.49353">Discovering Covert Group-Conditional Behavior in LLMs</a></strong><br />
+  摘要：arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to discover covert group-conditional behavior introduced by fine-tuning or prompting. Our pipeline uses helper LLMs to compare the group-conditional behavioral distributions of a target LLM. Our helper LLMs propose candidate user groups that may be affected, generate synthetic probing prompts, formulate hypotheses about behavioral differences, and score responses of the target LLM. We then identify the most differentiating behaviors and the most differently treated user groups. We evaluate our pipeli…</p>
+</li>
+</ul>
+<h2>Hacker News</h2>
+<ul>
+<li>
+<p><strong><a href="https://media.ccc.de/v/40c3-3316-virtualizing-and-understanding-apple-s-secure-page-table-monitor-on-m1n1-to-support-asahi-linux">Virtualizing Apple's Secure Page Table Monitor on M1n1 to Support Asahi Linux [video]</a></strong><br />
+  摘要：Virtualizing Apple's Secure Page Table Monitor on M1n1 to Support Asahi Linux [video]</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/VeritySH/zafarayla">A hand-built reflex agent that learns NieR:Automata on Linux</a></strong><br />
+  摘要：A hand-built reflex agent that learns NieR:Automata on Linux</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Steam-Survey-December-2026">Steam On Linux Ends 2026 With 4.4% Marketshare</a></strong><br />
+  摘要：Steam On Linux Ends 2026 With 4.4% Marketshare</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/ActuallyFlamey/Onioninator">Onioninator: Tor routing GUI for Linux (Rust and Kirigami)</a></strong><br />
+  摘要：Onioninator: Tor routing GUI for Linux (Rust and Kirigami)</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51153463">Ask HN: What is the future of system programmer?</a></strong><br />
+  摘要：I am a system programmer writing C&#x2F;C++ and various shell scripts. Over the past few years I was mostly working in Linux, and most of my knowledge are like &#x27;how to build a correct and efficient async executor model for multiple platforms&#x27; and &#x27;find out LRU contentions in kernel that stalled the server process for ms&#x27;. Recently with the progress of AI, I found that these domain knowledge are gradually less valuable. Some answers I learned by reading the code for years now can be extracted automatically with LLM. I&#x27;m not entirely replaced because I still know where the questions are, but somehow I worry that it will be eroded by the growth of AI. I also thought about joining an AI firm as an infra engineer, but often at times I found out that I&#x27;m not good en…</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/0xARYA/bet365-solver">Show HN: Reverse engineering bet365's bytecode VM and integrity header in Rust</a></strong><br />
+  摘要：Hi HN, first post here. I&#x27;ve been in the RE game for a while (came up through sneaker botting), and I am now incredibly grateful to have my paycheque depend on taking apart bot detection on a day to day basis. This has also led me to become a staunch skeptic of it. I don&#x27;t want to be a doomer, but with AI and a little domain knowledge, a scalable bypass for many of these systems is now a day or two of work, and I don&#x27;t think the defensive side of the industry has caught up with that. This is concerning as a lot of these systems are used to protect critical infrastructure like credit card processors, logins, government websites etc, and the people who build them are clearly not as motivated or well suited to make them secure. It&#x27;s probably one thing for me to constantly …</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/gdubicki/dynamotd">Show HN: Dynamotd – SSH login message that shows what's wrong with your server</a></strong><br />
+  摘要：Hi HN, I&#x27;m Greg. Dynamotd is a Go program that replaces&#x2F;adds the message you see when you log in to a server over SSH (MOTD). It is open source (MIT); I am sharing it because I hope it will be useful to more people. I started it in 2020 because I was fed up with always running the same commands after I SSHed into a server that was misbehaving: - df -h - free -g - etc., etc. I tried using other dynamic MOTDs, but they were usually focused on desktops - showing eye candy and local weather... So mine shows the basic info and resource usage + uses semantic colors (yellow - warning, red - problem) + shows some info only when there is something to show. Examples: - pending security updates, - a required reboot, - failed systemd units, - OOM kills, - which processes are hogging the CPU,…</p>
+</li>
+<li>
+<p><strong><a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/">New Vim flaw allows Linux, macOS command execution when opening files</a></strong><br />
+  摘要：New Vim flaw allows Linux, macOS command execution when opening files</p>
+</li>
+<li>
+<p><strong><a href="https://tico.dev/">Show HN: Tico – Run Autonomous Companies</a></strong><br />
+  摘要：In 2026 I worked with 6 different companies to make them highly automated from the tops down. Today I’m sharing Tico, the open source system I&#x27;ve used to align humans+agents at companies with over $100M in combined revenue. Managing large volumes of agents has a number of issues that we solved, and we are releasing what we used to get there. What is it? It is a server, MCP, and frontend you can use the pieces of to align and control all your agents. Your agents running in Claude Code, OpenAI, etc all run here and interact with the other companies via the MCP. You can bring your own compute and AI subscriptions. Who is it for? This is for people managing organizations or departments (even solo founders). The focus is on the whole company, which includes go to market, software factories…</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-More-Networking">Linux 7.5 Continues Hardening the Network Code Against Malicious APs</a></strong><br />
+  摘要：Linux 7.5 Continues Hardening the Network Code Against Malicious APs</p>
+</li>
+<li>
+<p><strong><a href="https://github.com/jorgeandrecastro/HasardOS">HasardOS Minimal embedded Linux base with a static Rust PID 1 and A/B updates</a></strong><br />
+  摘要：HasardOS Minimal embedded Linux base with a static Rust PID 1 and A/B updates</p>
+</li>
+<li>
+<p><strong><a href="https://melissawen.github.io/blog/2026/12/31/weird-colors-fixed-2026">Weird colors, fixed: HDR on the Linux desktop with AMD</a></strong><br />
+  摘要：Weird colors, fixed: HDR on the Linux desktop with AMD</p>
+</li>
+<li>
+<p><strong><a href="https://news.ycombinator.com/item?id=51143404">Show HN: ThunderOS, x86-64 Operating System to Run Windows/Linux Apps</a></strong><br />
+  摘要：hello hn! today i came to share a new distro of my scratch-written kernel (no GRUB, no Multiboot, no linux) that can run linux and windows apps natively via its own linux syscall layer (no linux or third-party source code), plus wine! it grew out of an earlier hobby OS experiment i posted here before, then i asked: what if it could actually run everyday software and hold up as a daily driver? that became thunderOS, which i have been daily driving for nearly a week, squashing bugs and wiring up support for apps i use. it also ships with built-in &quot;opsec&quot; defaults like proton vpn wireguard, automatic tracker blocking, and optional i2p routing to mask ip addresses. just open-sourced it a while ago with all 201 commits, would love feedback, questions, and any ideas you think are worth…</p>
+</li>
+</ul>
+<h2>Lobsters</h2>
+<ul>
+<li>
+<p><strong><a href="https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag">meta: Add a neutral "I disagree" flag</a></strong><br />
+  摘要：I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are interesting event when you don't agree with their premise or conclusions. Flags are tending to be used for this in ways that are more about punishing / shunning the comment / user. I wonder if an I Disagree flag, which is inherently neutral (or even positive) would help this. Obviously things that are offensive, unkind, etc. should be still flagged. But disagreement is a natural state of things where people have different perspectives. Right now the site steers people into unhealthy ways to communicate that.</p>
+</li>
+<li>
+<p><strong><a href="https://dl.acm.org/doi/10.1145/1283920.1283921">The synthesis of algorithmic systems (1966)</a></strong><br />
+  摘要：The very first Turing Award lecture. (ACM open access) Comments</p>
+</li>
+<li>
+<p><strong><a href="https://eli.thegreenplace.net/2026/a-lean-introduction-to-dependent-types/">A Lean introduction to dependent types</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://explainextended.com/2025/12/31/happy-new-year-17/">Lisp interpreter in SQL</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://www.paulox.net/2027/01/01/doing-more-with-less-in-the-age-of-ai/">Doing more with less in the age of AI</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://forum.qubes-os.org/t/qubes-virtio-gpu-technical-preview/44790">Qubes virtio-gpu Technical Preview</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lucumr.pocoo.org/2027/1/1/agents-dont-hallucinate/">Agents Don’t Hallucinate</a></strong><br />
+  摘要：I figured maybe lobsters would be interested in this. I had more than one discussion here and on hackernews over the last year where I hard some statements about how hallucinations are causing problems and I figured this post might be helpful. Comments</p>
+</li>
+<li>
+<p><strong><a href="https://vitez.me/functor-applicative-monad">Functor, Applicative, Monad</a></strong><br />
+  摘要：Comments</p>
+</li>
+<li>
+<p><strong><a href="https://lobste.rs/s/zremyf/what_are_you_doing_this_weekend">What are you doing this weekend?</a></strong><br />
+  摘要：Feel free to tell what you plan on doing this weekend and even ask for help or feedback. Please keep in mind it’s more than OK to do nothing at all too!</p>
+</li>
+<li>
+<p><strong><a href="https://berthub.eu/articles/posts/how-software-development-lost-its-way-but-we-should-continue-with-serious-software/">How software development lost its way, and how we can continue to make serious software</a></strong><br />
+  摘要：Comments</p>
+</li>
+</ul>
+<h2>Phoronix</h2>
+<ul>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Steam-Survey-December-2026">Steam On Linux Ends 2026 With 4.4% Marketshare</a></strong><br />
+  摘要：Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux">Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team</a></strong><br />
+  摘要：Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-More-Networking">Linux 7.5 Continues Hardening The Network Code Against Malicious APs</a></strong><br />
+  摘要：Fueled on by AI/LLMs, in recent months the Linux networking subsystem and the various WiFi drivers have seen various fixes to protect against malicious access points. That work has continued with Linux 7.5 seeing more hardening against malicious WiFi APs...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/AMDGPU-HDR-Better-2027">Igalia Continues Improving AMDGPU HDR Linux Support</a></strong><br />
+  摘要：Igalia engineer Melissa Wen has been working on improving high dynamic range (HDR) support for AMD graphics on Linux in cooperation with Valve and AMD. In a New Year's Eve blog post, she outlined the latest happenings in this area focused on fixing different issues around the HDR support...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/systemd-Security-Model">systemd's Security Model Documented With What Constitutes A Security Vulnerability</a></strong><br />
+  摘要：Lennart Poettering has kicked off the New Year with some new documentation for systemd...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Felix86-83p-Native-Performance">Felix86 Emulator For x86_64 Games/Apps On RISC-V Up To 83% The Native Performance</a></strong><br />
+  摘要：Felix86 as the open-source user-space emulator for enabling x86/x86_64 applications and games to run on RISC-V hardware is out with a new release. This JIT-based translation of x86 instructions to RISC-V is now benchmarking up to 83% of the native performance...</p>
+</li>
+<li>
+<p><strong><a href="https://www.phoronix.com/news/Linux-7.5-exFAT">exFAT Driver Sees Several Fixes For Linux 7.5</a></strong><br />
+  摘要：In addition to working on the modern NTFS driver for Linux as maintainer, Namjae Jeon also continues maintaining the exFAT file-system driver for the Linux kernel. For this week's Linux 7.5 merge, exFAT saw mostly an assortment of bug fixes...</p>
+</li>
+</ul>
+<h2>Ars Technica</h2>
+<ul>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/">Exotic quantum vortexes can be modeled with soap bubbles</a></strong><br />
+  摘要：Math describing a soap solution flowing past an obstacle matches quantum behavior.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/">Bacterial debris can reset cells' internal clocks</a></strong><br />
+  摘要：Different cells respond differently, and we don't know what mediates the effect.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2027/01/meet-the-nsas-top-secret-hidden-figures-the-queens-of-code/">Meet the NSA's top secret hidden figures: the Queens of Code</a></strong><br />
+  摘要：Eileen Buckholtz's new book tells the stories of NSA's computing women from the '60s, '70s, and '80s</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/culture/2027/01/disney-rings-in-the-new-year-with-full-trailer-for-ahsoka-s2/">Disney rings in the new year with full trailer for Ahsoka S2</a></strong><br />
+  摘要："I had a vision. I saw gods, wars, and the dark side."</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/science/2027/01/strange-prehistoric-squid-was-the-chonkiest-of-its-kind/">Strange prehistoric squid was the chunkiest of its kind</a></strong><br />
+  摘要：A "relict branch" of the squid family tree bulked up in a new environment.</p>
+</li>
+<li>
+<p><strong><a href="https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/">Physical AI’s big year came with warning signs of a possible slowdown</a></strong><br />
+  摘要：Physical AI trends to watch are remaking work, war, and robotics supply chains.</p>
+</li>
+</ul>
+<h2>The New Stack</h2>
+<ul>
+<li><strong><a href="https://thenewstack.io/openai-codex-analytics-bug/">A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer</a></strong><br />
+  摘要：OpenAI has started to delete over six months&#8217; worth of local code changes that its Codex desktop application mistakenly collected The post A researcher typed &#8220;hi&#8221; into OpenAI’s Codex — and seven private credentials left his computer appeared first on The New Stack .</li>
+</ul>
+<h2>LWN.net</h2>
+<ul>
+<li><strong><a href="https://lwn.net/Articles/1117214/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), SUSE (butane, cockpit-machines-360, ghostty, grafana, libmbedtls24, libraptor-devel, podman, python311, steampipe, and xrootd-client), and Ubuntu (linux-raspi).</li>
+</ul>
+<h2>Linux Weekly News (RSS)</h2>
+<ul>
+<li><strong><a href="https://lwn.net/Articles/1117214/">Security updates for Friday</a></strong><br />
+  摘要：Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), SUSE (butane, cockpit-machines-360, ghostty, grafana, libmbedtls24, libraptor-devel, podman, python311, steampipe, and xrootd-client), and Ubuntu (linux-raspi).</li>
+</ul>
+<h2>Kubernetes Blog</h2>
+<ul>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/">Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers</a></strong><br />
+  摘要：Many teams run batch and AI/ML workloads on clusters that grow and shrink with demand. Kueue decides when those workloads can start, and an autoscaler such as Karpenter adds the nodes they need. Until now, Kueue could admit a job before Karpenter had the nodes for it, because Kueue had no way to ask Karpenter for capacity and wait until it was ready. Kueue v0.21 adds a CapacityBuffer admission check , an alpha feature that closes this gap. Kueue now asks the autoscaler for capacity through the CapacityBuffer API, which Karpenter supports, and admits a workload only after Karpenter reports that it has room for it. Quota is not capacity Kueue admits a workload when its ClusterQueue has enough quota for it. Quota is a budget: it says how much CPU, GPUs, or other resources a team may use, not …</p>
+</li>
+<li>
+<p><strong><a href="https://kubernetes.io/blog/2026/10/27/announcing-workload-conformance-wg/">Announcing the Workload Conformance Working Group</a></strong><br />
+  摘要：We are excited to announce that the Kubernetes community now has a Workload Conformance Working Group . The working group is writing a shared standard for how workloads behave at runtime on Kubernetes. To get it right, we need input from the people who build those workloads and from the people who run the clusters they're deployed on. Why workloads need a shared standard Certified Kubernetes tests the cluster, and Kubernetes AI Conformance tests whether a cluster can run AI and ML workloads. Nothing comparable exists for the workloads themselves, so cluster operators still check each application by hand before routine maintenance or a Kubernetes upgrade. The problems they find are familiar. A routine node drain is often how you discover that an application can't tolerate disruption. An upg…</p>
+</li>
+</ul>
+<hr /></div>
+  </main>
+</body>
+</html>
